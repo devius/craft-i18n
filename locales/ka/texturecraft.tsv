@@ -11,6 +11,123 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
+	3D MESH	3D ბადე
+	A layout named {name} already exists. Replace it?	განლაგება სახელით {name} უკვე არსებობს. ჩავანაცვლოთ?
+	Aligned	სწორებული
+	Alt+click: show only this layer. Alt+Shift+click: without its mask.	Alt+დაწკაპება: მხოლოდ ამ შრის ჩვენება. Alt+Shift+დაწკაპება: მისი ნიღბის გარეშე.
+	Apply smart mask {name}	ჭკვიანი ნიღბის გამოყენება: {name}
+	Back view	უკანა ხედი
+	Bottom view	ქვედა ხედი
+	Brush flow (left/right) and angle (up/down)	ფუნჯის ნაკადი (მარცხნივ/მარჯვნივ) და კუთხე (ზემოთ/ქვემოთ)
+	Brush size (left/right) and hardness (up/down)	ფუნჯის ზომა (მარცხნივ/მარჯვნივ) და სიხისტე (ზემოთ/ქვემოთ)
+	Brush size (wheel up smaller, down larger)	ფუნჯის ზომა (ბორბალი ზემოთ — პატარა, ქვემოთ — დიდი)
+	Brush size and hardness in fine steps	ფუნჯის ზომა და სიხისტე წვრილი ბიჯით
+	Built-in mesh	ჩაშენებული ბადე
+	Channels dragged	გადასატანი არხები
+	Click (Path tool)	დაწკაპება (ტრაექტორიის ხელსაწყო)
+	Click the first point (Path tool)	პირველ წერტილზე დაწკაპება (ტრაექტორიის ხელსაწყო)
+	Click the model to place the symmetry plane there (Esc cancels)	დაწკაპეთ მოდელზე, რომ სიმეტრიის სიბრტყე იქ განთავსდეს (Esc აუქმებს)
+	Clone on {layer}	კლონირება შრეზე {layer}
+	Clone: pick the point to copy from	კლონირება: აირჩიეთ წერტილი, საიდანაც კოპირდება
+	Copy mask to clipboard	ნიღბის გაცვლის ბუფერში კოპირება
+	Create smart mask	ჭკვიანი ნიღბის შექმნა
+	Ctrl + LMB drag	Ctrl + მარცხენა ღილაკით გადატანა
+	Ctrl + RMB drag	Ctrl + მარჯვენა ღილაკით გადატანა
+	Ctrl + Shift + LMB	Ctrl + Shift + მარცხენა ღილაკი
+	Ctrl + Shift + RMB drag	Ctrl + Shift + მარჯვენა ღილაკით გადატანა
+	Ctrl + wheel	Ctrl + ბორბალი
+	Ctrl+Shift+right-drag: size and hardness in fine steps.	Ctrl+Shift+მარჯვენა ღილაკით გადატანა: ზომა და სიხისტე წვრილი ბიჯით.
+	Delete the layout {name}?	წავშალოთ განლაგება {name}?
+	Delete the template "{name}"? Its file is removed and this cannot be undone.	წავშალოთ შაბლონი „{name}“? მისი ფაილი წაიშლება და ამის დაბრუნება შეუძლებელია.
+	Discard changes	ცვლილებების უარყოფა
+	Draw snapped straight lines	მიბმული სწორი ხაზების ხატვა
+	Drop an image from the Assets panel here to use it as the stencil	ჩააგდეთ აქ გამოსახულება რესურსების პანელიდან, რომ ტრაფარეტად გამოიყენოთ
+	Edit path {n}	ტრაექტორიის რედაქტირება {n}
+	Erase mask of {layer}	შრის {layer} ნიღბის წაშლა
+	Erase on {layer}	წაშლა შრეზე {layer}
+	Esc (Path tool)	Esc (ტრაექტორიის ხელსაწყო)
+	Export mask to file...	ნიღბის ფაილში ექსპორტირება...
+	File not found	ფაილი ვერ მოიძებნა
+	Finish or cancel the path first; it is in the 2D view	ჯერ დაასრულეთ ან გააუქმეთ ტრაექტორია; ის 2D ხედშია
+	Finish or cancel the path first; it is in the 3D view	ჯერ დაასრულეთ ან გააუქმეთ ტრაექტორია; ის 3D ხედშია
+	Frame texture set	ტექსტურების ნაკრების ხედში ჩატევა
+	Front view	წინა ხედი
+	Green channel convention of normal maps: OpenGL (Y+) or DirectX (Y-). Imported and exported normal maps follow it.	ნორმალების რუკების მწვანე არხის შეთანხმება: OpenGL (Y+) ან DirectX (Y-). შემოტანილი და ექსპორტირებული ნორმალების რუკები მას მიჰყვება.
+	Import settings	იმპორტის პარამეტრები
+	Keep editing	რედაქტირების გაგრძელება
+	Layouts	განლაგებები
+	Left view	მარცხენა ხედი
+	LMB drag on a point (Path tool)	მარცხენა ღილაკით წერტილის გადატანა (ტრაექტორიის ხელსაწყო)
+	Manage layouts	განლაგებების მართვა
+	Manage layouts...	განლაგებების მართვა...
+	Mask copied to the clipboard	ნიღაბი დაკოპირდა გაცვლის ბუფერში
+	MASK: {layer}	ნიღაბი: {layer}
+	My smart masks	ჩემი ჭკვიანი ნიღბები
+	Name of the layout	განლაგების სახელი
+	Navigation buttons	ნავიგაციის ღილაკები
+	No saved layouts	შენახული განლაგებები არ არის
+	No UV tiles	UV ფილები არ არის
+	Not aligned: every stroke starts at the source. V + click sets a new source.	არასწორებული: ყოველი შტრიხი წყაროდან იწყება. V + დაწკაპება ახალ წყაროს აყენებს.
+	On: the offset from the first stroke is kept. Off: every stroke starts at the source point.	ჩართული: პირველი შტრიხის წანაცვლება ნარჩუნდება. გამორთული: ყოველი შტრიხი წყაროს წერტილიდან იწყება.
+	Orbit (3D view)	ორბიტა (3D ხედი)
+	Orbit: press and drag to turn the view around the model	ორბიტა: დააჭირეთ და გადაათრიეთ, რომ ხედი მოდელის გარშემო შემოაბრუნოთ
+	Paint a straight line from where the last stroke ended	სწორი ხაზის დახატვა იქიდან, სადაც ბოლო შტრიხი დასრულდა
+	Paint mask of {layer}	შრის {layer} ნიღბის ხატვა
+	Paint on {layer}	ხატვა შრეზე {layer}
+	Painted strokes follow the surface when the new mesh's UVs differ	დახატული შტრიხები ზედაპირს მიჰყვება, როცა ახალი ბადის UV-ები განსხვავდება
+	Pan: press and drag to move the view	პანორამა: დააჭირეთ და გადაათრიეთ ხედის გადასაადგილებლად
+	Path: add a point; on the curve it inserts one	ტრაექტორია: წერტილის დამატება; მრუდზე — წერტილის ჩასმა
+	Path: apply it with the brush	ტრაექტორია: ფუნჯით გამოყენება
+	Path: cancel it	ტრაექტორია: გაუქმება
+	Path: close it (needs 3 points)	ტრაექტორია: შეკვრა (საჭიროა 3 წერტილი)
+	Path: move the point	ტრაექტორია: წერტილის გადაადგილება
+	Path: remove the selected or last point	ტრაექტორია: მონიშნული ან ბოლო წერტილის წაშლა
+	Pick point	წერტილის არჩევა
+	Position X	პოზიცია X
+	Position Y	პოზიცია Y
+	Preserve stroke positions on mesh	შტრიხების პოზიციების შენარჩუნება ბადეზე
+	PROJECT SETTINGS	პროექტის პარამეტრები
+	Projection mask of {layer}	შრის {layer} ნიღბის პროექცია
+	Projection on {layer}	პროექცია შრეზე {layer}
+	Projection paints in the 3D view	პროექცია 3D ხედში ხატავს
+	Projection: move the stencil	პროექცია: ტრაფარეტის გადაადგილება
+	Projection: rotate the stencil	პროექცია: ტრაფარეტის შემობრუნება
+	Projection: scale the stencil	პროექცია: ტრაფარეტის მასშტაბირება
+	Put the stencil back in the middle of the view at its starting size and rotation	ტრაფარეტის დაბრუნება ხედის შუაში, საწყისი ზომითა და შემობრუნებით
+	Quick mask stroke	სწრაფი ნიღბის შტრიხი
+	Read the mesh file again, keeping the layers and painted strokes	ბადის ფაილის ხელახლა წაკითხვა, შრეებისა და დახატული შტრიხების შენარჩუნებით
+	Reset panel layout	პანელების განლაგების ჩამოყრა
+	Reset stencil	ტრაფარეტის ჩამოყრა
+	Right view	მარჯვენა ხედი
+	Right-click a layer > Create smart mask	მარჯვენა დაწკაპება შრეზე > ჭკვიანი ნიღბის შექმნა
+	RMB drag	მარჯვენა ღილაკით გადატანა
+	S + left-drag rotates (with Shift in 15° steps), S + right-drag scales, S + middle-drag moves; or use Position X / Y.	S + მარცხენა ღილაკით გადატანა აბრუნებს (Shift-ით 15°-იანი ბიჯით), S + მარჯვენით — მასშტაბს უცვლის, S + შუათი — გადააადგილებს; ან გამოიყენეთ პოზიცია X / Y.
+	Save current layout as...	მიმდინარე განლაგების შენახვა როგორც...
+	Saved layout {name}	განლაგება შენახულია: {name}
+	Shift + LMB	Shift + მარცხენა ღილაკი
+	Shift + RMB drag	Shift + მარჯვენა ღილაკით გადატანა
+	Smart mask saved to {path}	ჭკვიანი ნიღაბი შენახულია: {path}
+	Smudge on {layer}	გადღაბნა შრეზე {layer}
+	Solo layer	შრის იზოლირებული ჩვენება
+	Solo layer without its mask	შრის იზოლირებული ჩვენება ნიღბის გარეშე
+	Solo: {layer}	იზოლირებული: {layer}
+	Solo: {layer} (mask ignored)	იზოლირებული: {layer} (ნიღბის გარეშე)
+	Texture set '{name}' is not active for painting. Select it in the Texture Sets list.	ტექსტურების ნაკრები „{name}“ ხატვისთვის აქტიური არ არის. აირჩიეთ ის ტექსტურების ნაკრებების სიაში.
+	That name is taken	ეს სახელი დაკავებულია
+	The last edit of the template "{name}" is not saved: {error}. Switching away drops it.	შაბლონის „{name}“ ბოლო ცვლილება არ შეინახა: {error}. სხვაზე გადასვლისას ის დაიკარგება.
+	There is no mesh file to read again. Select one.	ხელახლა წასაკითხი ბადის ფაილი არ არის. აირჩიეთ ერთი.
+	These are the brush's material channels, the same ones Paint writes and the Material tab shows. A channel the selected layer does not have is skipped.	ეს ფუნჯის მასალის არხებია — იგივე, რომლებშიც ხატვა წერს და მასალის ჩანართი აჩვენებს. არხი, რომელიც არჩეულ შრეს არ აქვს, გამოიტოვება.
+	Top view	ზედა ხედი
+	Turn the environment light (3D view)	გარემოს განათების შემობრუნება (3D ხედი)
+	UV Tile settings (UDIMs)	UV ფილების პარამეტრები (UDIM)
+	Write 1 minus the value in this channel	ამ არხში 1-ს გამოკლებული მნიშვნელობის ჩაწერა
+	Zoom: press and drag up to move closer, down to move away	მასშტაბი: დააჭირეთ და გადაათრიეთ ზემოთ მიახლოებისთვის, ქვემოთ — დაშორებისთვის
+	Zoom: press and drag up to zoom in, down to zoom out	მასშტაბი: დააჭირეთ და გადაათრიეთ ზემოთ გასადიდებლად, ქვემოთ — დასაპატარავებლად
+	{file}: replace the selected layer's mask (or drag it onto a layer in the stack)	{file}: მონიშნული შრის ნიღბის ჩანაცვლება (ან გადაიტანეთ შრეების დასტაში რომელიმე შრეზე)
+	{key} + LMB	{key} + მარცხენა ღილაკი
+	{key} + LMB drag	{key} + მარცხენა ღილაკით გადატანა
+	{key} + MMB drag	{key} + შუა ღილაკით გადატანა
+	{key} + RMB drag	{key} + მარჯვენა ღილაკით გადატანა
 	"{layer}" can't be filled: select a paint layer or a layer's mask	„{layer}“ ვერ შეივსება: აირჩიეთ ხატვის შრე ან შრის ნიღაბი
 	"{layer}" has no paint yet: the filter changes what you paint on it.	„{layer}“ ჯერ არ არის დახატული: ფილტრი ცვლის იმას, რასაც მასზე დახატავთ.
 	0 turns autosave off. Copies go to {folder}	0 ავტოშენახვას გამორთავს. ასლები ინახება აქ: {folder}
