@@ -11,6 +11,420 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
+	$1 puts back a group	$1 ჯგუფს უკან აბრუნებს
+	32-bit float	32 ბიტი (მცურავი)
+	9-Slice Scaling	ცხრანაწილიანი მასშტაბირება
+	A 1080 × 1080 post at 30 fps, 15 seconds long, with a safe margin and thirds on a guide layer	1080 × 1080 პოსტი, 30 კადრი/წმ, 15 წამიანი, უსაფრთხო ველითა და მესამედებით დამხმარე შრეზე
+	A 300 × 250 web banner at 24 fps, 15 seconds long, with its safe area on a guide layer	300 × 250 ვებ-ბანერი, 24 კადრი/წმ, 15 წამიანი, უსაფრთხო არით დამხმარე შრეზე
+	A 728 × 90 web banner at 24 fps, 15 seconds long, with its safe area on a guide layer	728 × 90 ვებ-ბანერი, 24 კადრი/წმ, 15 წამიანი, უსაფრთხო არით დამხმარე შრეზე
+	A Lottie animation (JSON) for web and apps.	Lottie ანიმაცია (JSON) ვებისა და აპებისთვის.
+	A Mouth graphic symbol with ten labelled mouth shapes to redraw, placed on a face guide	გრაფიკული სიმბოლო „Mouth“ პირის ათი წარწერიანი ფორმით გადასახატად, სახის დამხმარე ნახაზზე განთავსებული
+	A pattern such as h.llo or \\d+ (Rust regex syntax; runs in linear time)	შაბლონი, მაგალითად h.llo ან \\d+ (Rust regex სინტაქსი; სრულდება წრფივ დროში)
+	A short animation to look at and take apart	მოკლე ანიმაცია სანახავად და დასაშლელად
+	A template called “{name}” is in this category already: saving asks to replace it.	ამ კატეგორიაში შაბლონი „{name}“ უკვე არის: შენახვისას მისი ჩანაცვლების შესახებ გკითხავთ.
+	actions	მოქმედებები
+	Add Colour Effect	ფერის ეფექტის დამატება
+	Add {what} to the Library	{what} ბიბლიოთეკაში დამატება
+	Add {what} to “{folder}”	{what} „{folder}“-ში დამატება
+	Added the graphic symbol “{name}” to the Library. Drag it to the stage to place it.	გრაფიკული სიმბოლო „{name}“ ბიბლიოთეკას დაემატა. სცენაზე განსათავსებლად გადაათრიეთ.
+@plural	Added {n} file to the Library|Added {n} files to the Library	ბიბლიოთეკას დაემატა {n} ფაილი|ბიბლიოთეკას დაემატა {n} ფაილი
+@plural	Added {n} file to “{folder}” in the Library|Added {n} files to “{folder}” in the Library	ბიბლიოთეკაში „{folder}“-ს დაემატა {n} ფაილი|ბიბლიოთეკაში „{folder}“-ს დაემატა {n} ფაილი
+	Advertising	რეკლამა
+	All scenes	ყველა სცენა
+	Alpha multiplier	ალფას მამრავლი
+	Alpha offset	ალფას წანაცვლება
+	An AniCraft document, or an Animate .fla or .xfl	AniCraft-ის დოკუმენტი, ან Animate-ის .fla ან .xfl
+	An animated GIF, with exact frame timing.	ანიმირებული GIF, კადრების ზუსტი დროით.
+	An animated PNG: full colour and real transparency, for the web and chat apps.	ანიმირებული PNG: სრული ფერი და ნამდვილი გამჭვირვალობა, ვებისა და ჩატის აპებისთვის.
+	An animated WebP, lossless: full colour and real transparency, smaller than PNG.	ანიმირებული WebP, დანაკარგის გარეშე: სრული ფერი და ნამდვილი გამჭვირვალობა, PNG-ზე მცირე ზომით.
+	AniCraft opens .anicraft, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	AniCraft ხსნის .anicraft, .fla და .xfl დოკუმენტებს და შემოაქვს SVG ნახატები, PNG და JPEG გამოსახულებები და WAV, Ogg და MP3 ხმები
+	AniCraft opens one document at a time; drop the others on their own	AniCraft ერთდროულად ერთ დოკუმენტს ხსნის; დანარჩენები ცალ-ცალკე ჩააგდეთ
+	AniCraft {version}	AniCraft {version}
+	Animated PNG	ანიმირებული PNG
+	Animated WebP	ანიმირებული WebP
+	Applied the preset “{name}” — {undo} to undo	გამოყენებულია პრესეტი „{name}“ — დასაბრუნებლად: {undo}
+	Apply a preset	პრესეტის გამოყენება
+	Armature	ჩონჩხი
+	Armature layer	ჩონჩხის შრე
+	ArtCraft Launcher manages this app's version. Change its version there.	ამ აპის ვერსიას ArtCraft Launcher მართავს. ვერსია იქ შეცვალეთ.
+	Back to the document	დოკუმენტში დაბრუნება
+	Bit depth	ბიტური სიღრმე
+	blank keyframe	ცარიელი საკვანძო კადრი
+	Blue multiplier	ლურჯის მამრავლი
+	Blue offset	ლურჯის წანაცვლება
+	Bottom 9-slice guide	ცხრანაწილიანი მასშტაბირების ქვედა დამხმარე ხაზი
+	broken tween	გაწყვეტილი ინტერპოლაცია
+	Buttons, movie clips and graphics	ღილაკები, ანიმაციური კლიპები და გრაფიკა
+	Camera layer	კამერის შრე
+	Can't import {file}: {why}	{file} ვერ შემოიტანება: {why}
+	Can't open {file}: {why}	{file} ვერ იხსნება: {why}
+	Character turnaround	პერსონაჟი ყველა მხრიდან
+	Check again	ხელახლა შემოწმება
+	Check for Updates…	განახლებების შემოწმება…
+	Checking for updates…	განახლებების შემოწმება…
+	Choose a font	შრიფტის არჩევა
+	Choose a font the document's text uses.	აირჩიეთ შრიფტი, რომელსაც დოკუმენტის ტექსტი იყენებს.
+	Choose a Library item.	აირჩიეთ ბიბლიოთეკის ელემენტი.
+	Choose a preset	პრესეტის არჩევა
+	Choose from the Library	ბიბლიოთეკიდან არჩევა
+	classic tween	კლასიკური ინტერპოლაცია
+@plural	Cleared {n} recent file|Cleared {n} recent files	წაიშალა ბოლოს გახსნილი {n} ფაილი|წაიშალა ბოლოს გახსნილი {n} ფაილი
+	Click the movie to give it the keyboard	დაწკაპეთ ფილმზე, რომ კლავიატურა მას გადაეცეს
+	Colour Effect	ფერის ეფექტი
+	Colour effect	ფერის ეფექტი
+	Colour effect style	ფერის ეფექტის სტილი
+	Colour of {name}	{name}: ფერი
+	Colour to find	მოსაძებნი ფერი
+	Colour to replace with	ჩამნაცვლებელი ფერი
+	Could not make the archive: {e}	არქივი ვერ შეიქმნა: {e}
+	Couldn't check for updates: {error}	განახლებების შემოწმება ვერ მოხერხდა: {error}
+	Create new	ახლის შექმნა
+	Custom height	მორგებული სიმაღლე
+	Custom size	მორგებული ზომა
+	Custom width	მორგებული სიგანე
+	Delete Preset	პრესეტის წაშლა
+	Delete Template	შაბლონის წაშლა
+	Delete template {name}	შაბლონის წაშლა: {name}
+	Delete the preset “{name}” (asks once more)	პრესეტის „{name}“ წაშლა (კიდევ ერთხელ გკითხავთ)
+	Delete this template and its picture (asks first)	ამ შაბლონისა და მისი სურათის წაშლა (ჯერ გკითხავთ)
+	Delete “{name}”	„{name}“-ის წაშლა
+	Deleted the preset “{name}”	პრესეტი „{name}“ წაიშალა
+	Deleting a preset can't be undone	პრესეტის წაშლის დაბრუნება შეუძლებელია
+	Deselected {name}	მონიშვნა მოიხსნა: {name}
+	Documents you open or save show here, with a picture of their first frame.	დოკუმენტები, რომლებსაც ხსნით ან ინახავთ, აქ ჩნდება, პირველი კადრის სურათით.
+	Down: the button while it is pressed	დაჭერილი: ღილაკი, როცა მასზე დაჭერილია
+	Downloading and verifying the update…	განახლების ჩამოტვირთვა და შემოწმება…
+	Draw the layer's artwork as outlines in its colour, on the stage only (never in the movie or an export)	შრის ნახატის ჩვენება კონტურებად მის ფერში, მხოლოდ სცენაზე (არასოდეს ფილმში ან ექსპორტში)
+	Draw where each button answers the pointer (its Hit frame) over the movie	ფილმის ზემოდან იმის ჩვენება, სად რეაგირებს თითოეული ღილაკი კურსორზე (მისი „აქტიური არე“ კადრი)
+	Drop at most {n} files at once	ერთდროულად ჩააგდეთ მაქსიმუმ {n} ფაილი
+	Drop drawings, images and sounds on the stage or a layer's frame to place them, or on the Library to add them	ჩააგდეთ ნახატები, გამოსახულებები და ხმები სცენაზე ან შრის კადრზე მათ განსათავსებლად, ან ბიბლიოთეკაში მათ დასამატებლად
+	Drop {what} on the stage or a layer's frame to place it, or on the Library to add it	ჩააგდეთ {what} სცენაზე ან შრის კადრზე განსათავსებლად, ან ბიბლიოთეკაში დასამატებლად
+	Empty text	ცარიელი ტექსტი
+	Enable guides for 9-slice scaling	ცხრანაწილიანი მასშტაბირების დამხმარე ხაზების ჩართვა
+	End the name in .webm (VP9) or .mp4 (H.264). AniCraft uses the ffmpeg on this computer.	სახელი დაასრულეთ .webm-ით (VP9) ან .mp4-ით (H.264). AniCraft ამ კომპიუტერზე არსებულ ffmpeg-ს იყენებს.
+	Every frame of every scene, in order	ყველა სცენის ყველა კადრი, თანმიმდევრობით
+	Every scene, and every symbol in the Library	ყველა სცენა და ბიბლიოთეკის ყველა სიმბოლო
+	Every symbol in the Library, with what is inside it	ბიბლიოთეკის ყველა სიმბოლო, იმით, რაც მათშია
+	Export animated PNG (full colour, transparent)	ანიმირებული PNG-ის ექსპორტირება (სრული ფერი, გამჭვირვალე)
+	Export Animated PNG…	ანიმირებული PNG-ის ექსპორტირება…
+	Export animated WebP (lossless, transparent)	ანიმირებული WebP-ის ექსპორტირება (დანაკარგის გარეშე, გამჭვირვალე)
+	Export Animated WebP…	ანიმირებული WebP-ის ექსპორტირება…
+@plural	Exported {path} ({n} frame, {kb} KB).|Exported {path} ({n} frames, {kb} KB).	ექსპორტირებულია {path} ({n} კადრი, {kb} KB).|ექსპორტირებულია {path} ({n} კადრი, {kb} KB).
+	Failed	ვერ მოხერხდა
+	File › Save as Template keeps the open document here, with a picture, to start from again.	ფაილი › შაბლონად შენახვა აქ ინახავს გახსნილ დოკუმენტს, სურათით, რომ მისგან ხელახლა დაიწყოთ.
+	File › Start Screen brings it back	ფაილი › საწყისი ეკრანი მას დააბრუნებს
+	Files go beside the document, in {folder}	ფაილები დოკუმენტის გვერდით, საქაღალდეში {folder} შეინახება
+	Files go to your downloads (several as one ZIP).	ფაილები თქვენს ჩამოტვირთვებში შეინახება (რამდენიმე — ერთ ZIP-ად).
+	Fills	შევსებები
+	Find Previous	წინას ძებნა
+	Follow system	სისტემის მიყოლა
+	Font to find	მოსაძებნი შრიფტი
+	Font to replace with	ჩამნაცვლებელი შრიფტი
+	Formats	ფორმატები
+	Frame labels	კადრების იარლიყები
+	Frame scripts and instance actions	კადრების სკრიპტები და ინსტანსების მოქმედებები
+	Frame to publish	გამოსაქვეყნებელი კადრი
+	Frame view	კადრების ხედი
+	Frame view: frame width and row height	კადრების ხედი: კადრის სიგანე და სტრიქონის სიმაღლე
+	Frame {a}	კადრი {a}
+	Frame {frame} · {layer} · {what}	კადრი {frame} · {layer} · {what}
+	Frame {frame}: {label}	კადრი {frame}: {label}
+	Frames in a grid on one PNG, with a JSON frame map beside it.	კადრები ბადედ ერთ PNG-ზე, გვერდით JSON კადრების რუკით.
+	Frames that repeat the one before are stored once, shown longer.	კადრები, რომლებიც წინას იმეორებს, ერთხელ ინახება და უფრო დიდხანს ჩანს.
+	Frames {a}–{b}	კადრები {a}–{b}
+	Front, three-quarter, side and back views side by side, on head-height guides eight heads tall	წინა, სამ მეოთხედში, გვერდითი და უკანა ხედები გვერდიგვერდ, თავის სიმაღლის დამხმარე ხაზებზე, რვა თავის სიმაღლით
+	Full HD video	Full HD ვიდეო
+	Get Layer Properties	შრის თვისებების მიღება
+	Go to Found Item	ნაპოვნ ელემენტზე გადასვლა
+	Go to the next result	შემდეგ შედეგზე გადასვლა
+	Go to the previous result	წინა შედეგზე გადასვლა
+	Green multiplier	მწვანის მამრავლი
+	Green offset	მწვანის წანაცვლება
+	Guide layer	დამხმარე შრე
+	Guides x	დამხმარე ხაზები x
+	Guides y	დამხმარე ხაზები y
+	HD video	HD ვიდეო
+button state	Hit	აქტიური არე
+	Hit: the area that answers the pointer, never shown (drawn over the other states while you edit them)	აქტიური არე: არე, რომელიც კურსორზე რეაგირებს; არასოდეს ჩანს (რედაქტირებისას სხვა მდგომარეობების ზემოდან იხატება)
+	HTML canvas	HTML canvas
+	Import Dropped Files	ჩაგდებული ფაილების იმპორტი
+	in	სად
+	In {folder}	საქაღალდეში {folder}
+	Include sound	ხმის ჩართვა
+	Include sounds	ხმების ჩართვა
+	Inside the editor: a web page can't open a window of its own	რედაქტორის შიგნით: ვებგვერდს საკუთარი ფანჯრის გახსნა არ შეუძლია
+	Inside the editor: this system can't open another window for it	რედაქტორის შიგნით: ეს სისტემა მისთვის სხვა ფანჯარას ვერ ხსნის
+	Instance names	ინსტანსების სახელები
+	Item to find	მოსაძებნი ელემენტი
+	Item to replace with	ჩამნაცვლებელი ელემენტი
+	Keep it at the top of the list	სიის თავში დატოვება
+	Keep these settings as a preset you can apply to any document	ამ პარამეტრების შენახვა პრესეტად, რომელსაც ნებისმიერ დოკუმენტზე გამოიყენებთ
+	keyframe	საკვანძო კადრი
+	Keys go to the movie	კლავიშები ფილმს გადაეცემა
+	label “{label}”	იარლიყი „{label}“
+	Layer Colour	შრის ფერი
+	Layer colour	შრის ფერი
+	Layer colour as hex	შრის ფერი hex-კოდით
+	Layer colour {hex}	შრის ფერი {hex}
+	Layer colour: its outlines and its bar on the timeline	შრის ფერი: მისი კონტურები და მისი ზოლი ტაიმლაინზე
+	Layer Height	შრის სიმაღლე
+	Layer height	შრის სიმაღლე
+	Layer name	შრის სახელი
+	Layer names	შრეების სახელები
+	Layer Properties	შრის თვისებები
+	Layer {layer}	შრე {layer}
+	Layer {layer} · x {x}, y {y} · {w} × {h} px	შრე {layer} · x {x}, y {y} · {w} × {h} px
+	Leaderboard banner	ლიდერბორდ-ბანერი
+	Left 9-slice guide	ცხრანაწილიანი მასშტაბირების მარცხენა დამხმარე ხაზი
+	Left out {files}: {why}	გამოტოვებულია {files}: {why}
+	Let it move down the list again	სიაში ისევ ჩამოწევის დაშვება
+	Lip-sync mouth chart	პირის ფორმების ცხრილი ტუჩების სინქრონიზაციისთვის
+	List a colour effect style's properties here; keying one adds it to the tween	ფერის ეფექტის სტილის თვისებების აქ ჩამოთვლა; რომელიმეზე ნიშნის დასმა მას ინტერპოლაციას დაუმატებს
+	List Templates	შაბლონების სია
+	Look in	სად ვეძებოთ
+	Loop forever	უსასრულო ციკლი
+	Lottie	Lottie
+	Mask layer	ნიღბის შრე
+	Match case	რეგისტრის გათვალისწინება
+	More…	მეტი…
+	motion tween	მოძრაობის ინტერპოლაცია
+	Move 9-Slice Guide	ცხრანაწილიანი მასშტაბირების დამხმარე ხაზის გადაადგილება
+	Movie Explorer	ფილმის მიმომხილველი
+	My Templates	ჩემი შაბლონები
+	My templates	ჩემი შაბლონები
+	New document from the template “{name}”	ახალი დოკუმენტი შაბლონიდან „{name}“
+	New from template {name}	შაბლონიდან შექმნა: {name}
+	New from Template…	შაბლონიდან შექმნა…
+	New preset name	ახალი პრესეტის სახელი
+	New {name}, {size}	ახალი {name}, {size}
+	No format is on in Publish Settings: turn one on first.	გამოქვეყნების პარამეტრებში არცერთი ფორმატი არ არის ჩართული: ჯერ ჩართეთ ერთი.
+	no frame	კადრი არ არის
+	No installer is available for this platform.	ამ პლატფორმისთვის ინსტალატორი არ არის ხელმისაწვდომი.
+	No recent files yet. Documents you open or save show here.	ბოლოს გახსნილი ფაილები ჯერ არ არის. დოკუმენტები, რომლებსაც ხსნით ან ინახავთ, აქ გამოჩნდება.
+	No text uses a font yet	შრიფტს ჯერ არცერთი ტექსტი არ იყენებს
+	not selected	არ არის მონიშნული
+	Nothing found	ვერაფერი მოიძებნა
+	Nothing matches the search.	ძიების შესაბამისი არაფერია.
+	Nothing to show: turn on more Show buttons.	საჩვენებელი არაფერია: ჩართეთ ჩვენების მეტი ღილაკი.
+	Off: it floats inside the editor. On Wayland the desktop places the window, so it can't open where it was last.	გამორთული: ის რედაქტორის შიგნით ცურავს. Wayland-ზე ფანჯარას სამუშაო მაგიდა განათავსებს, ამიტომ ის ბოლო ადგილას ვერ გაიხსნება.
+	Off: it floats inside the editor. The window opens where it was last.	გამორთული: ის რედაქტორის შიგნით ცურავს. ფანჯარა იქ იხსნება, სადაც ბოლოს იყო.
+	Off: it plays once and stops on the last frame	გამორთული: ერთხელ უკრავს და ბოლო კადრზე ჩერდება
+	Off: it plays the number of times you set, then stops on the last frame	გამორთული: უკრავს თქვენ მიერ მითითებულ რაოდენობაჯერ, შემდეგ ბოლო კადრზე ჩერდება
+	Off: the movie shows at its stage size	გამორთული: ფილმი სცენის ზომით ჩანს
+	Off: transparent	გამორთული: გამჭვირვალე
+	Off: what is on them, straight under the scene	გამორთული: რაც მათზეა, პირდაპირ სცენის ქვეშ
+	On {event}: {actions}	{event}: {actions}
+	One frame as a PNG image.	ერთი კადრი PNG გამოსახულებად.
+	One frame as an SVG drawing.	ერთი კადრი SVG ნახატად.
+	One PNG per frame, in a folder.	თითო PNG თითო კადრზე, საქაღალდეში.
+	One web page that plays the movie, buttons and actions included.	ერთი ვებგვერდი, რომელიც ფილმს უკრავს, ღილაკებითა და მოქმედებებით.
+	Onion skin is off: turn it on in the timeline header to see the frames around the playhead	ხახვის ფენები გამორთულია: დაკვრის კურსორის გარშემო კადრების სანახავად ჩართეთ ისინი ტაიმლაინის თავსართში
+	Onion Skin Layer	შრის ხახვის ფენები
+	Onion skin on every layer again	ხახვის ფენები ისევ ყველა შრეზე
+	Onion skin on {name} only (Alt-click it again for every layer)	ხახვის ფენები მხოლოდ {name}-ზე (ყველა შრისთვის ხელახლა დაწკაპეთ Alt-ით)
+	Onion skin this layer	ხახვის ფენები ამ შრეზე
+	Onion skin this layer (Alt-click: this layer only, again: every layer)	ხახვის ფენები ამ შრეზე (Alt-ით დაწკაპება: მხოლოდ ეს შრე, ხელახლა: ყველა შრე)
+	Onion skin {name}	ხახვის ფენები: {name}
+	Only a layer right under a mask layer can be masked	დანიღბვა მხოლოდ იმ შრეს შეიძლება, რომელიც ნიღბის შრის უშუალოდ ქვემოთაა
+	Only a layer right under a motion guide can be guided	მიმმართველზე მიბმა მხოლოდ იმ შრეს შეიძლება, რომელიც მოძრაობის მიმმართველის უშუალოდ ქვემოთაა
+	Open or create a document first, then drop drawings, images and sounds on its stage	ჯერ გახსენით ან შექმენით დოკუმენტი, შემდეგ მის სცენაზე ჩააგდეთ ნახატები, გამოსახულებები და ხმები
+	Open {name} (you'll be asked about unsaved changes)	{name}-ის გახსნა (შეუნახავი ცვლილებების შესახებ გკითხავთ)
+	Open {name}, pinned	{name}-ის გახსნა, ჩამაგრებული
+	Or drop a document anywhere on this window.	ან ჩააგდეთ დოკუმენტი ამ ფანჯრის ნებისმიერ ადგილას.
+	Outline colour	კონტურის ფერი
+button state	Over	კურსორის ქვეშ
+	Over: the button with the pointer over it	კურსორის ქვეშ: ღილაკი, როცა კურსორი მასზეა
+	Padding	შიდა დაშორება
+	Page title	გვერდის სათაური
+	Pick a size to start a new animation, or open one you made. Esc goes back to the document.	ახალი ანიმაციის დასაწყებად აირჩიეთ ზომა, ან გახსენით თქვენ მიერ შექმნილი. Esc დოკუმენტში დაგაბრუნებთ.
+	Pick a template to start a new document from. Esc goes back to the document.	აირჩიეთ შაბლონი, რომლითაც ახალ დოკუმენტს დაიწყებთ. Esc დოკუმენტში დაგაბრუნებთ.
+	Pick any colour in Layer Properties	ნებისმიერი ფერის არჩევა შრის თვისებებში
+	Pin to Recent Files	ბოლოს გახსნილ ფაილებში ჩამაგრება
+	Pinned files stay	ჩამაგრებული ფაილები რჩება
+	Place {what} on {layer} at frame {frame}	{what}-ის განთავსება შრეზე {layer}, კადრზე {frame}
+@plural	Placed {n} file on {layer} at frame {frame} — {undo} to undo|Placed {n} files on {layer} at frame {frame} — {undo} to undo	{n} ფაილი განთავსდა შრეზე {layer}, კადრზე {frame} — დასაბრუნებლად: {undo}|{n} ფაილი განთავსდა შრეზე {layer}, კადრზე {frame} — დასაბრუნებლად: {undo}
+@plural	Placed {n} file on {layer} at frame {frame}, in a new keyframe — {undo} to undo|Placed {n} files on {layer} at frame {frame}, in a new keyframe — {undo} to undo	{n} ფაილი განთავსდა შრეზე {layer}, კადრზე {frame}, ახალ საკვანძო კადრში — დასაბრუნებლად: {undo}|{n} ფაილი განთავსდა შრეზე {layer}, კადრზე {frame}, ახალ საკვანძო კადრში — დასაბრუნებლად: {undo}
+@plural	Placed {n} file on {layer} at frame {frame}, in the middle of the view — {undo} to undo|Placed {n} files on {layer} at frame {frame}, in the middle of the view — {undo} to undo	{n} ფაილი განთავსდა შრეზე {layer}, კადრზე {frame}, ხედის შუაში — დასაბრუნებლად: {undo}|{n} ფაილი განთავსდა შრეზე {layer}, კადრზე {frame}, ხედის შუაში — დასაბრუნებლად: {undo}
+	Play Test Movie in a window of its own	ფილმის შემოწმების დაკვრა ცალკე ფანჯარაში
+	Playback	დაკვრა
+	Playhead	დაკვრის კურსორი
+	Plays	დაკვრების რაოდენობა
+	PNG sequence	PNG თანმიმდევრობა
+	Properties…	თვისებები…
+	Publish	გამოქვეყნება
+@plural	Publish cancelled after {n} format|Publish cancelled after {n} formats	გამოქვეყნება გაუქმდა {n} ფორმატის შემდეგ|გამოქვეყნება გაუქმდა {n} ფორმატის შემდეგ
+	Publish report	გამოქვეყნების ანგარიში
+	Publish Settings	გამოქვეყნების პარამეტრები
+	Publish Settings…	გამოქვეყნების პარამეტრები…
+@plural	Publish the {n} format that is on|Publish the {n} formats that are on	ჩართული {n} ფორმატის გამოქვეყნება|ჩართული {n} ფორმატის გამოქვეყნება
+	Publish {format}	{format}-ის გამოქვეყნება
+	Published	გამოქვეყნებულია
+@plural	Published {n} format ({files} files)|Published {n} formats ({files} files)	გამოქვეყნდა {n} ფორმატი (ფაილი: {files})|გამოქვეყნდა {n} ფორმატი (ფაილი: {files})
+@plural	Published {n} format; {failed} failed. The report says why.|Published {n} formats; {failed} failed. The report says why.	გამოქვეყნდა {n} ფორმატი; ვერ მოხერხდა: {failed}. მიზეზი ანგარიშშია.|გამოქვეყნდა {n} ფორმატი; ვერ მოხერხდა: {failed}. მიზეზი ანგარიშშია.
+@plural	Published {n} format; {skipped} skipped (see the report)|Published {n} formats; {skipped} skipped (see the report)	გამოქვეყნდა {n} ფორმატი; გამოტოვებულია: {skipped} (იხილეთ ანგარიში)|გამოქვეყნდა {n} ფორმატი; გამოტოვებულია: {skipped} (იხილეთ ანგარიში)
+	Publishing	გამოქვეყნება
+	Publishing is already running	გამოქვეყნება უკვე მიმდინარეობს
+	Publishing is running	მიმდინარეობს გამოქვეყნება
+	Put {what} on {layer}'s keyframe at frame {frame}	{what}-ის ჩასმა შრის {layer} საკვანძო კადრში, კადრზე {frame}
+	Rectangle banner	მართკუთხა ბანერი
+	Red multiplier	წითლის მამრავლი
+	Red offset	წითლის წანაცვლება
+	Regular expression	რეგულარული გამოსახულება
+	Releases	გამოშვებები
+	Remove from Recent Files	ბოლოს გახსნილი ფაილებიდან ამოშლა
+	Replace All	ყველას ჩანაცვლება
+	Replace every result, as one step you can undo	ყველა შედეგის ჩანაცვლება, ერთ ნაბიჯად, რომლის დაბრუნებაც შეიძლება
+	Replace the current result, then go to the next	მიმდინარე შედეგის ჩანაცვლება და შემდეგზე გადასვლა
+	Replace with	ჩანაცვლება:
+@plural	Replaced {n} place — {undo} to undo|Replaced {n} places — {undo} to undo	ჩანაცვლდა {n} ადგილას — დასაბრუნებლად: {undo}|ჩანაცვლდა {n} ადგილას — დასაბრუნებლად: {undo}
+@plural	Replaced {n} place, left {skipped} as it was — {undo} to undo|Replaced {n} places, left {skipped} as they were — {undo} to undo	ჩანაცვლდა {n} ადგილას, უცვლელად დარჩა: {skipped} — დასაბრუნებლად: {undo}|ჩანაცვლდა {n} ადგილას, უცვლელად დარჩა: {skipped} — დასაბრუნებლად: {undo}
+	Replacement text	ჩამნაცვლებელი ტექსტი
+	Result {n} of {total}	შედეგი {n} / {total}
+	Right 9-slice guide	ცხრანაწილიანი მასშტაბირების მარჯვენა დამხმარე ხაზი
+	Sample animation	სანიმუშო ანიმაცია
+	Sample rate	დისკრეტიზაციის სიხშირე
+	Save it in this category	ამ კატეგორიაში შენახვა
+	Save Preset	პრესეტის შენახვა
+	Save Template	შაბლონის შენახვა
+	Save the document first: files go beside it.	ჯერ დოკუმენტი შეინახეთ: ფაილები მის გვერდით შეინახება.
+	Save the document first: Publish writes its files beside it.	ჯერ დოკუმენტი შეინახეთ: გამოქვეყნება ფაილებს მის გვერდით წერს.
+	Save your work and stop running tasks before installing an update.	განახლების დაინსტალირებამდე შეინახეთ ნამუშევარი და შეწყვიტეთ მიმდინარე ამოცანები.
+	Saved the preset “{name}”	პრესეტი „{name}“ შენახულია
+	Saved the template “{name}”. File › New from Template starts a document from it.	შაბლონი „{name}“ შენახულია. ფაილი › შაბლონიდან შექმნა მისგან ახალ დოკუმენტს იწყებს.
+	Scale to the browser window	ბრაუზერის ფანჯარაზე მასშტაბირება
+	Scaled instances keep the corners outside the guides unscaled, stretch the edges one way and the centre both ways (for buttons and panels). Edit the symbol to drag the guides	მასშტაბირებული ინსტანსები დამხმარე ხაზებს გარეთ მდებარე კუთხეებს უცვლელად ტოვებს, კიდეებს ერთი მიმართულებით წელავს, ცენტრს კი — ორივე მიმართულებით (ღილაკებისა და პანელებისთვის). დამხმარე ხაზების გადასათრევად სიმბოლოს რედაქტირება დაიწყეთ
+	Search for	რა მოიძებნოს
+	Search the Movie Explorer	ძიება ფილმის მიმომხილველში
+	selected	მონიშნულია
+	Selected {name}	მონიშნულია {name}
+	shape tween	ფორმის ინტერპოლაცია
+	Short	დაბალი
+	Show hit areas	აქტიური არეების ჩვენება
+	Show in the Movie Explorer	ფილმის მიმომხილველში ჩვენება
+	Show this layer's frames around the playhead while onion skin is on	ამ შრის კადრების ჩვენება დაკვრის კურსორის გარშემო, როცა ხახვის ფენები ჩართულია
+	Show this screen when AniCraft starts	ამ ეკრანის ჩვენება AniCraft-ის გაშვებისას
+	Six 2-second panels at 1920 × 1080, labelled Panel 1 to 6, with action- and title-safe areas	ექვსი 2-წამიანი პანელი 1920 × 1080 ზომით, წარწერებით „Panel 1“–„Panel 6“, მოქმედებისა და სათაურის უსაფრთხო არეებით
+	Skipped	გამოტოვებული
+	Social	სოციალური ქსელები
+	Social square	სოციალური ქსელის კვადრატი
+	sound	ხმა
+	Sound, image or drawing	ხმა, გამოსახულება ან ნახატი
+	Sounds and bitmaps	ხმები და ბიტმაპები
+	Sounds on keyframes, and bitmaps	ხმები საკვანძო კადრებზე და ბიტმაპები
+	Sprite sheet	სპრაიტების ფურცელი
+	Square post	კვადრატული პოსტი
+	Stage colour as background	სცენის ფერი ფონად
+	Start Screen	საწყისი ეკრანი
+	Stop after the frame being made; formats not started don't run	შეჩერება იმ კადრის შემდეგ, რომელიც მზადდება; დაუწყებელი ფორმატები არ შესრულდება
+	Stopping…	ჩერდება…
+	Storyboard	სტორიბორდი
+	Storyboard 16:9	სტორიბორდი 16:9
+	Strokes	კონტურები
+	Symbol definitions	სიმბოლოების განსაზღვრებები
+	Symbol instance	სიმბოლოს ინსტანსი
+	Symbol: {name}	სიმბოლო: {name}
+	Take it off the list	სიიდან ამოღება
+	Template category	შაბლონის კატეგორია
+	Template deleted	შაბლონი წაიშალა
+	Template name	შაბლონის სახელი
+	Text field	ტექსტური ველი
+	Text fields	ტექსტური ველები
+	Text to find	მოსაძებნი ტექსტი
+	The colour of the layer's outlines and of its bar on the timeline	შრის კონტურებისა და ტაიმლაინზე მისი ზოლის ფერი
+	The current scene and every symbol in it	მიმდინარე სცენა და მასში არსებული ყველა სიმბოლო
+	The document that is open stays as it is	გახსნილი დოკუმენტი ისე რჩება, როგორც არის
+	The file's name	ფაილის სახელი
+@plural	The first {n} result|The first {n} results	პირველი {n} შედეგი|პირველი {n} შედეგი
+@plural	The first {n} row|The first {n} rows	პირველი {n} სტრიქონი|პირველი {n} სტრიქონი
+	The frame rate is for every new document made here. Change the size later in Modify › Document Settings.	კადრების სიხშირე აქ შექმნილ ყველა ახალ დოკუმენტზე ვრცელდება. ზომა მოგვიანებით შეცვალეთ: შეცვლა › დოკუმენტის პარამეტრები.
+	The frame the playhead is on	კადრი, რომელზეც დაკვრის კურსორია
+	The HTML page on, every other format off	HTML გვერდი ჩართულია, ყველა სხვა ფორმატი გამორთულია
+	The Library has none	ბიბლიოთეკაში არცერთი არ არის
+	The movie has no sounds yet, so Publish skips the audio.	ფილმს ჯერ ხმები არ აქვს, ამიტომ გამოქვეყნება აუდიოს გამოტოვებს.
+	The movie's sounds play in the page	ფილმის ხმები გვერდზე ჟღერს
+	The movie's sounds: Opus in WebM, AAC in MP4	ფილმის ხმები: Opus WebM-ში, AAC MP4-ში
+	The movie's soundtrack as a WAV file.	ფილმის ხმოვანი ბილიკი WAV ფაილად.
+	The movie: point, click and type to play it	ფილმი: დასაკრავად მიიტანეთ კურსორი, დაწკაპეთ და აკრიფეთ
+	The output is a folder; the frames in it are frame_00001.png and on.	შედეგი საქაღალდეა; მასში კადრებია frame_00001.png და შემდეგ.
+	The template keeps the document as it is now. The open document doesn't change.	შაბლონი დოკუმენტს ინახავს ისე, როგორიც ის ახლაა. გახსნილი დოკუმენტი არ იცვლება.
+	The update failed: {error}	განახლება ვერ მოხერხდა: {error}
+	The update worker stopped unexpectedly. Try checking again.	განახლების პროცესი მოულოდნელად შეწყდა. სცადეთ ხელახლა შემოწმება.
+	The whole document	მთელი დოკუმენტი
+	There is no settings folder to keep templates in on this system	ამ სისტემაზე პარამეტრების საქაღალდე, სადაც შაბლონები შეინახებოდა, არ არსებობს
+	these files	ეს ფაილები
+	This installation is managed externally. Update it with its package manager or open Releases.	ეს ინსტალაცია გარედან იმართება. განაახლეთ მისი პაკეტების მმართველით ან გახსენით „გამოშვებები“.
+	Tint amount	ტონირების ხარისხი
+	Tint blue	ტონირება: ლურჯი
+	Tint colour	ტონირების ფერი
+	Tint green	ტონირება: მწვანე
+	Tint red	ტონირება: წითელი
+	Tiny	ძალიან პატარა
+	Title card	სათაურის კადრი
+	to	-მდე
+	Top 9-slice guide	ცხრანაწილიანი მასშტაბირების ზედა დამხმარე ხაზი
+	Turn a format on first	ჯერ ჩართეთ ერთი ფორმატი
+	Type what to find in Find and Replace	ძებნასა და ჩანაცვლებაში აკრიფეთ, რა მოიძებნოს
+	Type what to find: results show as you type.	აკრიფეთ, რა მოიძებნოს: შედეგები აკრეფისას ჩნდება.
+	Up: the button as it first shows	ჩვეულებრივი: ღილაკი, როგორც ის თავიდან ჩანს
+	Update and restart	განახლება და გადატვირთვა
+	Update ready. Restarting…	განახლება მზადაა. გადატვირთვა…
+	Updated the preset “{name}”	პრესეტი „{name}“ განახლდა
+	Updated to {version}.	განახლდა {version} ვერსიამდე.
+	Use Releases or your package manager to update this installation.	ამ ინსტალაციის გასაახლებლად გამოიყენეთ „გამოშვებები“ ან თქვენი პაკეტების მმართველი.
+	Use the format's usual name: {name}	გამოიყენეთ ფორმატის ჩვეული სახელი: {name}
+	Vertical story	ვერტიკალური სთორი
+	View as outlines in the layer's colour (on the stage only)	კონტურებად ჩვენება შრის ფერში (მხოლოდ სცენაზე)
+	View layer as outlines	შრის კონტურებად ჩვენება
+	Waiting	ელოდება
+	Walk cycle	სიარულის ციკლი
+	WebM or MP4 video, made with your ffmpeg (ffmpeg.org).	WebM ან MP4 ვიდეო, თქვენი ffmpeg-ით შექმნილი (ffmpeg.org).
+	Went to {row}	გადასვლა: {row}
+	What the Movie Explorer shows	რას აჩვენებს ფილმის მიმომხილველი
+	What to search for	რა მოიძებნოს
+	Where to search	სად მოიძებნოს
+	Whole word	მთლიანი სიტყვა
+	Working…	მუშავდება…
+	You have {n} presets, the most there can be: delete one first	გაქვთ {n} პრესეტი, რაც მაქსიმუმია: ჯერ ერთი წაშალეთ
+	You're up to date.	უახლეს ვერსიას იყენებთ.
+	Your own templates are kept in a folder on your computer: save them in the desktop app.	თქვენი შაბლონები ინახება საქაღალდეში თქვენს კომპიუტერზე: შეინახეთ ისინი სამაგიდო აპში.
+	Your templates are kept in a folder on your computer: use the desktop app (the built-in templates work here)	თქვენი შაბლონები ინახება საქაღალდეში თქვენს კომპიუტერზე: გამოიყენეთ სამაგიდო აპი (ჩაშენებული შაბლონები აქაც მუშაობს)
+	{bits}-bit	{bits} ბიტი
+	{description} · {fps} fps	{description} · {fps} კადრი/წმ
+	{detail} · locked	{detail} · ჩაკეტილია
+	{done}. Left out {file}: {why}	{done}. გამოტოვებულია {file}: {why}
+	{format} output name	{format}: შედეგის სახელი
+	{fps} fps	{fps} კადრი/წმ
+	{frames}: {what}	{frames}: {what}
+	{instance} ({bitmap})	{instance} ({bitmap})
+	{instance} ({symbol})	{instance} ({symbol})
+	{kind}: {row}	{kind}: {row}
+	{kind}: {row}, closed	{kind}: {row}, დაკეცილი
+	{kind}: {row}, open	{kind}: {row}, გაშლილი
+	{kind}: {symbol}	{kind}: {symbol}
+	{layer} holds an armature: drop on another layer	{layer} ჩონჩხს შეიცავს: ჩააგდეთ სხვა შრეზე
+	{layer} is a folder: drop on one of its layers	{layer} საქაღალდეა: ჩააგდეთ მის რომელიმე შრეზე
+	{layer} is locked: unlock it to drop onto it	{layer} ჩაკეტილია: მასზე ჩასაგდებად განბლოკეთ
+	{layer} is the camera layer: drop on a layer below it	{layer} კამერის შრეა: ჩააგდეთ მის ქვემოთ მდებარე შრეზე
+	{name} (missing)	{name} (აკლია)
+	{name} · {state} · Enter selects, Esc goes back to the stage	{name} · {state} · Enter მონიშნავს, Esc სცენაზე დაგაბრუნებთ
+	{name} · {what}	{name} · {what}
+	{name}, missing	{name}, აკლია
+@plural	{n} element on frame {frame}|{n} elements on frame {frame}	{n} ელემენტი კადრზე {frame}|{n} ელემენტი კადრზე {frame}
+@plural	{n} file|{n} files	{n} ფაილი|{n} ფაილი
+@plural	{n} format on|{n} formats on	ჩართულია {n} ფორმატი|ჩართულია {n} ფორმატი
+@plural	{n} keyframe span on {name}|{n} keyframe spans on {name}	საკვანძო კადრების {n} მონაკვეთი {name}-ზე|საკვანძო კადრების {n} მონაკვეთი {name}-ზე
+@plural	{n} more element is not listed: pick it on the stage, or use Select All or Find|{n} more elements are not listed: pick them on the stage, or use Select All or Find	კიდევ {n} ელემენტი სიაში არ არის: აირჩიეთ ის სცენაზე, ან გამოიყენეთ „ყველაფრის მონიშვნა“ ან „ძებნა“|კიდევ {n} ელემენტი სიაში არ არის: აირჩიეთ ისინი სცენაზე, ან გამოიყენეთ „ყველაფრის მონიშვნა“ ან „ძებნა“
+@plural	{n} more span is not listed: go there with , and . or Home and End|{n} more spans are not listed: go there with , and . or Home and End	კიდევ {n} მონაკვეთი სიაში არ არის: გადადით მასზე , და . ან Home და End კლავიშებით|კიდევ {n} მონაკვეთი სიაში არ არის: გადადით მათზე , და . ან Home და End კლავიშებით
+@plural	{n} result|{n} results	{n} შედეგი|{n} შედეგი
+@plural	{n} row|{n} rows	{n} სტრიქონი|{n} სტრიქონი
+	{path} is no longer there	{path} აღარ არსებობს
+	{path}, beside the document once it is saved	{path}, დოკუმენტის გვერდით, როცა ის შეინახება
+	{place} › {layer}	{place} › {layer}
+	{place} › {layer}, frame {frame}	{place} › {layer}, კადრი {frame}
+	{row}\nDouble-click to go there	{row}\nგადასასვლელად ორჯერ დაწკაპეთ
+	{version} is available.	ხელმისაწვდომია {version}.
+@plural	{what} · {n} element selected|{what} · {n} elements selected	{what} · მონიშნულია {n} ელემენტი|{what} · მონიშნულია {n} ელემენტი
+	{what}, {field}, {place}	{what}, {field}, {place}
 	+ Layer	+ შრე
 @plural	+{n} more|+{n} more	+{n} სხვა|+{n} სხვა
 	// Type or paste a frame script	// აკრიფეთ ან ჩასვით კადრის სკრიპტი
