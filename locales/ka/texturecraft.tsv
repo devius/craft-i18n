@@ -108,10 +108,10 @@
 	Shift + RMB drag	Shift + მარჯვენა ღილაკით გადატანა
 	Smart mask saved to {path}	ჭკვიანი ნიღაბი შენახულია: {path}
 	Smudge on {layer}	გადღაბნა შრეზე {layer}
-	Solo layer	შრის იზოლირებული ჩვენება
-	Solo layer without its mask	შრის იზოლირებული ჩვენება ნიღბის გარეშე
-	Solo: {layer}	იზოლირებული: {layer}
-	Solo: {layer} (mask ignored)	იზოლირებული: {layer} (ნიღბის გარეშე)
+	Solo layer	შრის სოლო რეჟიმი
+	Solo layer without its mask	შრის სოლო რეჟიმი ნიღბის გარეშე
+	Solo: {layer}	სოლო: {layer}
+	Solo: {layer} (mask ignored)	სოლო: {layer} (ნიღბის გარეშე)
 	Texture set '{name}' is not active for painting. Select it in the Texture Sets list.	ტექსტურების ნაკრები „{name}“ ხატვისთვის აქტიური არ არის. აირჩიეთ ის ტექსტურების ნაკრებების სიაში.
 	That name is taken	ეს სახელი დაკავებულია
 	The last edit of the template "{name}" is not saved: {error}. Switching away drops it.	შაბლონის „{name}“ ბოლო ცვლილება არ შეინახა: {error}. სხვაზე გადასვლისას ის დაიკარგება.
