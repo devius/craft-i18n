@@ -11,6 +11,1402 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
+	"{key}" is not part of a theme file.	„{key}“ თემის ფაილის ნაწილი არ არის.
+	"{key}" must be a short line of text, up to {max} characters.	„{key}“ ტექსტის მოკლე სტრიქონი უნდა იყოს, არაუმეტეს {max} სიმბოლოსი.
+	(missing)	(აკლია)
+	--launch-profile and --profile-root must be supplied together	--launch-profile და --profile-root ერთად უნდა იყოს მითითებული
+	1 keys every frame that changes; 2 animates on twos, and so on	1 — საკვანძო კადრი ყველა კადრზე, სადაც მნიშვნელობა იცვლება; 2 — ანიმაცია ყოველ მეორე კადრზე და ასე შემდეგ
+	? Help for {panel}	? დახმარება: {panel}
+	A bitmap fill can't be a swatch: swatches hold colours and gradients.	ბიტმაპით შევსება ფერის ნიმუში ვერ იქნება: ფერის ნიმუშები ფერებსა და გრადიენტებს შეიცავს.
+	A black stroke and a white fill	შავი კონტური და თეთრი შევსება
+	A bone ends on another symbol instance or a shape: release over the one it should move.	ძვალი სხვა სიმბოლოს ინსტანსზე ან ფიგურაზე მთავრდება: გაუშვით იმაზე, რომელიც უნდა ამოძრაოს.
+	A broad stroke with a ragged, worn edge.	ფართო მონასმი დაკბილული, გაცვეთილი კიდით.
+	A change takes effect the next time AniCraft starts. If a way doesn't work, AniCraft starts with the next one.	ცვლილება ძალაში AniCraft-ის შემდეგი გაშვებისას შევა. თუ რომელიმე გზა არ მუშაობს, AniCraft შემდეგით გაეშვება.
+	A chisel-tipped marker of one width, whatever the pressure.	ირიბწვერიანი მარკერი ერთი სიგანით, დაწოლის მიუხედავად.
+	A column of a data table drives one of this instance's properties, frame by frame	მონაცემთა ცხრილის სვეტი ამ ინსტანსის ერთ-ერთ თვისებას მართავს, კადრიდან კადრამდე
+	A file with this name is already there. Replace it? This can't be undone.	ამ სახელის ფაილი უკვე არსებობს. ჩავანაცვლო? ამის დაბრუნება შეუძლებელია.
+	A flat nib at 45°: thick and thin strokes by direction.	ბრტყელი წვერი 45°-ზე: სქელი და თხელი მონასმები მიმართულების მიხედვით.
+	A keyframe on the layer wherever the value changes, as if you had set each by hand	საკვანძო კადრი შრეზე ყველგან, სადაც მნიშვნელობა იცვლება, თითქოს თითოეული ხელით დაგესვათ
+	A leaning pen paints wider, up to twice as wide lying flat	დახრილი კალამი უფრო განიერად ხატავს, გაწოლილი კი — ორჯერ განიერადაც
+	A light touch already paints wide	მსუბუქი შეხებაც კი განიერად ხატავს
+	A line whose width you can shape with the Width tool.	ხაზი, რომლის სიგანესაც სიგანის ხელსაწყოთი მოარგებთ.
+	A locked guide layer under the layer you are on shows the video for {frames} frames from frame {from}. Nothing is added to the document but the file's name; frames are read as you go and kept within {memory}.	თქვენი მიმდინარე შრის ქვემოთ ჩაკეტილი დამხმარე შრე ვიდეოს {frames} კადრის განმავლობაში აჩვენებს, კადრი {from}-დან. დოკუმენტს ფაილის სახელის გარდა არაფერი ემატება; კადრები საჭიროებისამებრ იკითხება და {memory}-ის ფარგლებში ინახება.
+	A locked guide layer under your artwork shows the video as you scrub and play. The video stays a file on this computer and is never in the movie or an export	თქვენი ნახატის ქვემოთ ჩაკეტილი დამხმარე შრე ვიდეოს გადახვევისა და დაკვრისას აჩვენებს. ვიდეო ამ კომპიუტერზე ფაილად რჩება და არასოდეს ხვდება ფილმში ან ექსპორტში
+	A menu entry of AniCraft's name that AniCraft didn't add is there; it is left as it is	მენიუში არის AniCraft-ის სახელის ჩანაწერი, რომელიც AniCraft-ს არ დაუმატებია; ის უცვლელად რჩება
+	A paper grain shows through the paint, like charcoal on rough paper. The grain stays put on the stage, so strokes over each other share it	საღებავში ქაღალდის მარცვლოვნება მოჩანს, როგორც ნახშირი უხეშ ქაღალდზე. მარცვლოვნება სცენაზე უძრავად რჩება, ამიტომ ერთმანეთზე გადადებული მონასმები მას იზიარებენ
+	A round brush that swells from a point and thins back to one.	მრგვალი ფუნჯი, რომელიც წერტილიდან სქელდება და ისევ წერტილამდე თხელდება.
+	A smooth inking line that follows a light touch and tapers at both ends.	გლუვი სამელნე ხაზი, რომელიც მსუბუქ შეხებას მიჰყვება და ორივე ბოლოში წაწვეტებულია.
+	A soft, broad stroke with the paper's grain showing through; it follows the pen's tilt.	რბილი, ფართო მონასმი, რომელშიც ქაღალდის მარცვლოვნება მოჩანს; კალმის დახრას მიჰყვება.
+	A solid colour, from clear to opaque	ერთიანი ფერი, გამჭვირვალიდან გაუმჭვირვალემდე
+	A symbol's first frame is set with keyframes	სიმბოლოს პირველი კადრი საკვანძო კადრებით დგინდება
+	A theme is a small file that names colours for the interface's roles. A theme whose text would be hard to read is not used, and says which colours to change.	თემა პატარა ფაილია, რომელიც ინტერფეისის როლებისთვის ფერებს განსაზღვრავს. თემა, რომლის ტექსტიც ძნელად წასაკითხი იქნებოდა, არ გამოიყენება და მიუთითებს, რომელი ფერები უნდა შეიცვალოს.
+	A thin line with short tapered ends; it takes a firm press to paint wide.	თხელი ხაზი მოკლე წაწვეტებული ბოლოებით; განიერად დასახატად ძლიერი დაჭერაა საჭირო.
+	About	პროგრამის შესახებ
+	About AniCraft Nightly	AniCraft Nightly-ის შესახებ
+	Add AniCraft to your applications menu?	დაემატოს AniCraft აპლიკაციების მენიუს?
+	Add Bone in Shape	ძვლის დამატება ფიგურაში
+	Add Corner Point	კუთხის წერტილის დამატება
+	Add Ease Point	შენელების წერტილის დამატება
+	Add Guide…	დამხმარე ხაზის დამატება…
+	Add Reference Layer	საორიენტაციო შრის დამატება
+	Add Saved Command from File	შენახული ბრძანების ფაილიდან დამატება
+	Add Swatch	ფერის ნიმუშის დამატება
+	Add Warp Mesh	გაღუნვის ბადის დამატება
+	Add Warp Pin	გაღუნვის სამაგრის დამატება
+	Add a saved command (a .json file)	შენახული ბრძანების დამატება (.json ფაილი)
+	Add a set of characters to embed	ჩასაშენებელი სიმბოლოების ნაკრების დამატება
+	Add change event	ცვლილების მოვლენის დამატება
+	Add from File…	ფაილიდან დამატება…
+	Add guide	დამხმარე ხაზის დამატება
+	Add the copied filters after these	დაკოპირებული ფილტრების დამატება ამათ შემდეგ
+	Add the fill as a swatch	შევსების დამატება ფერის ნიმუშად
+	Add the presets in a filter preset file (.json)	ფილტრის პრესეტების ფაილში (.json) არსებული პრესეტების დამატება
+	Add the stroke colour as a swatch	კონტურის ფერის დამატება ფერის ნიმუშად
+	Add the swatches in a swatch file (.json) or a GIMP palette (.gpl)	ფერის ნიმუშების ფაილში (.json) ან GIMP-ის პალიტრაში (.gpl) არსებული ფერის ნიმუშების დამატება
+	Add to Applications Menu	აპლიკაციების მენიუში დამატება
+	Add to Menu	მენიუში დამატება
+	Added a bone from the shape to the instance: it follows the shape's bones. Drag bones or the instance with the Selection tool to pose them together. {undo} to undo.	ფიგურიდან ინსტანსამდე ძვალი დაემატა: ის ფიგურის ძვლებს მიჰყვება. ერთად პოზის მისაცემად გადაათრიეთ ძვლები ან ინსტანსი მონიშვნის ხელსაწყოთი. დასაბრუნებლად: {undo}.
+	Added a bone inside the shape; its points follow the nearest bones. Drag a bone with the Selection tool to bend it, or adjust the points with the Bind tool. {undo} to undo.	ფიგურის შიგნით ძვალი დაემატა; მისი წერტილები უახლოეს ძვლებს მიჰყვება. მოსახრელად გადაათრიეთ ძვალი მონიშვნის ხელსაწყოთი, ან წერტილები მიბმის ხელსაწყოთი მოარგეთ. დასაბრუნებლად: {undo}.
+	Added a bone to the shape: it moves as a whole. Drag from this bone's end inside the shape to give it bones of its own. {undo} to undo.	ფიგურას ძვალი დაემატა: ის მთლიანად მოძრაობს. საკუთარი ძვლების მისაცემად გადაათრიეთ ამ ძვლის ბოლოდან ფიგურის შიგნით. დასაბრუნებლად: {undo}.
+	Added a bone. Drag a bone or an instance with the Selection tool to pose the armature. {undo} to undo.	ძვალი დაემატა. ჩონჩხისთვის პოზის მისაცემად გადაათრიეთ ძვალი ან ინსტანსი მონიშვნის ხელსაწყოთი. დასაბრუნებლად: {undo}.
+	Added a guide. Drag it with the Selection tool to move it, or back onto a ruler to delete it. {undo} to undo.	დამხმარე ხაზი დაემატა. გადასაადგილებლად გადაათრიეთ ის მონიშვნის ხელსაწყოთი, წასაშლელად კი — ისევ სახაზავზე. დასაბრუნებლად: {undo}.
+	Added after scaling. The result is the property: pixels, percent, degrees or a frame counted from 0	ემატება მასშტაბირების შემდეგ. შედეგი თვისების მნიშვნელობაა: პიქსელები, პროცენტი, გრადუსები ან 0-დან დათვლილი კადრი
+	Added “{name}” to your commands	„{name}“ თქვენს ბრძანებებს დაემატა
+	Added: the menu starts this AppImage and it opens your .anicraft, .fla and .xfl files	დაემატა: მენიუ ამ AppImage-ს უშვებს, ის კი თქვენს .anicraft, .fla და .xfl ფაილებს ხსნის
+	Adds the brushes in a brush set file to yours	ფუნჯების ნაკრების ფაილში არსებულ ფუნჯებს თქვენსას უმატებს
+	Advanced	დამატებითი
+	After a timeline jump the keys can drift from this sound. Stream sync keeps them locked.	ტაიმლაინზე გადახტომის შემდეგ საკვანძო კადრები შეიძლება ამ ხმას ასცდეს. ნაკადური სინქრონიზაცია მათ მყარად აკავშირებს.
+	Align Panel	სწორების პანელი
+	All	ყველა
+	Alpha: 0 % is clear, 100 % opaque	ალფა: 0 % გამჭვირვალეა, 100 % — გაუმჭვირვალე
+	Always snap	ყოველთვის მიბმა
+	An assistant can edit this document through a control port on this computer. Its edits appear here at once and undo like your own. Started with --control; close AniCraft to turn it off.	ასისტენტს შეუძლია ამ დოკუმენტის რედაქტირება ამ კომპიუტერზე მართვის პორტის გავლით. მისი ცვლილებები აქ მაშინვე ჩანს და თქვენი ცვლილებებივით ბრუნდება. გაშვებულია --control-ით; გამოსართავად დახურეთ AniCraft.
+	An export format: find it in File › Export	ექსპორტის ფორმატი: იპოვეთ „ფაილი › ექსპორტირება“-ში
+	An open jaw: ah, as in father and cat	ღია ყბა: „ა“, როგორც სიტყვებში father და cat
+	Analyse Sound	ხმის ანალიზი
+	AniCraft	AniCraft
+	AniCraft Nightly	AniCraft Nightly
+	AniCraft Nightly could not record its session health in its profile. You can still edit, but an abnormal exit is not noticed.	AniCraft Nightly-მ სესიის მდგომარეობა თავის პროფილში ვერ ჩაწერა. რედაქტირება მაინც შეგიძლიათ, მაგრამ ავარიული დასრულება არ შეინიშნება.
+	AniCraft Nightly is updated by ArtCraft Launcher. Change its version there.	AniCraft Nightly-ს ArtCraft Launcher აახლებს. ვერსია იქ შეცვალეთ.
+	AniCraft couldn't open its window with this computer's graphics driver ({why}). Updating the graphics driver usually helps.	AniCraft-მა ამ კომპიუტერის ვიდეოდრაივერით ფანჯარა ვერ გახსნა ({why}). როგორც წესი, ვიდეოდრაივერის განახლება შველის.
+	AniCraft couldn't open its window with this computer's graphics driver ({why}). Updating the graphics driver usually helps. If it doesn't, please attach this file to a bug report: {log}	AniCraft-მა ამ კომპიუტერის ვიდეოდრაივერით ფანჯარა ვერ გახსნა ({why}). როგორც წესი, ვიდეოდრაივერის განახლება შველის. თუ არ უშველა, გთხოვთ, ეს ფაილი შეცდომის ანგარიშს დაურთოთ: {log}
+	AniCraft couldn't start	AniCraft ვერ გაეშვა
+	AniCraft is in your applications menu, and opens .anicraft, .fla and .xfl files. Preferences › About removes it.	AniCraft თქვენს აპლიკაციების მენიუშია და .anicraft, .fla და .xfl ფაილებს ხსნის. ამოსაშლელად: „პარამეტრები › პროგრამის შესახებ“.
+	AniCraft reads video with ffmpeg, which is not on this computer: install it from ffmpeg.org.	AniCraft ვიდეოს ffmpeg-ით კითხულობს, რომელიც ამ კომპიუტერზე არ არის: დააინსტალირეთ ის ffmpeg.org-დან.
+	AniCraft reads video with the ffmpeg on this computer and holds no video decoder of its own. ffmpeg is free: install it from ffmpeg.org (or with your system's package manager), then import again.	AniCraft ვიდეოს ამ კომპიუტერზე არსებული ffmpeg-ით კითხულობს და საკუთარი ვიდეოდეკოდერი არ აქვს. ffmpeg უფასოა: დააინსტალირეთ ის ffmpeg.org-დან (ან თქვენი სისტემის პაკეტების მმართველით) და შემდეგ ხელახლა შემოიტანეთ.
+	AniCraft tries the best way for this computer first, and the next one if a way doesn't work.	AniCraft ჯერ ამ კომპიუტერისთვის საუკეთესო გზას ცდის, ხოლო თუ ის არ მუშაობს — შემდეგს.
+	Animate	ანიმირება
+	Animator	ანიმატორი
+	Applications Menu Status	აპლიკაციების მენიუს სტატუსი
+	Applications menu	აპლიკაციების მენიუ
+	Apply Filter Preset	ფილტრის პრესეტის გამოყენება
+	Apply Swatch	ფერის ნიმუშის გამოყენება
+	Apply to Fill	შევსებაზე გამოყენება
+	Apply to Stroke	კონტურზე გამოყენება
+	Apply: {filters} (replaces the filters)	გამოყენება: {filters} (ფილტრებს ანაცვლებს)
+	Areas of colour smaller than this many pixels join their neighbour	ამდენ პიქსელზე მცირე ფერადი არეები მეზობელს უერთდება
+	Asset Warp	რესურსის გაღუნვა
+	At the loudest	ყველაზე ხმამაღალ კადრზე
+	Attach	მიმაგრება
+	Attach Layer to Camera	შრის კამერაზე მიმაგრება
+	Attach Layer to Camera: the layer stays where it is on screen while the camera moves	შრის კამერაზე მიმაგრება: კამერის მოძრაობისას შრე ეკრანზე თავის ადგილზე რჩება
+	Attach Layer to Camera: the layer stays where it is on screen while the camera moves (titles, HUDs)	შრის კამერაზე მიმაგრება: კამერის მოძრაობისას შრე ეკრანზე თავის ადგილზე რჩება (სათაურები, HUD-ები)
+	Attach Text to Path	ტექსტის ტრაექტორიაზე მიმაგრება
+	Attach layer to camera	შრის კამერაზე მიმაგრება
+	Attach to Path	ტრაექტორიაზე მიმაგრება
+	Attach to Path cancelled.	ტრაექტორიაზე მიმაგრება გაუქმდა.
+	Attach {layer} to camera	{layer}: კამერაზე მიმაგრება
+	Attach {name} to camera	{name}: კამერაზე მიმაგრება
+	Audio	აუდიო
+	Audio Scrubbing	ხმა გადახვევისას
+	Audio scrubbing	ხმა გადახვევისას
+	Auto Lip-Sync	ტუჩების ავტოსინქრონიზაცია
+	Auto Lip-Sync needs an instance of a graphic symbol with a frame for each mouth shape (File › New from Template has a Lip-sync mouth chart).	ტუჩების ავტოსინქრონიზაციას სჭირდება გრაფიკული სიმბოლოს ინსტანსი, რომელსაც პირის თითოეული ფორმისთვის თითო კადრი აქვს („ფაილი › შაბლონიდან შექმნა“-ში არის პირის ფორმების ცხრილი ტუჩების სინქრონიზაციისთვის).
+	Auto Lip-Sync: a sound on the timeline picks this symbol's frame for each mouth shape	ტუჩების ავტოსინქრონიზაცია: ტაიმლაინზე არსებული ხმა პირის თითოეული ფორმისთვის ამ სიმბოლოს კადრს ირჩევს
+	Auto Lip-Sync: the speech picks the frames of a graphic symbol of mouth poses	ტუჩების ავტოსინქრონიზაცია: მეტყველება ირჩევს პირის პოზების გრაფიკული სიმბოლოს კადრებს
+	Auto Lip-Sync…	ტუჩების ავტოსინქრონიზაცია…
+	Auto lip-sync	ტუჩების ავტოსინქრონიზაცია
+	Automatic	ავტომატური
+	Back	გადაცდენითი
+	Back to lines of text, where the text starts	ისევ ტექსტის სტრიქონებად, ტექსტის დასაწყისის ადგილზე
+	Back to the stage as it is: centred, 100 %, no turn, no colour effect	სცენის თავდაპირველ მდგომარეობაზე დაბრუნება: ცენტრში, 100 %, შემობრუნებისა და ფერის ეფექტის გარეშე
+	Back to the workspace as built or saved	სამუშაო სივრცის ჩაშენებულ ან შენახულ მდგომარეობაზე დაბრუნება
+	Bake Data to Keyframes	მონაცემების საკვანძო კადრებში ჩაწერა
+	Bake to Keyframes	საკვანძო კადრებში ჩაწერა
+	Between	შორის
+	Between rows	სტრიქონებს შორის
+	Between two rows: Linear goes straight from one value to the next; Step holds each row's value until the next row	ორ სტრიქონს შორის: „წრფივი“ ერთი მნიშვნელობიდან შემდეგზე პირდაპირ გადადის; „საფეხურებრივი“ თითოეული სტრიქონის მნიშვნელობას შემდეგ სტრიქონამდე ინარჩუნებს
+	Bind	მიბმა
+	Bind Points	წერტილების მიბმა
+	Bind Tool	მიბმის ხელსაწყო
+	Bind to Data	მონაცემებზე მიბმა
+	Bind to Data…	მონაცემებზე მიბმა…
+	Bind tool	მიბმის ხელსაწყო
+	Bindings still read columns that are gone: {names}.	მიბმები ჯერ კიდევ კითხულობს სვეტებს, რომლებიც აღარ არსებობს: {names}.
+	Binds every point of the shape to its nearest bones again, dropping changes made with the Bind tool	ფიგურის ყველა წერტილს ხელახლა მიაბამს უახლოეს ძვლებს და მიბმის ხელსაწყოთი შეტანილ ცვლილებებს აუქმებს
+	Bitmap fill: a Library image, tiled	ბიტმაპით შევსება: ბიბლიოთეკის გამოსახულება, მოზაიკურად
+	Black and White	შავ-თეთრი
+	Blue	ლურჯი
+	Blur X	გაბუნდოვნება X
+	Blur Y	გაბუნდოვნება Y
+	Bone Spring	ძვლის ზამბარა
+	Bone weight at the point	ძვლის წონა წერტილში
+	Both channels	ორივე არხი
+	Bounce	ხტუნვა
+	Box	ჩარჩო
+	Browse…	არჩევა…
+	Brush Library	ფუნჯების ბიბლიოთეკა
+	Brush Presets	ფუნჯის პრესეტები
+	Brush name	ფუნჯის სახელი
+	Brush preset	ფუნჯის პრესეტი
+	Brush set	ფუნჯების ნაკრები
+	Built from commit {commit}	აწყობილია კომიტიდან {commit}
+	Built-in	ჩაშენებული
+	Built-in Presets	ჩაშენებული პრესეტები
+	Built-in workspaces can be reset but not deleted	ჩაშენებული სამუშაო სივრცეების ჩამოყრა შეიძლება, წაშლა — არა
+	Built-in workspaces can be reset but not deleted. Save Workspace… adds one of your own.	ჩაშენებული სამუშაო სივრცეების ჩამოყრა შეიძლება, წაშლა — არა. „სამუშაო სივრცის შენახვა…“ თქვენს საკუთარს დაამატებს.
+	CPU (GPU stopped)	CPU (GPU შეჩერდა)
+	CPU (GPU stopped; trying again soon)	CPU (GPU შეჩერდა; მალე ხელახლა ვცდით)
+	Camera Colour Effect	კამერის ფერის ეფექტი
+	Camera colour effect style	კამერის ფერის ეფექტის სტილი
+	Can be distant	შეიძლება შორს იყოს
+	Category	კატეგორია
+	Cells along the artwork's longer side: more bends more smoothly, fewer is faster	უჯრები ნახატის გრძელი მხრის გასწვრივ: მეტი — უფრო გლუვად იღუნება, ნაკლები — უფრო სწრაფია
+	Chalk	ცარცი
+	Changes apply to the selection and to new drawing.	ცვლილებები მონიშნულსა და ახალ ნახატზე ვრცელდება.
+	Channel	არხი
+	Channel measured	გასაზომი არხი
+	Character	სიმბოლო
+	Character position	სიმბოლოს პოზიცია
+	Characters	სიმბოლოები
+	Characters to embed	ჩასაშენებელი სიმბოლოები
+	Charcoal	ნახშირი
+	Check for Updates	განახლებების შემოწმება
+	Choose the video file again: where it moved to, or another video	ხელახლა აირჩიეთ ვიდეოფაილი: იქ, სადაც ის გადაიტანეს, ან სხვა ვიდეო
+	Choose which points of the shape follow this bone	აირჩიეთ, ფიგურის რომელი წერტილები მიჰყვეს ამ ძვალს
+	Circ	წრიული
+	Classic Ease	კლასიკური შენელება
+	Classic Ease {strength}	კლასიკური შენელება {strength}
+	Classic ease strength	კლასიკური შენელების სიძლიერე
+	Clear Guides	დამხმარე ხაზების გასუფთავება
+	Clear Recent Files	ბოლოს გახსნილი ფაილების სიის გასუფთავება
+	Clear Swatches	ფერის ნიმუშების გასუფთავება
+	Click a brush to draw with it in the Paint Brush.	დაწკაპეთ ფუნჯზე, რომ სახატავ ფუნჯში მისით ხატოთ.
+	Click a brush to paint with it in the Brush.	დაწკაპეთ ფუნჯზე, რომ ფუნჯის ხელსაწყოში მისით ხატოთ.
+	Click a shape or a bitmap to pin it (the first pin covers it with a warp mesh). Drag a pin to bend the artwork around the other pins; with one pin it moves. Click a pin and press Delete to remove it. A pin moved at another frame keys it, and pins tween.	დაწკაპეთ ფიგურაზე ან ბიტმაპზე მის დასამაგრებლად (პირველი სამაგრი მას გაღუნვის ბადით ფარავს). გადაათრიეთ სამაგრი, რომ ნახატი დანარჩენი სამაგრების გარშემო მოღუნოთ; ერთი სამაგრით ის გადაადგილდება. სამაგრის წასაშლელად დაწკაპეთ მასზე და დააჭირეთ Delete-ს. სხვა კადრზე გადაადგილებული სამაგრი საკვანძო კადრს სვამს, სამაგრები კი ინტერპოლირდება.
+	Click a shape or a bitmap with the Asset Warp tool to pin it; drag a pin to bend it around the others.	დაწკაპეთ ფიგურაზე ან ბიტმაპზე რესურსის გაღუნვის ხელსაწყოთი მის დასამაგრებლად; გადაათრიეთ სამაგრი, რომ ის დანარჩენების გარშემო მოღუნოთ.
+	Click a shape to set the text along its outline. Esc cancels.	დაწკაპეთ ფიგურაზე, რომ ტექსტი მისი კონტურის გასწვრივ განალაგოთ. Esc აუქმებს.
+	Click a shape to show its points; on a merged drawing, the points of everything connected to it. Drag points or handles to reshape (a shared point moves every shape that has it; a smooth point's handles stay in line, Alt moves one alone); drag a line or fill to move everything connected. Shift adds to the point selection, drag on empty space to marquee points, arrow keys nudge them. Double-click an edge to add a point, Delete removes points, and right-click makes a point smooth or a corner. A motion path's points edit the same way (its ends stay), and so does the path of text on a path (the text follows).	დაწკაპეთ ფიგურაზე მისი წერტილების საჩვენებლად; შერწყმულ ნახაზზე — ყველაფრის წერტილებს, რაც მასთან დაკავშირებულია. ფორმის შესაცვლელად გადაათრიეთ წერტილები ან სახელურები (საერთო წერტილი ყველა ფიგურას ამოძრავებს, რომელსაც ის აქვს; გლუვი წერტილის სახელურები ერთ ხაზზე რჩება, Alt ერთს ცალკე ამოძრავებს); ხაზის ან შევსების გადათრევა მასთან დაკავშირებულ ყველაფერს ამოძრავებს. Shift წერტილების მონიშნულს ამატებს, ცარიელ ადგილზე გადათრევა წერტილებს ჩარჩოთი მონიშნავს, ისრიანი ღილაკები მათ მცირედ გადაწევს. კიდეზე ორჯერ დაწკაპება წერტილს ამატებს, Delete წერტილებს შლის, მარჯვენა დაწკაპება კი წერტილს გლუვს ან კუთხოვანს ხდის. მოძრაობის ტრაექტორიის წერტილები ასევე რედაქტირდება (მისი ბოლოები ადგილზე რჩება), ისევე როგორც ტრაექტორიაზე განთავსებული ტექსტის ტრაექტორია (ტექსტი მას მიჰყვება).
+	Click a shape with a gradient or bitmap fill to show its handles. Drag the centre to move the fill, the square to change its width, the circle to change its size, the knob to rotate it (Shift: 15° steps) and, on a radial gradient, the triangle to move its focal point. A bitmap fill also has a square for its height and diamonds to skew it. Each drag is one undo step.	დაწკაპეთ გრადიენტით ან ბიტმაპით შევსებულ ფიგურაზე მისი სახელურების საჩვენებლად. შევსების გადასაადგილებლად გადაათრიეთ ცენტრი, სიგანის შესაცვლელად — კვადრატი, ზომის შესაცვლელად — წრე, შესაბრუნებლად — სახელური (Shift: 15°-იანი ბიჯით), რადიალურ გრადიენტზე კი ფოკუსის წერტილის გადასაადგილებლად — სამკუთხედი. ბიტმაპით შევსებას ასევე აქვს კვადრატი სიმაღლისთვის და რომბები დახრისთვის. თითოეული გადათრევა დაბრუნების ერთი ნაბიჯია.
+	Click a shape…	დაწკაპეთ ფიგურაზე…
+	Click again to delete it; this can't be undone	წასაშლელად კიდევ ერთხელ დაწკაპეთ; ამის დაბრუნება შეუძლებელია
+	Click the curve to add a point. Drag a point or handle; double-click a point for smooth or corner, right-click to delete it.	წერტილის დასამატებლად დაწკაპეთ მრუდზე. გადაათრიეთ წერტილი ან სახელური; გლუვი ან კუთხოვანი წერტილისთვის ორჯერ დაწკაპეთ წერტილზე, წასაშლელად — მარჯვენა ღილაკით.
+	Click the curve to add a point; drag points and handles. Keys: [ ] pick a point, arrows move it, S smooth or corner, + add, Delete remove.	წერტილის დასამატებლად დაწკაპეთ მრუდზე; გადაათრიეთ წერტილები და სახელურები. კლავიშები: [ ] — წერტილის არჩევა, ისრები — გადაადგილება, S — გლუვი ან კუთხოვანი, + — დამატება, Delete — წაშლა.
+	Click to add a colour stop. Drag a stop to move it, or off the bar to remove it. With a stop focused, the arrow keys move it and Delete removes it.	ფერის გადასვლის წერტილის დასამატებლად დაწკაპეთ. გადაათრიეთ წერტილი მის გადასაადგილებლად, ან ზოლიდან გარეთ — წასაშლელად. ფოკუსირებულ წერტილს ისრიანი კლავიშები გადააადგილებს, Delete კი შლის.
+	Click to apply; drag to move; right-click for more.	დაწკაპეთ გამოსაყენებლად; გადაათრიეთ გადასაადგილებლად; მეტისთვის — მარჯვენა ღილაკი.
+	Click to go back to this step · Ctrl+click picks it for Save As Command, Shift+click a range	დაწკაპეთ ამ ნაბიჯზე დასაბრუნებლად · Ctrl+დაწკაპება მას „ბრძანებად შენახვისთვის“ ირჩევს, Shift+დაწკაპება — დიაპაზონს
+	Click to place corner points, drag to pull smooth handles (Alt moves one handle, Shift keeps 45° steps). Click the first point to close; Enter, Esc or a double-click finishes. Click the last point to make it a corner, drag from it for a new handle, Alt-drag it to draw its curve again; Backspace removes it. On a selected path: click a point to make it a corner and again to delete it, click the outline to add a point, click an open end to continue it. Ctrl-click a path to select it. Points snap to points and lines while Snap to Objects is on.	დაწკაპეთ კუთხის წერტილების დასასმელად, გადაათრიეთ გლუვი სახელურების გამოსაწევად (Alt ერთ სახელურს ამოძრავებს, Shift 45°-იან ბიჯს ინარჩუნებს). შესაკრავად დაწკაპეთ პირველ წერტილზე; Enter, Esc ან ორჯერ დაწკაპება ასრულებს. დაწკაპეთ ბოლო წერტილზე მის კუთხოვნად საქცევად, გადაათრიეთ მისგან ახალი სახელურისთვის, Alt-ით გადათრევა მის მრუდს თავიდან ხაზავს; Backspace მას შლის. მონიშნულ ტრაექტორიაზე: დაწკაპეთ წერტილზე მის კუთხოვნად საქცევად და კიდევ ერთხელ — წასაშლელად, დაწკაპეთ კონტურზე წერტილის დასამატებლად, დაწკაპეთ ღია ბოლოზე მის გასაგრძელებლად. ტრაექტორიის მოსანიშნად Ctrl-ით დაწკაპეთ მასზე. როცა „ობიექტებზე მიბმა“ ჩართულია, წერტილები წერტილებსა და ხაზებზე ებმის.
+	Click to set the fill	დაწკაპეთ შევსების დასაყენებლად
+	Click to set the stroke	დაწკაპეთ კონტურის დასაყენებლად
+	Clip Content Outside the Stage	სცენის გარეთ არსებული შიგთავსის მოჭრა
+	Clip content outside the stage	სცენის გარეთ არსებული შიგთავსის მოჭრა
+	Close	დახურვა
+	Close All	ყველას დახურვა
+	Close All Documents	ყველა დოკუმენტის დახურვა
+	Close Document	დოკუმენტის დახურვა
+	Close Envelope	გარსის დახურვა
+	Close Others	სხვების დახურვა
+	Close Tab Group	ჩანართების ჯგუფის დახურვა
+	Close Window	ფანჯრის დახურვა
+	Close {name}	{name}-ის დახურვა
+	Close {panel}	{panel}-ის დახურვა
+	Closed	დახურული
+	Collapse the Dock to Icons	დოკის ხატულებად ჩაკეცვა
+	Collapse to icons	ხატულებად ჩაკეცვა
+	Colour Panel	ფერის პანელი
+	Colour picker	ფერის ამრჩევი
+	Colour stop position	ფერის გადასვლის წერტილის პოზიცია
+	Colour stop {stop} of {count} at {at}%, alpha {alpha}%	ფერის გადასვლის წერტილი {stop} / {count}, {at}%-ზე, ალფა {alpha}%
+	Colour swatches	ფერის ნიმუშები
+	Colour swatches and the document's swatches	ფერის ნიმუშები და დოკუმენტის ფერის ნიმუშები
+	Colour threshold	ფერის ზღვარი
+	Colours you mix or type show here	თქვენ მიერ შერეული ან აკრეფილი ფერები აქ ჩანს
+	Column	სვეტი
+	Columns	სვეტები
+	Combine Objects	ობიექტების გაერთიანება
+	Command {n}	ბრძანება {n}
+	Constrain	შეზღუდვა
+	Continue Path	ტრაექტორიის გაგრძელება
+	Continuing the path: click to add points, Enter to finish.	ტრაექტორიის გაგრძელება: დაწკაპეთ წერტილების დასამატებლად, Enter — დასასრულებლად.
+	Convert Audio to Keyframes	აუდიოს საკვანძო კადრებად გარდაქმნა
+	Convert Audio to Keyframes: the sound's loudness keys an object's scale, alpha, position, rotation or first frame	აუდიოს საკვანძო კადრებად გარდაქმნა: ხმის სიმძლავრე ობიექტის მასშტაბს, ალფას, პოზიციას, შემობრუნებას ან პირველ კადრს საკვანძო კადრებით აყენებს
+	Convert Audio to Keyframes…	აუდიოს საკვანძო კადრებად გარდაქმნა…
+	Convert Ease Point	შენელების წერტილის გარდაქმნა
+	Convert Lines to Fills	ხაზების შევსებებად გარდაქმნა
+	Convert audio to keyframes	აუდიოს საკვანძო კადრებად გარდაქმნა
+	Convert to Bitmap	ბიტმაპად გარდაქმნა
+	Copied from AniCraft	დაკოპირებულია AniCraft-იდან
+	Copy All Filters	ყველა ფილტრის კოპირება
+	Copy Ease	შენელების კოპირება
+	Copy Filter	ფილტრის კოპირება
+	Copy Filters	ფილტრების კოპირება
+	Copy a saved command someone shared into your commands	სხვის მიერ გაზიარებული შენახული ბრძანების თქვენს ბრძანებებში კოპირება
+	Copy of {name}	{name}-ის ასლი
+	Corner threshold	კუთხის ზღვარი
+	Could not export the theme: {e}	თემის ექსპორტირება ვერ მოხერხდა: {e}
+	Could not open the themes folder: {e}	თემების საქაღალდე ვერ გაიხსნა: {e}
+	Create	შექმნა
+	Crop	ჩამოჭრა
+	Ctrl+click steps to save them as a command	Ctrl+დაწკაპეთ ნაბიჯებზე, რომ ბრძანებად შეინახოთ
+	Cubic	კუბური
+	Current frame: click to type the frame to go to, or drag to scrub	მიმდინარე კადრი: დაწკაპეთ და აკრიფეთ, რომელ კადრზე გადახვიდეთ, ან გადაათრიეთ გადასახვევად
+	Curve	მრუდი
+	Curve fit	მრუდის მორგება
+	Custom Ease	მორგებული შენელება
+	Dab spacing	ლაქებს შორის მანძილი
+	Dabs	ლაქები
+	Damping	მილევა
+	Dark (Graphite)	მუქი (გრაფიტი)
+	Data	მონაცემები
+	Data Binding	მონაცემებზე მიბმა
+	Data Bindings	მონაცემებზე მიბმები
+	Data Table	მონაცემთა ცხრილი
+	Data Table Values	მონაცემთა ცხრილის მნიშვნელობები
+	Data Tables	მონაცემთა ცხრილები
+	Data table	მონაცემთა ცხრილი
+	Data table (CSV, TSV or JSON)	მონაცემთა ცხრილი (CSV, TSV ან JSON)
+	Data table · {rows} × {columns}	მონაცემთა ცხრილი · {rows} × {columns}
+	Default	ნაგულისხმევი
+	Default Swatches	ნაგულისხმევი ფერის ნიმუშები
+	Delete Brush	ფუნჯის წაშლა
+	Delete Data Table	მონაცემთა ცხრილის წაშლა
+	Delete Ease Point	შენელების წერტილის წაშლა
+	Delete Filter Preset	ფილტრის პრესეტის წაშლა
+	Delete Guide	დამხმარე ხაზის წაშლა
+	Delete Saved Command	შენახული ბრძანების წაშლა
+	Delete Saved Ease	შენახული შენელების წაშლა
+	Delete Swatch	ფერის ნიმუშის წაშლა
+	Delete for Good	სამუდამოდ წაშლა
+	Delete or right-click; the ends stay	Delete ან მარჯვენა ღილაკი; ბოლოები რჩება
+	Delete the selected swatch	მონიშნული ფერის ნიმუშის წაშლა
+	Delete this guide	ამ დამხმარე ხაზის წაშლა
+	Delete this saved command's file (asks first)	ამ შენახული ბრძანების ფაილის წაშლა (ჯერ გკითხავთ)
+	Delete this workspace (asks with a second click)	ამ სამუშაო სივრცის წაშლა (მეორე დაწკაპებით დასტურდება)
+	Delete {axis} guide {n}	{axis} დამხმარე ხაზის {n} წაშლა
+	Deleted the guide. {undo} to undo.	დამხმარე ხაზი წაიშალა. დასაბრუნებლად: {undo}.
+	Deleted “{name}”	„{name}“ წაიშალა
+	Delete…	წაშლა…
+	Depth key	სიღრმის საკვანძო კადრი
+	Depth of {layer}	{layer}-ის სიღრმე
+	Depth works through the camera: deeper layers move and zoom less as it moves.	სიღრმე კამერის მეშვეობით მოქმედებს: მისი მოძრაობისას უფრო ღრმა შრეები ნაკლებად მოძრაობს და ნაკლებად მასშტაბირდება.
+	Designer	დიზაინერი
+	DirectX 12	DirectX 12
+	Direction	მიმართულება
+	Disable All	ყველას გამორთვა
+	Distribute to Layers	შრეებზე განაწილება
+	Do something each time the viewer types in this field	რაიმე მოქმედების შესრულება ყოველ ჯერზე, როცა მაყურებელი ამ ველში აკრეფს
+	Dock	დოკი
+	Dock Above the Stage	სცენის ზემოთ მიმაგრება
+	Dock Below the Stage	სცენის ქვემოთ მიმაგრება
+	Dock Left	მარცხნივ მიმაგრება
+	Dock Right	მარჯვნივ მიმაგრება
+	Dock, float or close this panel	ამ პანელის მიმაგრება, ცალკე გამოტანა ან დახურვა
+	Document swatches (Window › Swatches)	დოკუმენტის ფერის ნიმუშები („ფანჯარა › ფერის ნიმუშები“)
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	გადაათრიეთ სახელური მასშტაბის შესაცვლელად (Shift პროპორციებს ინარჩუნებს, Alt ცენტრიდან ასკალებს), სახელურებს შორის ხაზი — დასახრელად (Alt ცენტრის მიმართ ხრის), კუთხის ოდნავ გარეთ — შესაბრუნებლად (Shift 15°-ით ებმის), შიგნით — გადასაადგილებლად.
+	Drag a key sideways to move it in time, or up or down to change it; drag a handle to shape the ease. Shift-click picks more keys, Left and Right move them a frame. Double-click to add a key.	გადაათრიეთ საკვანძო წერტილი გვერდზე მის დროში გადასაადგილებლად, ან ზემოთ-ქვემოთ — შესაცვლელად; გადაათრიეთ სახელური შენელების ფორმის მისაცემად. Shift-დაწკაპება მეტ საკვანძო წერტილს ირჩევს, მარცხენა და მარჯვენა ისრები მათ ერთი კადრით გადააადგილებს. საკვანძო წერტილის დასამატებლად ორჯერ დაწკაპეთ.
+	Drag a layer along its track, or type its depth. The diamond keys the depth on this frame.	გადაათრიეთ შრე მის ბილიკზე ან აკრიფეთ მისი სიღრმე. რომბი ამ კადრზე სიღრმის საკვანძო კადრს სვამს.
+	Drag a panel's tab to dock it on any side, stack it with others or float it	გადაათრიეთ პანელის ჩანართი, რომ ის ნებისმიერ მხარეს მიამაგროთ, სხვებთან ერთად დააწყოთ ან ცალკე გამოიტანოთ
+	Drag bones with the Selection tool to bend the shape; a pose at another frame keys it, and poses tween.	ფიგურის მოსახრელად გადაათრიეთ ძვლები მონიშვნის ხელსაწყოთი; სხვა კადრზე მიცემული პოზა საკვანძო კადრს ქმნის, პოზებს შორის კი ინტერპოლაცია ხდება.
+	Drag from one symbol instance to another to join them with a bone (they move to an armature layer), or drag inside a shape to draw a bone in it (the shape bends with its bones); start on a bone's end to continue the chain. Instances and shapes mix: from a shape's bone end, release over an instance to carry it; from an instance, release over a shape, then draw bones inside it from that bone's end. Click a bone to select it. Pose the armature by dragging bones or instances with the Selection tool.	გადაათრიეთ ერთი სიმბოლოს ინსტანსიდან მეორემდე, რომ ისინი ძვლით შეაერთოთ (ისინი ჩონჩხის შრეზე გადავა), ან გადაათრიეთ ფიგურის შიგნით, რომ მასში ძვალი დახაზოთ (ფიგურა თავის ძვლებთან ერთად იღუნება); ჯაჭვის გასაგრძელებლად დაიწყეთ ძვლის ბოლოდან. ინსტანსები და ფიგურები შეიძლება ერთად იყოს: ფიგურის ძვლის ბოლოდან გაუშვით ინსტანსზე, რომ ის თან წაიყოლოს; ინსტანსიდან გაუშვით ფიგურაზე, შემდეგ კი იმ ძვლის ბოლოდან მის შიგნით ძვლები დახაზეთ. ძვლის მოსანიშნად დაწკაპეთ მასზე. ჩონჩხს პოზა მიეცით ძვლების ან ინსტანსების მონიშვნის ხელსაწყოთი გადათრევით.
+	Drag from the centre to draw a star or a polygon (Shape in the options).	გადაათრიეთ ცენტრიდან ვარსკვლავის ან მრავალკუთხედის დასახატად („ფორმა“ პარამეტრებში).
+	Drag onto the stage to add a guide (View › Guides › Edit Guides adds one by position)	გადაათრიეთ სცენაზე დამხმარე ხაზის დასამატებლად („ხედი › დამხმარე ხაზები › დამხმარე ხაზების რედაქტირება“ პოზიციით ამატებს)
+	Drag over the shape to brush this bone's influence onto its points, shown as a heat map: blue none, red all. Off: click or box points to bind them	გადაათრიეთ ფიგურაზე, რომ ამ ძვლის გავლენა მის წერტილებს ფუნჯით გადაიტანოთ; ის თერმული რუკით ჩანს: ლურჯი — არაფერი, წითელი — სრული. გამორთულისას: წერტილების მისაბმელად დაწკაპეთ მათზე ან ჩარჩოთი მონიშნეთ
+	Drag pins with the Asset Warp tool to bend the artwork; a pin moved at another frame keys it, and pins tween.	ნახატის მოსაღუნად გადაათრიეთ სამაგრები რესურსის გაღუნვის ხელსაწყოთი; სხვა კადრზე გადაადგილებული სამაგრი საკვანძო კადრს სვამს, სამაგრები კი ინტერპოლირდება.
+	Drag the handles to bend the shapes. Squares move a corner, circles bend a side.	ფიგურების მოსაღუნად გადაათრიეთ სახელურები. კვადრატები კუთხეს ამოძრავებს, წრეები გვერდს ღუნავს.
+	Drag the path's points to reshape it; the text follows.	ფორმის შესაცვლელად გადაათრიეთ ტრაექტორიის წერტილები; ტექსტი მას მიჰყვება.
+	Drag the tab to dock the panel elsewhere, stack it with others or float it	გადაათრიეთ ჩანართი, რომ პანელი სხვაგან მიამაგროთ, სხვებთან ერთად დააწყოთ ან ცალკე გამოიტანოთ
+	Drag to another layer to make it the parent of {name}; click to pick one	გადაათრიეთ სხვა შრეზე, რომ ის {name}-ის მშობელი გახდეს; დაწკაპეთ ასარჩევად
+	Drag to change the order (filters apply from the top down)	გადაათრიეთ რიგის შესაცვლელად (ფილტრები ზემოდან ქვემოთ გამოიყენება)
+	Drag to dock the whole window; drag a tab to move one panel	გადაათრიეთ მთელი ფანჯრის მისამაგრებლად; გადაათრიეთ ჩანართი ერთი პანელის გადასატანად
+	Drag to draw a line in the stroke colour whose width follows the pen's pressure and the brush's tapers. Shape it afterwards with the Width tool. [ and ] change the size; the options set the brush and its pressure curve.	გადაათრიეთ კონტურის ფერით ხაზის დასახატად, რომლის სიგანეც კალმის დაწოლასა და ფუნჯის წაწვეტებას მიჰყვება. შემდეგ მისი ფორმა სიგანის ხელსაწყოთი შეცვალეთ. [ და ] ზომას ცვლის; პარამეტრები ფუნჯსა და მისი დაწოლის მრუდს ადგენს.
+	Drag to move the tools; click for more	გადაათრიეთ ხელსაწყოების გადასაადგილებლად; დაწკაპეთ მეტისთვის
+	Drag to paint filled shapes in the fill colour (a click paints a dab). [ and ] change the size; the options set the brush, its shape, pressure, smoothing and paint mode.	გადაათრიეთ შევსების ფერით შევსებული ფიგურების დასახატად (დაწკაპება ერთ ლაქას ხატავს). [ და ] ზომას ცვლის; პარამეტრები ფუნჯს, მის ფორმას, დაწოლას, დაგლუვებასა და ხატვის რეჟიმს ადგენს.
+	Dragging selects frames. To move a keyframe, click it first, then drag it.	გადათრევა კადრებს მონიშნავს. საკვანძო კადრის გადასაადგილებლად ჯერ დაწკაპეთ მასზე, შემდეგ გადაათრიეთ.
+	Dragging the playhead plays a short slice of the stream sounds under it. Volume and mute are for playback only: exports keep their sound.	დაკვრის კურსორის გადათრევა მის ქვეშ მყოფი ნაკადური ხმების მოკლე მონაკვეთს უკრავს. ხმის დონე და დადუმება მხოლოდ დაკვრისთვისაა: ექსპორტში ხმა უცვლელი რჩება.
+	Draw a line round the field and fill its box	ველის გარშემო ხაზის შემოვლება და მისი ჩარჩოს შევსება
+	Draw the grid over the artwork; off, it shows under it, on the stage	ბადის ჩვენება ნახატის ზემოთ; გამორთულისას ის ნახატის ქვემოთ, სცენაზე ჩანს
+	Draw without this colour	ამ ფერის გარეშე ხატვა
+	Drawing Object	ნახატი ობიექტი
+	Draws a regular polygon.	ხატავს წესიერ მრავალკუთხედს.
+	Draws a star.	ხატავს ვარსკვლავს.
+	Drops of paint thrown either side of the stroke.	მონასმის ორივე მხარეს გაშხეფებული საღებავის წვეთები.
+	Duplicate Swatch	ფერის ნიმუშის დუბლირება
+	Duplicate the selected swatch	მონიშნული ფერის ნიმუშის დუბლირება
+	Dynamic text	დინამიკური ტექსტი
+	Each frame becomes the average of itself and this many frames either side: higher is calmer, 0 follows every flick	თითოეული კადრი ხდება საშუალო თავისი თავისა და ორივე მხარეს ამდენი კადრისა: მეტი — უფრო მშვიდია, 0 — ყოველ ცახცახს მიჰყვება
+	Each object's centre	თითოეული ობიექტის ცენტრი
+	Each object's own point	თითოეული ობიექტის საკუთარი წერტილი
+	Each selected object turns, scales and skews about the centre of its own box	თითოეული მონიშნული ობიექტი საკუთარი ჩარჩოს ცენტრის მიმართ ბრუნავს, მასშტაბირდება და იხრება
+	Each selected object turns, scales and skews where it stands: a symbol or group about its registration point, anything else about its centre	თითოეული მონიშნული ობიექტი თავის ადგილზე ბრუნავს, მასშტაბირდება და იხრება: სიმბოლო ან ჯგუფი — თავისი რეგისტრაციის წერტილის მიმართ, დანარჩენი — თავისი ცენტრის მიმართ
+	Each step is a band of the fill's colour, fainter the farther out. Works best on a fill without an outline.	თითოეული ბიჯი შევსების ფერის ზოლია, რაც უფრო შორს, მით უფრო მკრთალი. საუკეთესოდ კონტურის გარეშე შევსებაზე მუშაობს.
+	Ease Properties Separately	თვისებების ცალ-ცალკე შენელება
+	Ease curve, {count} points. [ and ] pick a point, the arrows move it, S makes it smooth or a corner, + adds one, Delete removes it	შენელების მრუდი, წერტილი: {count}. [ ] წერტილს ირჩევს, ისრები ამოძრავებს, S გლუვს ან კუთხოვანს ხდის, + ამატებს, Delete შლის
+	Ease each property separately	თითოეული თვისების ცალკე შენელება
+	Ease point	შენელების წერტილი
+	Eased separately: {groups}	ცალკე შენელებული: {groups}
+	Eases	შენელებები
+	Eases: pick them in a tween's ease menu	შენელებები: აირჩიეთ ისინი ინტერპოლაციის შენელების მენიუში
+	Edit Ease…	შენელების რედაქტირება…
+	Edit Grid	ბადის რედაქტირება
+	Edit Grid…	ბადის რედაქტირება…
+	Edit Guides	დამხმარე ხაზების რედაქტირება
+	Edit Guides…	დამხმარე ხაზების რედაქტირება…
+	Edit Path	ტრაექტორიის რედაქტირება
+	Edit the ease: drag its points and handles	შენელების რედაქტირება: გადაათრიეთ მისი წერტილები და სახელურები
+	Edit this saved ease	ამ შენახული შენელების რედაქტირება
+	Elastic	დრეკადი
+	Embed	ჩაშენება
+	Embed characters	სიმბოლოების ჩაშენება
+	Embed nothing: the page draws changed text with the browser's fonts	არაფრის ჩაშენება: გვერდი შეცვლილ ტექსტს ბრაუზერის შრიფტებით ხატავს
+	Emboss	რელიეფი
+	Enable	ჩართვა
+	Enable All	ყველას ჩართვა
+	Enable Filter	ფილტრის ჩართვა
+	Enable Springs	ზამბარების ჩართვა
+	Enable springs	ზამბარების ჩართვა
+	Engrave	გრავირება
+	Envelope	გარსი
+	Erased the lines and fills. {undo} to undo. Symbols and drawing objects are kept: double-click one with the Selection tool to erase inside it.	ხაზები და შევსებები წაიშალა. დასაბრუნებლად: {undo}. სიმბოლოები და ნახატი ობიექტები შენარჩუნებულია: მათ შიგნით წასაშლელად ორჯერ დაწკაპეთ მათზე მონიშვნის ხელსაწყოთი.
+	Evens out the bone's share across the points under the brush, softening a hard edge between bones	ფუნჯის ქვეშ მყოფ წერტილებზე ძვლის წილს ათანაბრებს და ძვლებს შორის მკვეთრ საზღვარს არბილებს
+	Every frame of the movie	ფილმის ყველა კადრი
+	Every property of this instance is bound already: change them under Data in Properties.	ამ ინსტანსის ყველა თვისება უკვე მიბმულია: შეცვალეთ ისინი „თვისებებში“, „მონაცემების“ ქვეშ.
+	Every property's keys at frame {frame}: click to pick them, drag to move them in time	ყველა თვისების საკვანძო კადრები კადრზე {frame}: დაწკაპეთ ასარჩევად, გადაათრიეთ დროში გადასაადგილებლად
+	Expand	გაშლა
+	Expand Fill	შევსების გაფართოება
+	Expand Fill…	შევსების გაფართოება…
+	Expand the Dock	დოკის გაშლა
+	Expand the dock	დოკის გაშლა
+	Export Brushes	ფუნჯების ექსპორტირება
+	Export Current Theme	მიმდინარე თემის ექსპორტირება
+	Export Filter Presets	ფილტრის პრესეტების ექსპორტირება
+	Export Formats	ექსპორტის ფორმატები
+	Export Presets…	პრესეტების ექსპორტირება…
+	Export SVG Sequence…	SVG თანმიმდევრობის ექსპორტირება…
+	Export SVG sequence to folder	SVG თანმიმდევრობის ექსპორტირება საქაღალდეში
+	Export Swatches	ფერის ნიმუშების ექსპორტირება
+	Export Swatches…	ფერის ნიმუშების ექსპორტირება…
+	Export cancelled: nothing was written	ექსპორტირება გაუქმდა: არაფერი ჩაწერილა
+	Export swatches (a swatch file)	ფერის ნიმუშების ექსპორტირება (ფერის ნიმუშების ფაილი)
+	Export the movie in this format	ფილმის ამ ფორმატში ექსპორტირება
+	Export to	ექსპორტი ფორმატში
+	Export with Plug-in…	პლაგინით ექსპორტირება…
+	Export your brushes (a brush set file)	თქვენი ფუნჯების ექსპორტირება (ფუნჯების ნაკრების ფაილი)
+	Export your filter presets (a preset file)	თქვენი ფილტრის პრესეტების ექსპორტირება (პრესეტების ფაილი)
+	Export {format}	{format}-ად ექსპორტირება
+	Exported the theme to {path}: edit its colours, then Reload	თემა ექსპორტირდა: {path}. შეცვალეთ მისი ფერები, შემდეგ კი „ხელახლა ჩატვირთვა“
+	Exported {path} ({size} KB)	ექსპორტირდა {path} ({size} KB)
+	Export…	ექსპორტირება…
+	Extend	გაგრძელება
+	Farther	უფრო შორს
+	Few corners	ცოტა კუთხე
+	Fewest frames a mouth is held	რამდენ კადრს რჩება პირის ფორმა სულ მცირე
+	Field height	ველის სიმაღლე
+	Field size	ველის ზომა
+	Field width	ველის სიგანე
+	Fill bitmap	შევსების ბიტმაპი
+	Fill colour picker	შევსების ფერის ამრჩევი
+	Fill colour: click to pick the colour and how clear it is. Each stop of a gradient has its own.	შევსების ფერი: დაწკაპეთ ფერისა და მისი გამჭვირვალობის ასარჩევად. გრადიენტის თითოეულ გადასვლის წერტილს თავისი აქვს.
+	Fill type: {kind}	შევსების ტიპი: {kind}
+	Fill: click for its colour and how clear it is, or a gradient or bitmap fill	შევსება: დაწკაპეთ მისი ფერისა და გამჭვირვალობისთვის, ან გრადიენტით ან ბიტმაპით შევსებისთვის
+	Filter	ფილტრი
+	Filter Presets	ფილტრის პრესეტები
+	Filter colour keyframe	ფილტრის ფერის საკვანძო კადრი
+	Filter options: copy, paste, enable, disable, remove	ფილტრის პარამეტრები: კოპირება, ჩასმა, ჩართვა, გამორთვა, წაშლა
+	Filter preset file	ფილტრის პრესეტების ფაილი
+	Filter preset name	ფილტრის პრესეტის სახელი
+	Filter presets: apply, save, rename, delete, import, export	ფილტრის პრესეტები: გამოყენება, შენახვა, სახელის შეცვლა, წაშლა, იმპორტი, ექსპორტირება
+	Find	ძებნა
+	Find Next	შემდეგის ძებნა
+	Find and Replace	ძებნა და ჩანაცვლება
+	Finish with the open dialog first.	ჯერ ღია დიალოგი დაასრულეთ.
+	Firm	მკვრივი
+	First frame of the span	მონაკვეთის პირველი კადრი
+	First key of the span	მონაკვეთის პირველი საკვანძო კადრი
+	First-line indent	პირველი სტრიქონის შეწევა
+	Flat Calligraphy	ბრტყელი კალიგრაფია
+	Flip	არეკვლა
+	Float	მცურავი
+	Float in a Window	ცალკე ფანჯარაში გამოტანა
+	Focal point	ფოკუსის წერტილი
+	Focused point	ფოკუსირებული წერტილი
+	Fold Group	ჯგუფის ჩაკეცვა
+	Fold this panel group	პანელების ამ ჯგუფის ჩაკეცვა
+	Fold {filter}	{filter}-ის ჩაკეცვა
+	Follows	მიჰყვება
+	Frame for the {mouth} mouth	კადრი პირის ფორმისთვის „{mouth}“
+	Frame rate: click to type frames per second, or drag	კადრების სიხშირე: დაწკაპეთ კადრი/წმ-ის ასაკრეფად, ან გადაათრიეთ
+	Frame shown	ნაჩვენები კადრი
+	Frame shown on the stage	სცენაზე ნაჩვენები კადრი
+	Frame step	კადრის ბიჯი
+	Frame {done} of {total}	კადრი {done} / {total}
+	Frames between keys	კადრები საკვანძო კადრებს შორის
+	Frames in the document	კადრები დოკუმენტში
+	Frames in the span	კადრები მონაკვეთში
+	Frames quieter than this share of the loudest frame are silence: the mouth rests, or closes for a short stop	კადრები, რომლებიც ყველაზე ხმამაღალი კადრის ამ წილზე ჩუმია, სიჩუმედ ითვლება: პირი ისვენებს ან მოკლე პაუზისას იხურება
+	Frames quieter than this share of the loudest frame count as silence: raise it to ignore background noise	კადრები, რომლებიც ყველაზე ხმამაღალი კადრის ამ წილზე ჩუმია, სიჩუმედ ითვლება: ფონური ხმაურის უგულებელსაყოფად გაზარდეთ
+	Frames read	წაკითხული კადრები
+	Frames shown each second	წამში ნაჩვენები კადრები
+	From {file}	{file}-დან
+	Give it a key in Keyboard Shortcuts	მიანიჭეთ მას კლავიში „კლავიატურის მალსახმობებში“
+	Give the workspace a name	დაარქვით სამუშაო სივრცეს სახელი
+	Gradient Transform	გრადიენტის გარდაქმნა
+	Gradient swatch: {name}	გრადიენტის ფერის ნიმუში: {name}
+	Gradient swatches	გრადიენტის ფერის ნიმუშები
+	Gradient: add a colour stop	გრადიენტი: ფერის გადასვლის წერტილის დამატება
+	Green	მწვანე
+	Greyscale	ნაცრისფერი ტონები
+	Grid	ბადე
+	Grid colour	ბადის ფერი
+	Group	დაჯგუფება
+	Guide colour	დამხმარე ხაზის ფერი
+	Guides	დამხმარე ხაზები
+	Guides in this scene	დამხმარე ხაზები ამ სცენაში
+	Handles in line (S); off: a corner	სახელურები ერთ ხაზზე (S); გამორთულისას — კუთხე
+	Hard Shadow	მკვეთრი ჩრდილი
+	Height	სიმაღლე
+	Help for This	დახმარება ამის შესახებ
+	Help for what you are pointing at	დახმარება იმის შესახებ, რაზეც კურსორი გაქვთ მიტანილი
+	Hex colour	ფერის Hex-კოდი
+	Hex colour: #rrggbb	ფერის Hex-კოდი: #rrggbb
+	Hex colour: #rrggbb, or #rrggbbaa with alpha	ფერის Hex-კოდი: #rrggbb, ან #rrggbbaa ალფათი
+	Hide Built-in Filter Preset	ფილტრის ჩაშენებული პრესეტის დამალვა
+	Hide Edges	კიდეების დამალვა
+	Hide Panels	პანელების დამალვა
+	Hide Panels / Show Panels	პანელების დამალვა / პანელების ჩვენება
+	Hide all layers	ყველა შრის დამალვა
+	History Panel	ისტორიის პანელი
+	Hold each mouth	თითოეული პირის ფორმის შეკავება
+	Holds each key until the next one (no ease)	თითოეულ საკვანძო კადრს შემდეგამდე ინარჩუნებს (შენელების გარეშე)
+	Horizontal	ჰორიზონტალური
+	Horizontal guides are at y, vertical ones at x, in stage pixels from its top-left corner	ჰორიზონტალური დამხმარე ხაზები y-ზეა, ვერტიკალური — x-ზე, სცენის პიქსელებში მისი ზედა მარცხენა კუთხიდან
+	Horizontal ruler	ჰორიზონტალური სახაზავი
+	Horizontal spacing	ჰორიზონტალური დაშორება
+	How closely the outlines follow the pixels: Pixels follows them exactly, Very Smooth rounds them most	რამდენად ზუსტად მიჰყვება კონტურები პიქსელებს: „პიქსელები“ მათ ზუსტად მიჰყვება, „ძალიან გლუვი“ ყველაზე მეტად ამრგვალებს
+	How deep the points are: near 0 they are thin spikes, at 1 the star is the polygon through its tips.	რამდენად ღრმაა წვეროები: 0-თან ახლოს ისინი თხელი ეკლებია, 1-ზე ვარსკვლავი მისი წვეროების გამავალი მრავალკუთხედია.
+	How far behind the stage this layer is: through the camera a deeper layer moves and zooms less, and draws behind nearer ones. Negative is in front.	რამდენად შორს არის ეს შრე სცენის უკან: კამერაში უფრო ღრმა შრე ნაკლებად მოძრაობს და მასშტაბირდება და უფრო ახლო შრეების უკან იხატება. უარყოფითი — წინ.
+	How far the fill's edge moves, in stage pixels	რამდენად გადაინაცვლებს შევსების კიდე, სცენის პიქსელებში
+	How far the joint has slid at the playhead, from where it was drawn	რამდენად გასრიალდა სახსარი დაკვრის კურსორთან იმ ადგილიდან, სადაც დაიხატა
+	How many bands the soft edge is made of: more are smoother, and more shapes to draw	რამდენი ზოლისგან შედგება რბილი კიდე: მეტი უფრო გლუვია და დასახატი ფიგურაც მეტია
+	How many frames the span has. Before it the instance shows the first frame's value, after it the last's	რამდენი კადრია მონაკვეთში. მის წინ ინსტანსი პირველი კადრის მნიშვნელობას აჩვენებს, მის შემდეგ — ბოლოსას
+	How many of the shape's points this bone moves. Adjust them with the Bind tool	ფიგურის რამდენ წერტილს ამოძრავებს ეს ძვალი. მოარგეთ ისინი მიბმის ხელსაწყოთი
+	How much of the stroke swells from a point at its start	მონასმის რა ნაწილი სქელდება წერტილიდან მის დასაწყისში
+	How much of the stroke thins to a point at its end	მონასმის რა ნაწილი თხელდება წერტილამდე მის ბოლოში
+	How much one dab changes the weights at the brush's centre, 1 to 100; it fades to nothing at the rim	რამდენს ცვლის ერთი ლაქა წონებს ფუნჯის ცენტრში, 1-დან 100-მდე; კიდისკენ ის ნულამდე ქრება
+	How much this bone moves the point, 0 to 100 %; the point's other bones share the rest	რამდენად ამოძრავებს ეს ძვალი წერტილს, 0-დან 100 %-მდე; დანარჩენს წერტილის სხვა ძვლები ინაწილებს
+	How quickly the spring's swing dies down, 0 to 100: 0 swings on, 100 absorbs it all	რამდენად სწრაფად ქრება ზამბარის რხევა, 0-დან 100-მდე: 0 — რხევა გრძელდება, 100 — მთლიანად შთანთქავს
+	How rows are looked up: by row number (a row per frame), or by a column such as an age, a depth or a time	როგორ მოიძებნება სტრიქონები: სტრიქონის ნომრით (თითო სტრიქონი თითო კადრზე) ან სვეტით, მაგალითად ასაკით, სიღრმით ან დროით
+	How stiff the bone's spring is, 0 to 100: 0 is no spring; a stiffer spring swings faster and lags less	რამდენად ხისტია ძვლის ზამბარა, 0-დან 100-მდე: 0 — ზამბარის გარეშე; უფრო ხისტი ზამბარა უფრო სწრაფად ირხევა და ნაკლებად ჩამორჩება
+	How strongly the layer shows, in the movie and every export. Its artwork fades together, so overlapping parts don't show through each other; a folder fades the layers in it	რამდენად მკაფიოდ ჩანს შრე ფილმსა და ყველა ექსპორტში. მისი ნახატი ერთად ქრება, ამიტომ ერთმანეთზე გადაფარული ნაწილები ერთმანეთში არ გამოჩანს; საქაღალდე მასში მყოფ შრეებს აქრობს
+	How wide the soft edge is, in stage pixels	რამდენად განიერია რბილი კიდე, სცენის პიქსელებში
+	If AniCraft has trouble starting, this start-up log says why (attach it to a bug report):	თუ AniCraft-ს გაშვება უჭირს, გაშვების ეს ჟურნალი მიზეზს გეტყვით (დაურთეთ ის შეცდომის ანგარიშს):
+	Import Again…	ხელახლა იმპორტი…
+	Import Brushes	ფუნჯების იმპორტი
+	Import Data Table…	მონაცემთა ცხრილის იმპორტი…
+	Import Filter Presets	ფილტრის პრესეტების იმპორტი
+	Import Presets…	პრესეტების იმპორტი…
+	Import Swatches	ფერის ნიმუშების იმპორტი
+	Import Swatches…	ფერის ნიმუშების იმპორტი…
+	Import Video	ვიდეოს იმპორტი
+	Import Video…	ვიდეოს იმპორტი…
+	Import a data table (CSV, TSV or JSON)	მონაცემთა ცხრილის იმპორტი (CSV, TSV ან JSON)
+	Import an image into the Library first (File › Import › Import to Library), then fill with it.	ჯერ გამოსახულების ბიბლიოთეკაში იმპორტი გააკეთეთ („ფაილი › იმპორტი › ბიბლიოთეკაში იმპორტი“), შემდეგ კი მისით შეავსეთ.
+	Import as	იმპორტი როგორც
+	Import brushes (a brush set file)	ფუნჯების იმპორტი (ფუნჯების ნაკრების ფაილი)
+	Import cancelled. Nothing was changed.	იმპორტი გაუქმდა. არაფერი შეცვლილა.
+	Import filter presets (a preset file)	ფილტრის პრესეტების იმპორტი (პრესეტების ფაილი)
+	Import swatches (a swatch file or a GIMP palette)	ფერის ნიმუშების იმპორტი (ფერის ნიმუშების ფაილი ან GIMP-ის პალიტრა)
+	Import the sound track	ხმის ბილიკის იმპორტი
+	Import video (frames in the document, or a reference layer for tracing)	ვიდეოს იმპორტი (კადრები დოკუმენტში, ან საორიენტაციო შრე გადასახატად)
+	Imported	იმპორტირებული
+	Imported from {path}. Saving makes a new AniCraft document; the original is never changed.	იმპორტირებულია {path}-დან. შენახვა ახალ AniCraft-დოკუმენტს ქმნის; ორიგინალი არასოდეს იცვლება.
+	Importing Video	ვიდეოს იმპორტი
+	Importing video runs ffmpeg, which a web browser can't start: use the desktop app, or import the frames as PNG images	ვიდეოს იმპორტი ffmpeg-ს უშვებს, რომელსაც ვებბრაუზერი ვერ გაუშვებს: გამოიყენეთ დესკტოპის აპი, ან კადრები PNG გამოსახულებებად შემოიტანეთ
+	Import…	იმპორტი…
+	In	შესვლა
+	In Out	შესვლა-გამოსვლა
+	In silence	სიჩუმეში
+	In the browser: settings are kept in this site's storage	ბრაუზერში: პარამეტრები ამ საიტის საცავში ინახება
+	Indent	შეწევა
+	Ink Pen	სამელნე კალამი
+	Input text	შესაყვანი ტექსტი
+	Input text (unnamed)	შესაყვანი ტექსტი (უსახელო)
+	Input text “{name}”	შესაყვანი ტექსტი „{name}“
+	Insert blank keyframe	ცარიელი საკვანძო კადრის ჩასმა
+	Insert frame	კადრის ჩასმა
+	Insert keyframe	საკვანძო კადრის ჩასმა
+	Inset	შიგნით
+	Installed: settings are kept in your user folder	დაინსტალირებული: პარამეტრები თქვენს მომხმარებლის საქაღალდეში ინახება
+	Intersect	გადაკვეთა
+	It runs on whatever is selected when you choose it in the Commands menu.	ის სრულდება იმაზე, რაც მონიშნულია, როცა მას „ბრძანებების“ მენიუში აირჩევთ.
+	It takes a firm press to paint wide	განიერად დასახატად ძლიერი დაჭერაა საჭირო
+	Join Motion	მოძრაობის შეერთება
+	Joint Translation	სახსრის გადაადგილება
+	Joint X translation	სახსრის X-გადაადგილება
+	Joint X translation maximum	სახსრის X-გადაადგილების მაქსიმუმი
+	Joint X translation minimum	სახსრის X-გადაადგილების მინიმუმი
+	Joint Y translation	სახსრის Y-გადაადგილება
+	Joint Y translation maximum	სახსრის Y-გადაადგილების მაქსიმუმი
+	Joint Y translation minimum	სახსრის Y-გადაადგილების მინიმუმი
+	Joint slide X	სახსრის სრიალი X
+	Joint slide Y	სახსრის სრიალი Y
+	Keep Area	ფართობის შენარჩუნება
+	Keep area	ფართობის შენარჩუნება
+	Keep area: follows Scale X	ფართობის შენარჩუნება: მიჰყვება X-მასშტაბს
+	Keep area: follows Scale Y	ფართობის შენარჩუნება: მიჰყვება Y-მასშტაბს
+	Keep the picked steps as a command in the Commands menu, to run on any selection	არჩეული ნაბიჯების ბრძანებად შენახვა „ბრძანებების“ მენიუში, ნებისმიერ მონიშნულზე გასაშვებად
+	Keep these filters under a name, for any document	ამ ფილტრების სახელით შენახვა, ნებისმიერი დოკუმენტისთვის
+	Keep this ease in the document, with the presets, for any tween	ამ შენელების დოკუმენტში, პრესეტებთან ერთად შენახვა, ნებისმიერი ინტერპოლაციისთვის
+	Kept from the Animate document: an ActionScript 1.0 or 2.0 variable, which doesn't run here	შენარჩუნებულია Animate-ის დოკუმენტიდან: ActionScript 1.0-ის ან 2.0-ის ცვლადი, რომელიც აქ არ სრულდება
+	Key	გასაღები
+	Key column	გასაღების სვეტი
+	Key every	საკვანძო კადრი ყოველ
+	Key the depth on this frame: the depth then tweens between keys	სიღრმის საკვანძო კადრის დასმა ამ კადრზე: შემდეგ სიღრმე საკვანძო კადრებს შორის ინტერპოლირდება
+	Keyframes	საკვანძო კადრები
+	Keys	გასაღებები
+	Large	დიდი
+	Largest size	უდიდესი ზომა
+	Largest size (pixels)	უდიდესი ზომა (პიქსელები)
+	Last key of the span	მონაკვეთის ბოლო საკვანძო კადრი
+	Layer Depth Panel	შრის სიღრმის პანელი
+	Layer Depths	შრეების სიღრმეები
+	Layer Opacity	შრის გაუმჭვირვალობა
+	Layer Parents	შრეების მშობლები
+	Layer depth belongs to a scene's layers. Edit the document (Edit › Edit Document) to set it.	შრის სიღრმე სცენის შრეებს ეკუთვნის. მის დასაყენებლად დოკუმენტის რედაქტირებაზე გადადით („რედაქტირება › დოკუმენტის რედაქტირება“).
+	Layer opacity	შრის გაუმჭვირვალობა
+	Layer opacity (percent)	შრის გაუმჭვირვალობა (პროცენტი)
+	Layer that gets the keys	შრე, რომელიც საკვანძო კადრებს იღებს
+	Left margin	მარცხენა ველი
+	Length	სიგრძე
+	Length (seconds, 0 for all)	სიგრძე (წამები, 0 — მთლიანად)
+	Lets the joint slide along the x axis of what the bone starts on, so the bone can stretch away from it. Posing slides it only where turning can't reach	სახსარს საშუალებას აძლევს, გასრიალდეს იმის x ღერძის გასწვრივ, საიდანაც ძვალი იწყება, რათა ძვალი მისგან გაიჭიმოს. პოზის მიცემისას სრიალი მხოლოდ იქ ხდება, სადაც შემობრუნება ვერ წვდება
+	Lets the joint slide along the y axis of what the bone starts on, so the bone can stretch away from it. Posing slides it only where turning can't reach	სახსარს საშუალებას აძლევს, გასრიალდეს იმის y ღერძის გასწვრივ, საიდანაც ძვალი იწყება, რათა ძვალი მისგან გაიჭიმოს. პოზის მიცემისას სრიალი მხოლოდ იქ ხდება, სადაც შემობრუნება ვერ წვდება
+	Library Panel	ბიბლიოთეკის პანელი
+	Library…	ბიბლიოთეკა…
+	Light	ღია
+	Light grey panels and dark text, for bright rooms and eyes that find dark interfaces hard.	ღია ნაცრისფერი პანელები და მუქი ტექსტი, ნათელი ოთახებისთვის და თვალებისთვის, რომლებსაც მუქი ინტერფეისი უჭირთ.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. It does now, so it is high contrast.	ღია ან მუქი, როგორც თქვენი სისტემის აპები, და მაღალი კონტრასტი, როცა სისტემა მეტ კონტრასტს ითხოვს. ახლა ითხოვს, ამიტომ მაღალი კონტრასტია.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. This system doesn't say whether it is light, so it is dark.	ღია ან მუქი, როგორც თქვენი სისტემის აპები, და მაღალი კონტრასტი, როცა სისტემა მეტ კონტრასტს ითხოვს. ეს სისტემა არ ამბობს, ღიაა თუ არა, ამიტომ მუქია.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. Your system is dark now.	ღია ან მუქი, როგორც თქვენი სისტემის აპები, და მაღალი კონტრასტი, როცა სისტემა მეტ კონტრასტს ითხოვს. თქვენი სისტემა ახლა მუქია.
+	Light or dark as your system's apps are, and high contrast while it asks for more contrast. Your system is light now.	ღია ან მუქი, როგორც თქვენი სისტემის აპები, და მაღალი კონტრასტი, როცა სისტემა მეტ კონტრასტს ითხოვს. თქვენი სისტემა ახლა ღიაა.
+	Limit how far the joint slides, in every pose	სახსრის სრიალის შეზღუდვა ყველა პოზაში
+	Limits X	ზღვრები X
+	Limits Y	ზღვრები Y
+	Line type	ხაზის ტიპი
+	Linear RGB	წრფივი RGB
+	Linear gradient, {n} colours	წრფივი გრადიენტი, ფერი: {n}
+	Linear gradient: colours along a line	წრფივი გრადიენტი: ფერები ხაზის გასწვრივ
+	Link	ბმული
+	Lip Sync…	ტუჩების სინქრონიზაცია…
+	Lip sync	ტუჩების სინქრონიზაცია
+	Lips together: m, b, p and the short stops between syllables	ტუჩები ერთად: m, b, p და მოკლე პაუზები მარცვლებს შორის
+	List History Steps	ისტორიის ნაბიჯების ჩამოთვლა
+	Load Default Swatches	ნაგულისხმევი ფერის ნიმუშების ჩატვირთვა
+	Lock	ჩაკეტვა
+	Lock Fill	შევსების ჩაკეტვა
+	Lock Guides	დამხმარე ხაზების ჩაკეტვა
+	Lock all layers	ყველა შრის ჩაკეტვა
+	Lock fill	შევსების ჩაკეტვა
+	Lock guides	დამხმარე ხაზების ჩაკეტვა
+	Lock scale	მასშტაბის ჩაკეტვა
+	Locked guides can't be dragged; new ones can still be added	ჩაკეტილ დამხმარე ხაზებს ვერ გადაათრევთ; ახლების დამატება მაინც შეიძლება
+	Logs	ჟურნალები
+	Lowercase (a–z)	ნუსხური (a–z)
+	Lowers how much the bone moves the points under the brush; their other bones take up the rest	ამცირებს, რამდენად ამოძრავებს ძვალი ფუნჯის ქვეშ მყოფ წერტილებს; დანარჩენს მათი სხვა ძვლები იღებს
+	Luminance	სიკაშკაშე
+	Made a corner point. Click it again to delete it. {undo} to undo.	კუთხის წერტილი შეიქმნა. წასაშლელად კიდევ ერთხელ დაწკაპეთ მასზე. დასაბრუნებლად: {undo}.
+	Manage Saved Commands	შენახული ბრძანებების მართვა
+	Manage Saved Commands…	შენახული ბრძანებების მართვა…
+	Manage Workspaces	სამუშაო სივრცეების მართვა
+	Manage Workspaces…	სამუშაო სივრცეების მართვა…
+	Many corners	ბევრი კუთხე
+	Margins	ველები
+	Marker	მარკერი
+	Mask Type	ნიღბის ტიპი
+	Mask made and locked. Unlock the mask layer to see its edge and reshape it.	ნიღაბი შეიქმნა და ჩაიკეტა. მისი კიდის სანახავად და ფორმის შესაცვლელად ნიღბის შრე განბლოკეთ.
+	Mask type	ნიღბის ტიპი
+	Match Height	სიმაღლის გათანაბრება
+	Match Width	სიგანის გათანაბრება
+	Match Width and Height	სიგანისა და სიმაღლის გათანაბრება
+	Max characters	სიმბოლოების მაქსიმუმი
+	Mesh	ბადე
+	Mesh resolution	ბადის გარჩევადობა
+	Metal	Metal
+	Minimum area	მინიმალური ფართობი
+	Missing	აკლია
+	Mix the colours in linear light: brighter, more even blends	ფერების შერევა წრფივ სინათლეში: უფრო ნათელი, უფრო თანაბარი გადასვლები
+	Mixer	მიქშერი
+	Mixer: any colour, by hue, saturation and brightness	მიქშერი: ნებისმიერი ფერი, ფერის ტონით, გაჯერებითა და სიკაშკაშით
+	Most characters a viewer may type (0: no limit)	მაქსიმუმ რამდენი სიმბოლოს აკრეფა შეუძლია მაყურებელს (0 — შეზღუდვის გარეშე)
+	Motion Editor Panel	მოძრაობის რედაქტორის პანელი
+	Motion tween curve	მოძრაობის ინტერპოლაციის მრუდი
+	Motion tween: {property} at frame {frame}	მოძრაობის ინტერპოლაცია: {property}, კადრი {frame}
+	Mouse	მაუსი
+	Mouths: the frame of {symbol} for each sound	პირის ფორმები: {symbol}-ის კადრი თითოეული ბგერისთვის
+	Move Down	ჩამოწევა
+	Move Ease Handle	შენელების სახელურის გადაადგილება
+	Move Ease Point	შენელების წერტილის გადაადგილება
+	Move Filter	ფილტრის გადატანა
+	Move Guide	დამხმარე ხაზის გადაადგილება
+	Move Layer To	შრის გადატანა
+	Move Property Keyframes	თვისების საკვანძო კადრების გადაადგილება
+	Move Saved Command	შენახული ბრძანების გადატანა
+	Move Spans	მონაკვეთების გადაადგილება
+	Move Swatch	ფერის ნიმუშის გადატანა
+	Move Transformation Point	გარდაქმნის წერტილის გადაადგილება
+	Move Up	აწევა
+	Move Warp Pin	გაღუნვის სამაგრის გადაადგილება
+	Move property keyframes	თვისების საკვანძო კადრების გადაადგილება
+	Move {filter}: drag, or {up} and {down}	{filter}-ის გადატანა: გადაათრიეთ, ან {up} და {down}
+	Move “{name}” down	„{name}“-ის ჩამოწევა
+	Move “{name}” up	„{name}“-ის აწევა
+	Multiline	მულტიხაზი
+	Multiline no wrap	მულტიხაზი გადატანის გარეშე
+	Must be close	ახლოს უნდა იყოს
+	Mute Sounds	ხმების დადუმება
+	Mute sounds	ხმების დადუმება
+	Mute sounds (while you work; exports keep their sound)	ხმების დადუმება (მუშაობისას; ექსპორტში ხმა რჩება)
+	Name for the brush	ფუნჯის სახელი
+	Nearer	უფრო ახლოს
+	Neighbouring pixels whose colours differ by less than this are one colour: higher makes fewer shapes	მეზობელი პიქსელები, რომელთა ფერებიც ამაზე ნაკლებით განსხვავდება, ერთ ფერად ითვლება: მეტი — ნაკლები ფიგურა
+	Neon Glow	ნეონის ნათება
+	New Scene	ახალი სცენა
+	New folder above the active layer (several selected layers go into it)	ახალი საქაღალდე აქტიური შრის ზემოთ (რამდენიმე მონიშნული შრე მასში გადავა)
+	New guide direction	ახალი დამხმარე ხაზის მიმართულება
+	New guide position	ახალი დამხმარე ხაზის პოზიცია
+	New name for “{name}”	„{name}“-ის ახალი სახელი
+	New shapes and text use these colours.	ახალი ფიგურები და ტექსტი ამ ფერებს იყენებს.
+	Next Document	შემდეგი დოკუმენტი
+	Next Transformation Origin	გარდაქმნის შემდეგი საწყისი წერტილი
+	Nightly: everything is kept in this preview's own profile, apart from AniCraft	Nightly: ყველაფერი ამ წინასწარი ვერსიის საკუთარ პროფილში ინახება, AniCraft-ისგან ცალკე
+	No Ease	შენელების გარეშე
+	No Parent	მშობლის გარეშე
+	No bone: the point stays where it was drawn	ძვლის გარეშე: წერტილი იქვე რჩება, სადაც დაიხატა
+	No colour	ფერის გარეშე
+	No ease: a steady speed	შენელების გარეშე: მუდმივი სიჩქარე
+	No fill	შევსების გარეშე
+	No fill. Choose a type above to fill again.	შევსების გარეშე. ხელახლა შესავსებად ზემოთ აირჩიეთ ტიპი.
+	No plug-ins installed yet. Plug-ins are WebAssembly (.wasm) files that add commands (generators, selection effects), export formats and eases.	პლაგინები ჯერ დაინსტალირებული არ არის. პლაგინები WebAssembly (.wasm) ფაილებია, რომლებიც ამატებს ბრძანებებს (გენერატორებს, მონიშნულის ეფექტებს), ექსპორტის ფორმატებსა და შენელებებს.
+	No points of the bone's shape inside the box.	ჩარჩოში ძვლის ფიგურის არცერთი წერტილი არ არის.
+	No presets yet. Set up filters, then Save as Preset.	პრესეტები ჯერ არ არის. დააყენეთ ფილტრები, შემდეგ კი „პრესეტად შენახვა“.
+	No saved commands yet. Pick steps in the History panel (Ctrl+click), then Save As Command: they run again on the selection as one undo step.	შენახული ბრძანებები ჯერ არ არის. აირჩიეთ ნაბიჯები ისტორიის პანელში (Ctrl+დაწკაპება), შემდეგ კი „ბრძანებად შენახვა“: ისინი მონიშნულზე ხელახლა შესრულდება, როგორც დაბრუნების ერთი ნაბიჯი.
+	No saved commands yet: pick steps in the History panel and Save As Command	შენახული ბრძანებები ჯერ არ არის: აირჩიეთ ნაბიჯები ისტორიის პანელში და „ბრძანებად შენახვა“
+	No swatches. Add the current colour with +, or load the defaults from the menu.	ფერის ნიმუშები არ არის. მიმდინარე ფერი +-ით დაამატეთ, ან ნაგულისხმევები მენიუდან ჩატვირთეთ.
+	None yet. Add one below, or drag one from a ruler (View › Rulers).	ჯერ არცერთი არ არის. დაამატეთ ქვემოთ, ან გამოათრიეთ სახაზავიდან („ხედი › სახაზავები“).
+	None yet. Set up a brush in Properties, then save it below.	ჯერ არცერთი არ არის. ფუნჯი „თვისებებში“ დააყენეთ, შემდეგ კი ქვემოთ შეინახეთ.
+	Not Now	ახლა არა
+	Not added: this AppImage is not in your applications menu	არ დაემატა: ეს AppImage თქვენს აპლიკაციების მენიუში არ არის
+	Not made yet	ჯერ არ შექმნილა
+	Not saved yet	ჯერ არ არის შენახული
+	Nothing erased: on the stage the Eraser keeps symbols. Double-click one with the Selection tool to erase inside it.	არაფერი წაშლილა: სცენაზე საშლელი სიმბოლოებს ინარჩუნებს. მის შიგნით წასაშლელად ორჯერ დაწკაპეთ სიმბოლოზე მონიშვნის ხელსაწყოთი.
+	Nothing erased: the Eraser keeps drawing objects. Double-click one with the Selection tool to erase inside it.	არაფერი წაშლილა: საშლელი ნახატ ობიექტებს ინარჩუნებს. მის შიგნით წასაშლელად ორჯერ დაწკაპეთ ობიექტზე მონიშვნის ხელსაწყოთი.
+	Nothing erased: the Eraser keeps symbols and drawing objects. Double-click one with the Selection tool to erase inside it.	არაფერი წაშლილა: საშლელი სიმბოლოებსა და ნახატ ობიექტებს ინარჩუნებს. შიგნით წასაშლელად ორჯერ დაწკაპეთ რომელიმეზე მონიშვნის ხელსაწყოთი.
+	Nothing painted: Paint Inside paints only inside the fill where the stroke starts.	არაფერი დაიხატა: „ხატვა შიგნით“ ხატავს მხოლოდ იმ შევსების შიგნით, სადაც მონასმი იწყება.
+	Nothing painted: Paint Selection paints only inside the selected fills. Select them with the Selection tool first.	არაფერი დაიხატა: „მონიშნულში ხატვა“ ხატავს მხოლოდ მონიშნული შევსებების შიგნით. ჯერ მონიშნეთ ისინი მონიშვნის ხელსაწყოთი.
+	Number of points	წვეროების რაოდენობა
+	Number of sides	გვერდების რაოდენობა
+	Number of steps	ბიჯების რაოდენობა
+	Numerals (0–9)	ციფრები (0–9)
+	Object	ობიექტი
+	Object that gets the keys	ობიექტი, რომელიც საკვანძო კადრებს იღებს
+	Off	გამორთული
+	Offset along the path	წანაცვლება ტრაექტორიის გასწვრივ
+	Offset of the value	მნიშვნელობის წანაცვლება
+	Older and slower, but works with most graphics drivers. The stage is drawn on the CPU or on a graphics device of its own.	უფრო ძველი და ნელი, მაგრამ ვიდეოდრაივერების უმეტესობასთან მუშაობს. სცენა CPU-ზე ან საკუთარ გრაფიკულ მოწყობილობაზე იხატება.
+	On	ჩართული
+	On change	ცვლილებისას
+	On: a gradient or bitmap is poured where it lies on the stage, so it runs on across shapes. Off: each shape gets it fitted to its own bounds.	ჩართულისას: გრადიენტი ან ბიტმაპი იქ ისხმება, სადაც სცენაზე დევს, ამიტომ ფიგურებზე უწყვეტად გრძელდება. გამორთულისას: თითოეული ფიგურა მას საკუთარ საზღვრებზე მორგებულს იღებს.
+	One picture every this many frames of the document. 2 animates on twos: half the pictures, each held for two frames	ერთი სურათი დოკუმენტის ამდენ კადრზე. 2 — ანიმაცია ყოველ მეორე კადრზე: სურათების ნახევარი, თითოეული ორ კადრს რჩება
+	One strength: −100 eases in, +100 eases out	ერთი სიძლიერე: −100 — შენელებული დასაწყისი, +100 — შენელებული დასასრული
+	Only workspaces of your own can be renamed	სახელის შეცვლა მხოლოდ თქვენი საკუთარი სამუშაო სივრცეებისთვის შეიძლება
+	Opacity	გაუმჭვირვალობა
+	Open AniCraft Nightly from ArtCraft Launcher	AniCraft Nightly-ის გახსნა ArtCraft Launcher-იდან
+	Open Recent	ბოლოს გახსნილი ფაილების გახსნა
+	Open Themes Folder	თემების საქაღალდის გახსნა
+	Open documents	გახსნილი დოკუმენტები
+	OpenGL	OpenGL
+	Opened the themes folder: {path}	თემების საქაღალდე გაიხსნა: {path}
+	Opened the user guide at “{section}”	მომხმარებლის სახელმძღვანელო გაიხსნა განყოფილებაზე „{section}“
+	Opened the user guide in your browser	მომხმარებლის სახელმძღვანელო თქვენს ბრაუზერში გაიხსნა
+	Opened the user guide's search in your browser	მომხმარებლის სახელმძღვანელოს ძიება თქვენს ბრაუზერში გაიხსნა
+	Or click anything on the stage to take its colour.	ან დაწკაპეთ სცენაზე ნებისმიერ რამეზე მისი ფერის ასაღებად.
+	Out	გამოსვლა
+	Outline	კონტური
+	Output Panel	გამოტანის პანელი
+	Overflow	გადავსება
+	Paint Brush	სახატავი ფუნჯი
+	Paint Inside	ხატვა შიგნით
+	Paint Selection	მონიშნულში ხატვა
+	Paint Weights	წონების დახატვა
+	Paints only inside the fill where the stroke starts, leaving lines alone. Started on empty stage, it paints only the empty area there.	ხატავს მხოლოდ იმ შევსების შიგნით, სადაც მონასმი იწყება, და ხაზებს არ ეხება. სცენის ცარიელ ადგილზე დაწყებისას მხოლოდ იქაურ ცარიელ არეს ხატავს.
+	Paints only inside the selected fills, leaving lines alone.	ხატავს მხოლოდ მონიშნული შევსებების შიგნით და ხაზებს არ ეხება.
+	Panels hidden: Window › Show Panels brings them back	პანელები დამალულია: „ფანჯარა › პანელების ჩვენება“ მათ დააბრუნებს
+	Panels hidden: {key} brings them back	პანელები დამალულია: {key} მათ დააბრუნებს
+	Parent	მშობელი
+	Parent Layer	მშობელი შრე
+	Parent layer	მშობელი შრე
+	Parent of {name}: none	{name}-ის მშობელი: არცერთი
+	Parent of {name}: {parent}	{name}-ის მშობელი: {parent}
+	Parenting View	მშობლობის ხედი
+	Parenting View: show which layer each layer follows. Drag from a layer's dot to another layer to parent it; click the dot to pick or remove the parent	მშობლობის ხედი: აჩვენებს, რომელ შრეს მიჰყვება თითოეული შრე. შრის წერტილიდან სხვა შრემდე გადათრევა მას მშობლად ანიჭებს; წერტილზე დაწკაპება მშობელს ირჩევს ან აშორებს
+	Parenting view	მშობლობის ხედი
+	Parenting view: drag from a layer's dot to another layer, or click the dot to pick its parent	მშობლობის ხედი: გადაათრიეთ შრის წერტილიდან სხვა შრემდე, ან დაწკაპეთ წერტილზე მისი მშობლის ასარჩევად
+	Password	პაროლი
+	Past its ends the gradient keeps its end colours	ბოლოების მიღმა გრადიენტი თავისი ბოლოების ფერებს ინარჩუნებს
+	Past its ends the gradient mirrors back and forth	ბოლოების მიღმა გრადიენტი წინ და უკან აირეკლება
+	Past its ends the gradient starts again	ბოლოების მიღმა გრადიენტი თავიდან იწყება
+	Paste Ease	შენელების ჩასმა
+	Paste Filters	ფილტრების ჩასმა
+	Pasted image	ჩასმული სურათი
+	Pasted the copied picture ({w} × {h} px) — {undo} to undo	დაკოპირებული სურათი ჩაისვა ({w} × {h} px) — დასაბრუნებლად: {undo}
+	Pen pressure (across) to the brush's size or opacity (up). Drag a point to move it, drag elsewhere to add one, double-click a point to remove it	კალმის დაწოლა (ჰორიზონტალურად) ფუნჯის ზომასთან ან გაუმჭვირვალობასთან (ვერტიკალურად). გადასაადგილებლად გადაათრიეთ წერტილი, ახლის დასამატებლად გადაათრიეთ სხვაგან, წასაშლელად ორჯერ დაწკაპეთ წერტილზე
+	Pen pressure sets the stroke's opacity (its average over the stroke)	კალმის დაწოლა მონასმის გაუმჭვირვალობას ადგენს (მისი საშუალო მთელ მონასმზე)
+	Pen pressure varies the size, from 10 % to the full size	კალმის დაწოლა ზომას ცვლის, 10 %-დან სრულ ზომამდე
+	Pick a bone of a shape first (click it), then drag a box around the points it should move.	ჯერ აირჩიეთ ფიგურის ძვალი (დაწკაპეთ მასზე), შემდეგ კი ჩარჩოთი შემოხაზეთ წერტილები, რომლებიც მან უნდა ამოძრაოს.
+	Pick a bone of a shape first (click it), then paint its weights.	ჯერ აირჩიეთ ფიგურის ძვალი (დაწკაპეთ მასზე), შემდეგ კი მისი წონები დახატეთ.
+	Pick a bone of this shape first (click it), then click the points it should move.	ჯერ აირჩიეთ ამ ფიგურის ძვალი (დაწკაპეთ მასზე), შემდეგ კი დაწკაპეთ წერტილებზე, რომლებიც მან უნდა ამოძრაოს.
+	Pick for Save As Command	არჩევა „ბრძანებად შენახვისთვის“
+	Pick the steps to save first: Ctrl+click them in the History panel (Shift+click picks a range).	ჯერ აირჩიეთ შესანახი ნაბიჯები: Ctrl+დაწკაპეთ მათზე ისტორიის პანელში (Shift+დაწკაპება დიაპაზონს ირჩევს).
+	Picked {colour} from the stage.	სცენიდან აღებულია {colour}.
+	Pin removed. {undo} to undo.	სამაგრი წაიშალა. დასაბრუნებლად: {undo}.
+	Pins	სამაგრები
+	Pivot	ბრუნვის ცენტრი
+	Pixels	პიქსელები
+	Playback volume	დაკვრის ხმის დონე
+	Playback volume: {pct} %	დაკვრის ხმის დონე: {pct} %
+	Plug-in eases	პლაგინების შენელებები
+	Plug-in · .{ext}	პლაგინი · .{ext}
+	Plug-ins run sandboxed: they can change the open document through AniCraft's commands, never your files. An export format only reads the frames; AniCraft writes its file.	პლაგინები იზოლირებულად სრულდება: მათ ღია დოკუმენტის შეცვლა AniCraft-ის ბრძანებებით შეუძლიათ, თქვენი ფაილებისა — არასოდეს. ექსპორტის ფორმატი მხოლოდ კადრებს კითხულობს; ფაილს AniCraft წერს.
+	Point	წერტილი
+	Point size	წვეროს ზომა
+	Point value	წერტილის მნიშვნელობა
+	Polygon	მრავალკუთხედი
+	Portable: everything is kept in the data folder beside AniCraft	პორტატული: ყველაფერი AniCraft-ის გვერდით, მონაცემების საქაღალდეში ინახება
+	Posed by its bone: drag it with the Selection tool. Colour effect, blending and filters apply on every pose of the armature.	პოზას მისი ძვალი აძლევს: გადაათრიეთ ის მონიშვნის ხელსაწყოთი. ფერის ეფექტი, შერევა და ფილტრები ჩონჩხის ყველა პოზაზე მოქმედებს.
+	Position, rotation, scale, colour and filters each with their own ease	პოზიცია, შემობრუნება, მასშტაბი, ფერი და ფილტრები — თითოეული თავისი შენელებით
+	Preset	პრესეტი
+	Pressure	დაწოლა
+	Pressure as the pen measures it	დაწოლა, როგორც კალამი ზომავს
+	Pressure curve	დაწოლის მრუდი
+	Preview is off	წინასწარი ნახვა გამორთულია
+	Preview on the stage and the timeline	წინასწარი ნახვა სცენასა და ტაიმლაინზე
+	Preview through camera is on, but the camera layer is hidden. Show the layer to look through it.	კამერიდან წინასწარი ნახვა ჩართულია, მაგრამ კამერის შრე დამალულია. მასში გასახედად შრე გამოაჩინეთ.
+	Preview: the sound's loudness on each frame and the mouth each frame gets. Click or drag to show a frame on the stage	წინასწარი ნახვა: ხმის სიმძლავრე თითოეულ კადრზე და პირის ფორმა, რომელსაც თითოეული კადრი იღებს. სცენაზე კადრის საჩვენებლად დაწკაპეთ ან გადაათრიეთ
+	Preview: the sound's loudness on each frame, the threshold, the value the keys follow and where the keys land. Click or drag to show a frame on the stage	წინასწარი ნახვა: ხმის სიმძლავრე თითოეულ კადრზე, ზღვარი, მნიშვნელობა, რომელსაც საკვანძო კადრები მიჰყვება, და სად ჯდება საკვანძო კადრები. სცენაზე კადრის საჩვენებლად დაწკაპეთ ან გადაათრიეთ
+	Previewing through the camera: the Selection tool picks and moves artwork here; other tools wait. Turn off View › Preview Through Camera to draw.	კამერიდან წინასწარი ნახვისას მონიშვნის ხელსაწყო აქ ნახატს ირჩევს და ამოძრავებს; სხვა ხელსაწყოები ელოდება. სახატავად გამორთეთ „ხედი › წინასწარი ნახვა კამერიდან“.
+	Previous Document	წინა დოკუმენტი
+	Properties Panel	თვისებების პანელი
+	Property the sound drives	თვისება, რომელსაც ხმა მართავს
+	Punch	ამოკვეთა
+	Punctuation and space	პუნქტუაცია და შორისი
+	Put the object to animate on a layer first: the sound's loudness then keys its scale, alpha, position or rotation.	ჯერ ასანიმირებელი ობიექტი შრეზე მოათავსეთ: შემდეგ ხმის სიმძლავრე მის მასშტაბს, ალფას, პოზიციას ან შემობრუნებას საკვანძო კადრებით დააყენებს.
+	Put the panel back in the dock it came from	პანელის დაბრუნება იმ დოკში, საიდანაც მოვიდა
+	Put the panels back in the docks they came from	პანელების დაბრუნება იმ დოკებში, საიდანაც მოვიდნენ
+	Put the transformation point back at the centre	გარდაქმნის წერტილის ცენტრში დაბრუნება
+	Quad	კვადრატული
+	Quart	მეოთხე ხარისხის
+	Quint	მეხუთე ხარისხის
+	Radial	რადიალური
+	Radial gradient, {n} colours	რადიალური გრადიენტი, ფერი: {n}
+	Radial gradient: colours out from a centre	რადიალური გრადიენტი: ფერები ცენტრიდან გარეთ
+	Raises how much the bone moves the points under the brush	ზრდის, რამდენად ამოძრავებს ძვალი ფუნჯის ქვეშ მყოფ წერტილებს
+	Reading frames with ffmpeg. The document changes when it is done.	კადრები ffmpeg-ით იკითხება. დასრულებისას დოკუმენტი შეიცვლება.
+	Reading the video with ffmpeg…	ვიდეოს ffmpeg-ით წაკითხვა…
+	Reads the file again, or a revised one: the table's values change and everything bound to it follows	ფაილს ხელახლა კითხულობს, ან მის განახლებულ ვერსიას: ცხრილის მნიშვნელობები იცვლება და მასზე მიბმული ყველაფერი მიჰყვება
+	Reads the themes folder again, so a file you changed shows at once.	თემების საქაღალდეს ხელახლა კითხულობს, რომ შეცვლილი ფაილი მაშინვე გამოჩნდეს.
+	Rebind All	ყველას ხელახლა მიბმა
+	Rebind all points	ყველა წერტილის ხელახლა მიბმა
+	Recent	ბოლოდროინდელი
+	Recent Files	ბოლოს გახსნილი ფაილები
+	Red	წითელი
+	Reference Video	საორიენტაციო ვიდეო
+	Reference layer for tracing	საორიენტაციო შრე გადასახატად
+	Reference video	საორიენტაციო ვიდეო
+	Reflect	არეკვლა
+	Release Text from Path	ტექსტის ტრაექტორიიდან მოხსნა
+	Relink the reference video (choose the video file)	საორიენტაციო ვიდეოს ხელახლა დაკავშირება (აირჩიეთ ვიდეოფაილი)
+	Relink…	ხელახლა დაკავშირება…
+	Remote control is off: port {port} is in use or not allowed ({reason}). Is another AniCraft already open with remote control?	დისტანციური მართვა გამორთულია: პორტი {port} დაკავებულია ან დაუშვებელია ({reason}). ხომ არ არის უკვე გახსნილი სხვა AniCraft დისტანციური მართვით?
+	Remote control is off: {reason}	დისტანციური მართვა გამორთულია: {reason}
+	Remote control is on, but its token could not be saved ({reason}); set ANICRAFT_CONTROL_TOKEN for the assistant.	დისტანციური მართვა ჩართულია, მაგრამ მისი ტოკენი ვერ შეინახა ({reason}); ასისტენტისთვის დააყენეთ ANICRAFT_CONTROL_TOKEN.
+	Remote control on (port {port})	დისტანციური მართვა ჩართულია (პორტი {port})
+	Remove All	ყველას წაშლა
+	Remove Data Bindings	მონაცემებზე მიბმების წაშლა
+	Remove Depth Key	სიღრმის საკვანძო კადრის წაშლა
+	Remove Filter	ფილტრის წაშლა
+	Remove Parent	მშობლის მოხსნა
+	Remove Pin	სამაგრის წაშლა
+	Remove Video	ვიდეოს წაშლა
+	Remove Warp	გაღუნვის მოხსნა
+	Remove Warp Pin	გაღუნვის სამაგრის წაშლა
+	Remove every swatch but black and white	ყველა ფერის ნიმუშის წაშლა, შავისა და თეთრის გარდა
+	Remove from Applications Menu	აპლიკაციების მენიუდან ამოშლა
+	Remove the depth key on this frame	ამ კადრზე სიღრმის საკვანძო კადრის წაშლა
+	Remove the {property} binding	{property}-ის მიბმის წაშლა
+	Remove this colour stop (or drag it off the bar)	ამ ფერის გადასვლის წერტილის წაშლა (ან გამოათრიეთ ზოლიდან)
+	Remove warp	გაღუნვის მოხსნა
+	Remove warp pin	გაღუნვის სამაგრის წაშლა
+	Removed AniCraft from the applications menu. Add it again here any time.	AniCraft აპლიკაციების მენიუდან ამოიშალა. აქ ნებისმიერ დროს შეგიძლიათ ხელახლა დაამატოთ.
+	Removed the change event — {undo} to undo	ცვლილების მოვლენა წაიშალა — დასაბრუნებლად: {undo}
+	Removed the reference video — {undo} to undo	საორიენტაციო ვიდეო წაიშალა — დასაბრუნებლად: {undo}
+	Removes the bone and the bones below it; the shape's points follow the bones that are left	შლის ძვალს და მის ქვემოთ მყოფ ძვლებს; ფიგურის წერტილები დარჩენილ ძვლებს მიჰყვება
+	Removes the bone and the bones below it; what they moved stays where it is, on a layer of its own	შლის ძვალს და მის ქვემოთ მყოფ ძვლებს; რასაც ისინი ამოძრავებდნენ, ადგილზე რჩება, საკუთარ შრეზე
+	Removes the picked pin from every keyframe (Delete)	არჩეულ სამაგრს ყველა საკვანძო კადრიდან შლის (Delete)
+	Removes this binding: the property is the instance's own again	შლის ამ მიბმას: თვისება ისევ ინსტანსის საკუთარი ხდება
+	Rename Brush	ფუნჯის სახელის შეცვლა
+	Rename Filter Preset	ფილტრის პრესეტის სახელის შეცვლა
+	Rename Preset	პრესეტის სახელის შეცვლა
+	Rename Saved Command	შენახული ბრძანების სახელის შეცვლა
+	Rename Saved Ease	შენახული შენელების სახელის შეცვლა
+	Rename Swatch	ფერის ნიმუშის სახელის შეცვლა
+	Rename “{name}”	სახელის შეცვლა: „{name}“
+	Rename…	სახელის შეცვლა…
+	Replace	ჩანაცვლება
+	Replace these swatches with a new document's set	ამ ფერის ნიმუშების ჩანაცვლება ახალი დოკუმენტის ნაკრებით
+	Reset Transformation Point	გარდაქმნის წერტილის ჩამოყრა
+	Reset transformation point	გარდაქმნის წერტილის ჩამოყრა
+	Reset “{name}”	„{name}“-ის ჩამოყრა
+	Reshape the path with the Subselection tool ({key}): drag its points and handles, double-click it to add a point; the text follows	ტრაექტორიის ფორმა ნაწილობრივი მონიშვნის ხელსაწყოთი ({key}) შეცვალეთ: გადაათრიეთ მისი წერტილები და სახელურები, წერტილის დასამატებლად ორჯერ დაწკაპეთ მასზე; ტექსტი მიჰყვება
+	Resize	ზომის შეცვლა
+	Resize the dock above the stage	სცენის ზემოთ მდებარე დოკის ზომის შეცვლა
+	Resize the dock below the stage	სცენის ქვემოთ მდებარე დოკის ზომის შეცვლა
+	Resize the layer names and the frames	შრეების სახელებისა და კადრების ზომის შეცვლა
+	Resize the left dock	მარცხენა დოკის ზომის შეცვლა
+	Resize {first} and {second}	{first}-ისა და {second}-ის ზომის შეცვლა
+	Rest	მოსვენება
+	Reveal in Finder	Finder-ში ჩვენება
+	Right margin	მარჯვენა ველი
+	Rough edge	უხეში კიდე
+	Round Taper	მრგვალი წაწვეტება
+	Round dots spaced along the stroke.	მონასმის გასწვრივ დაშორებული მრგვალი წერტილები.
+	Rounded lips: oh, oo and w	მომრგვალებული ტუჩები: oh, oo და w
+	Row number	სტრიქონის ნომერი
+	Rows	სტრიქონები
+	Rulers	სახაზავები
+	Rulers, Grid and Guides	სახაზავები, ბადე და დამხმარე ხაზები
+	Run Command…	ბრძანების გაშვება…
+	Run a saved command (a .json file)	შენახული ბრძანების გაშვება (.json ფაილი)
+	Run it on the selection (one undo step)	მონიშნულზე გაშვება (დაბრუნების ერთი ნაბიჯი)
+	Run the text along the path the other way, on its other side	ტექსტის ტრაექტორიის გასწვრივ საპირისპირო მიმართულებით, მის მეორე მხარეს გატარება
+	Run “{name}”	„{name}“-ის გაშვება
+	Runs each time the viewer changes the field's text, on the timeline the field is on. Scripts hear the same event with addEventListener(Event.CHANGE, …).	სრულდება ყოველ ჯერზე, როცა მაყურებელი ველის ტექსტს ცვლის, იმ ტაიმლაინზე, სადაც ველია. სკრიპტები იმავე მოვლენას addEventListener(Event.CHANGE, …)-ით იჭერენ.
+	Sample Colour	ფერის აღება
+	Save All	ყველაფრის შენახვა
+	Save As Command	ბრძანებად შენახვა
+	Save As Command…	ბრძანებად შენახვა…
+	Save Brush	ფუნჯის შენახვა
+	Save Ease	შენელების შენახვა
+	Save Filter Preset	ფილტრის პრესეტის შენახვა
+	Save Workspace	სამუშაო სივრცის შენახვა
+	Save Workspace…	სამუშაო სივრცის შენახვა…
+	Save as	შენახვა როგორც
+	Save as Preset…	პრესეტად შენახვა…
+	Save as Template	შაბლონად შენახვა
+	Save as Template…	შაბლონად შენახვა…
+	Save these swatches as a swatch file (.json) for other documents	ამ ფერის ნიმუშების შენახვა ფერის ნიმუშების ფაილად (.json) სხვა დოკუმენტებისთვის
+	Saved command	შენახული ბრძანება
+	Saved command name	შენახული ბრძანების სახელი
+	Saved commands	შენახული ბრძანებები
+	Saved commands are kept in a folder on your computer: save them in the desktop app.	შენახული ბრძანებები თქვენს კომპიუტერზე, საქაღალდეში ინახება: შეინახეთ ისინი დესკტოპის აპში.
+	Saved commands are small JSON files: share one by sending it; Commands › Run Command… runs a file without adding it.	შენახული ბრძანებები პატარა JSON ფაილებია: გასაზიარებლად უბრალოდ გაგზავნეთ; „ბრძანებები › ბრძანების გაშვება…“ ფაილს დამატების გარეშე უშვებს.
+	Saved ease name	შენახული შენელების სახელი
+	Saved ease “{name}”	შენახული შენელება „{name}“
+	Saved eases	შენახული შენელებები
+	Saved the brush “{name}” to your brushes.	ფუნჯი „{name}“ თქვენს ფუნჯებში შეინახა.
+	Saved “{name}”: find it at the end of the Commands menu	„{name}“ შეინახა: იპოვეთ ის „ბრძანებების“ მენიუს ბოლოს
+	Saved:	შენახულია:
+	Saves the brush in hand as one of yours (one with that name is replaced)	ხელში არსებულ ფუნჯს თქვენს ფუნჯად ინახავს (იმავე სახელის ფუნჯი ჩანაცვლდება)
+	Scale of the value	მნიშვნელობის მასშტაბი
+	Scale, turn and skew it with the Gradient Transform tool (F).	მისი მასშტაბი, შემობრუნება და დახრა გრადიენტის გარდაქმნის ხელსაწყოთი (F) შეცვალეთ.
+	Scaling	მასშტაბირება
+	Scatter	გაფანტვა
+	Scripts	სკრიპტები
+	Search the User Guide	ძიება მომხმარებლის სახელმძღვანელოში
+	Seconds into the video to begin at	ვიდეოს რომელი წამიდან დაიწყოს
+	Seconds of video to take. 0 takes it to its end	ვიდეოს რამდენი წამი აიღოს. 0 — ბოლომდე
+	Select a line to turn it into a fill. A fill on its own stays as it is	მონიშნეთ ხაზი, რომ შევსებად გარდაიქმნას. ცალკე მდგომი შევსება უცვლელი რჩება
+	Select a tweened span to edit its ease	მისი შენელების რედაქტირებისთვის მონიშნეთ ინტერპოლირებული მონაკვეთი
+	Select one button or movie clip instance on the stage to give it events (a graphic can't have them: set its symbol's Type in Properties). An input text field has a change event.	მოვლენების მისანიჭებლად მონიშნეთ სცენაზე ღილაკის ან ანიმაციური კლიპის ერთი ინსტანსი (გრაფიკას ისინი არ აქვს: შეცვალეთ მისი სიმბოლოს ტიპი „თვისებებში“). შესაყვან ტექსტურ ველს ცვლილების მოვლენა აქვს.
+	Select one symbol instance to bind to data.	მონაცემებზე მისაბმელად მონიშნეთ სიმბოლოს ერთი ინსტანსი.
+	Selectable	მოსანიშნი
+	Selection edges hidden	მონიშნულის კიდეები დამალულია
+	Selection edges shown	მონიშნულის კიდეები ჩანს
+	Set Data Cell	მონაცემთა უჯრის დაყენება
+	Set Data Table	მონაცემთა ცხრილის დაყენება
+	Set Ease	შენელების დაყენება
+	Set Key Column	გასაღების სვეტის დაყენება
+	Set Point Weight	წერტილის წონის დაყენება
+	Set Transformation Point	გარდაქმნის წერტილის დაყენება
+	Set in the colour picker or picked with the Eyedropper. Choose Solid in the picker to fill with a colour again.	დაყენებულია ფერის ამრჩევში ან აღებულია პიპეტით. ხელახლა ფერით შესავსებად ამრჩევში აირჩიეთ „ერთფეროვანი“.
+	Shape the curve point by point, save it, copy it to other tweens	მრუდის ფორმირება წერტილ-წერტილ, შენახვა, სხვა ინტერპოლაციებში კოპირება
+	Shortcut for “{name}”	„{name}“-ის მალსახმობი
+	Shortcut…	მალსახმობი…
+	Show	ჩვენება
+	Show Grid	ბადის ჩვენება
+	Show Guides	დამხმარე ხაზების ჩვენება
+	Show Panels	პანელების ჩვენება
+	Show all layers	ყველა შრის ჩვენება
+	Show all layers as artwork	ყველა შრის ნახატად ჩვენება
+	Show all layers as outlines	ყველა შრის კონტურებად ჩვენება
+	Show border	ჩარჩოს ჩვენება
+	Show grid	ბადის ჩვენება
+	Show guides	დამხმარე ხაზების ჩვენება
+	Show in File Explorer	File Explorer-ში ჩვენება
+	Show in Folder	საქაღალდეში ჩვენება
+	Show over objects	ობიექტების ზემოთ ჩვენება
+	Show the built-in preset {name}	ჩაშენებული პრესეტის {name} ჩვენება
+	Shown in your system's file viewer	ნაჩვენებია თქვენი სისტემის ფაილების მენეჯერში
+	Shows every row and column (or double-click the table in the list)	ყველა სტრიქონისა და სვეტის ჩვენება (ან ორჯერ დაწკაპეთ ცხრილზე სიაში)
+	Shows the folder your own themes are kept in.	აჩვენებს საქაღალდეს, სადაც თქვენი საკუთარი თემები ინახება.
+	Shows the points of shapes with bones: a square follows one bone, a triangle several. Click a bone to see the points it moves (filled). Click a point, or drag a box around points, to make them follow only that bone; Shift shares the bone with the ones they follow, Ctrl takes them from it. Turn on Paint Weights in Properties to brush the bone's influence on, off or smooth, shown as a heat map.	აჩვენებს ძვლებიანი ფიგურების წერტილებს: კვადრატი ერთ ძვალს მიჰყვება, სამკუთხედი — რამდენიმეს. დაწკაპეთ ძვალზე, რომ ნახოთ, რომელ წერტილებს ამოძრავებს (შევსებული). დაწკაპეთ წერტილზე ან ჩარჩოთი შემოხაზეთ წერტილები, რომ მხოლოდ ამ ძვალს მიჰყვნენ; Shift ძვალს იმ ძვლებთან უზიარებს, რომლებსაც ისინი მიჰყვება, Ctrl მათ მას აშორებს. ძვლის გავლენის ფუნჯით დასატანად, მოსაშორებლად ან დასარბილებლად „თვისებებში“ ჩართეთ „წონების დახატვა“; გავლენა თერმული რუკით ჩანს.
+	Side	მხარე
+	Sides	გვერდები
+	Silence below	სიჩუმე ქვემოთ
+	Silence: the mouth at rest	სიჩუმე: პირი მოსვენებულია
+	Sine	სინუსოიდური
+	Single line	ერთი სტრიქონი
+	Slide X	სრიალი X
+	Slide Y	სრიალი Y
+	Small	პატარა
+	Snap accuracy	მიბმის სიზუსტე
+	Snap to Grid	ბადეზე მიბმა
+	Snap to Guides	დამხმარე ხაზებზე მიბმა
+	Snap to Pixels	პიქსელებზე მიბმა
+	Snap to grid	ბადეზე მიბმა
+	Snap to guides	დამხმარე ხაზებზე მიბმა
+	Soft	რბილი
+	Soft Focus	რბილი ფოკუსი
+	Soft Shadow	რბილი ჩრდილი
+	Soften Fill Edges	შევსების კიდეების შერბილება
+	Soften Fill Edges…	შევსების კიდეების შერბილება…
+	Some artwork on this frame is left out: it holds more than AniCraft draws at once. Nothing is lost. Look for symbols nested many times over.	ამ კადრზე ნახატის ნაწილი გამოტოვებულია: ის იმაზე მეტს შეიცავს, ვიდრე AniCraft ერთდროულად ხატავს. არაფერი იკარგება. მოძებნეთ ბევრჯერ ჩადგმული სიმბოლოები.
+	Sounds	ხმები
+	Space Evenly Horizontally	ჰორიზონტალურად თანაბრად განაწილება
+	Space Evenly Vertically	ვერტიკალურად თანაბრად განაწილება
+	Spacing ↔	დაშორება ↔
+	Spacing ↕	დაშორება ↕
+	Span Length	მონაკვეთის სიგრძე
+	Spatter	შხეფები
+	Speed as pressure	სიჩქარე დაწოლის ნაცვლად
+	Split Motion	მოძრაობის დაყოფა
+	Split the motion tween in two at frame {frame} — {undo} to undo	მოძრაობის ინტერპოლაცია ორად გაიყო კადრზე {frame} — დასაბრუნებლად: {undo}
+	Spread lips: ee and e, and the hiss of s and t	გაშლილი ტუჩები: ee და e, ასევე s-ისა და t-ის სისინი
+	Spring	ზამბარა
+	Spring damping	ზამბარის მილევა
+	Spring strength	ზამბარის სიძლიერე
+	Springs	ზამბარები
+	Squash and stretch without growing: scale goes geometrically between keys, and a scale axis without keys follows the other so the area stays	შეკუმშვა და გაჭიმვა ზრდის გარეშე: მასშტაბი საკვანძო კადრებს შორის გეომეტრიულად იცვლება, ხოლო საკვანძო კადრების გარეშე დარჩენილი მასშტაბის ღერძი მეორეს მიჰყვება, რომ ფართობი შენარჩუნდეს
+	Squash and stretch without growing: scale goes geometrically between keys, so keys of one area keep it on every frame	შეკუმშვა და გაჭიმვა ზრდის გარეშე: მასშტაბი საკვანძო კადრებს შორის გეომეტრიულად იცვლება, ამიტომ ერთი ფართობის საკვანძო კადრები მას ყველა კადრზე ინარჩუნებს
+	Stack With	დაწყობა ერთად:
+	Stamp the tip as separate dabs along the stroke	წვერის ცალკეულ ლაქებად დატანა მონასმის გასწვრივ
+	Star	ვარსკვლავი
+	Star point size	ვარსკვლავის წვეროს ზომა
+	Start a bone inside a shape, or on a symbol instance and drag to the instance or shape it moves.	დაიწყეთ ძვალი ფიგურის შიგნით ან სიმბოლოს ინსტანსზე და გადაათრიეთ იმ ინსტანსამდე ან ფიგურამდე, რომელსაც ის ამოძრავებს.
+	Start at	დაწყება
+	Start at (seconds)	დაწყება (წამები)
+	Start it from the menu like any app, and open .anicraft, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	გაუშვით ის მენიუდან, როგორც ნებისმიერი აპი, და გახსენით .anicraft, .fla და .xfl ფაილები ორჯერ დაწკაპებით. იცვლება მხოლოდ თქვენი მონაცემების საქაღალდე; „პარამეტრები › პროგრამის შესახებ“ მას ისევ ამოშლის.
+	Static text	სტატიკური ტექსტი
+	Static text is drawn as laid out. Scripts set dynamic text while the movie plays; viewers type into input text.	სტატიკური ტექსტი ისე იხატება, როგორც განლაგებულია. დინამიკურ ტექსტს ფილმის დაკვრისას სკრიპტები აყენებს; შესაყვან ტექსტში მაყურებლები კრეფენ.
+	Step	საფეხურებრივი
+	Steps	ბიჯები
+	Stop reading the video. The document stays as it is	ვიდეოს კითხვის შეწყვეტა. დოკუმენტი უცვლელი რჩება
+	Stop the export; nothing is written	ექსპორტირების შეწყვეტა; არაფერი ჩაიწერება
+	Stop {n}	გადასვლის წერტილი {n}
+	Stop {stop} at	გადასვლის წერტილი {stop}, პოზიცია
+	Stroke colour: click to pick the colour and how clear it is	კონტურის ფერი: დაწკაპეთ ფერისა და მისი გამჭვირვალობის ასარჩევად
+	Stroke width: drag all the way down for a hairline	კონტურის სიგანე: თმისებრი ხაზისთვის ბოლომდე ჩამოათრიეთ
+	Strokes are one colour	კონტურები ერთფეროვანია
+	Subscript	ქვედა ინდექსი
+	Superscript	ზედა ინდექსი
+	Superscript and subscript	ზედა და ქვედა ინდექსი
+	Swap	გაცვლა
+	Swap Colours	ფერების გაცვლა
+	Swap the stroke and fill colours	კონტურისა და შევსების ფერების გაცვლა
+	Swatch clicks set the fill: a colour or a gradient	ფერის ნიმუშზე დაწკაპება შევსებას აყენებს: ფერს ან გრადიენტს
+	Swatch clicks set the stroke colour (gradients still go to the fill)	ფერის ნიმუშზე დაწკაპება კონტურის ფერს აყენებს (გრადიენტები მაინც შევსებას ეძლევა)
+	Swatch file	ფერის ნიმუშების ფაილი
+	Swatch file or GIMP palette	ფერის ნიმუშების ფაილი ან GIMP-ის პალიტრა
+	Swatch name	ფერის ნიმუშის სახელი
+	Swatch options: import, export, defaults	ფერის ნიმუშების პარამეტრები: იმპორტი, ექსპორტირება, ნაგულისხმევები
+	Swatch {n}: {name}	ფერის ნიმუში {n}: {name}
+	Swatches	ფერის ნიმუშები
+	Swatches Panel	ფერის ნიმუშების პანელი
+	Swatches set the	ფერის ნიმუშები აყენებს:
+	Swatches: the web-safe palette, the colours used lately and the document's swatches	ფერის ნიმუშები: ვებისთვის უსაფრთხო პალიტრა, ბოლოს გამოყენებული ფერები და დოკუმენტის ფერის ნიმუშები
+	Symbols	სიმბოლოები
+	Table	ცხრილი
+	Takes the mesh and its pins off the artwork on every keyframe: it shows as drawn again	ყველა საკვანძო კადრზე ნახატს ბადესა და მის სამაგრებს აშორებს: ის ისევ ისე ჩანს, როგორც დაიხატა
+	Taper	წაწვეტება
+	Taper at the end	წაწვეტება ბოლოში
+	Taper at the start	წაწვეტება დასაწყისში
+	Templates	შაბლონები
+	Test the movie ({key}): its trace actions, frame-script logs and anything that couldn't run appear here.	შეამოწმეთ ფილმი ({key}): აქ ჩანს მისი trace მოქმედებები, კადრის სკრიპტების ჟურნალი და ყველაფერი, რაც ვერ შესრულდა.
+	Test the movie: its trace actions, frame-script logs and anything that couldn't run appear here.	შეამოწმეთ ფილმი: აქ ჩანს მისი trace მოქმედებები, კადრის სკრიპტების ჟურნალი და ყველაფერი, რაც ვერ შესრულდა.
+	Text Character Style	ტექსტის სიმბოლოს სტილი
+	Text Paragraph Style	ტექსტის აბზაცის სტილი
+	Text Styles	ტექსტის სტილები
+	Text Type	ტექსტის ტიპი
+	Text link	ტექსტის ბმული
+	Text on Path	ტექსტი ტრაექტორიაზე
+	Text type	ტექსტის ტიპი
+	Text: at the caret	ტექსტი: კურსორთან
+	Texture	ტექსტურა
+	That fill is a solid colour. Click its Fill swatch and choose Linear, Radial or Bitmap to give it a gradient.	ეს შევსება ერთიანი ფერია. გრადიენტის მისაცემად დაწკაპეთ მის შევსების ფერის ნიმუშზე და აირჩიეთ „წრფივი“, „რადიალური“ ან „ბიტმაპი“.
+	That is a large document. A reference layer shows the same video without keeping its frames.	ეს დიდი დოკუმენტია. საორიენტაციო შრე იმავე ვიდეოს აჩვენებს მისი კადრების შენახვის გარეშე.
+	That name belongs to a built-in workspace	ეს სახელი ჩაშენებულ სამუშაო სივრცეს ეკუთვნის
+	That name is too long	ეს სახელი ძალიან გრძელია
+	The HTML export carries these characters' outlines in this field's font, so text a script sets looks the same in every browser. Left out, with a note in the export's report, when the font's licence doesn't allow embedding.	HTML ექსპორტს ამ სიმბოლოების მოხაზულობები ამ ველის შრიფტით მიაქვს, რომ სკრიპტის მიერ დაყენებული ტექსტი ყველა ბრაუზერში ერთნაირად გამოიყურებოდეს. გამოტოვებულია, ექსპორტის ანგარიშში შენიშვნით, როცა შრიფტის ლიცენზია ჩაშენებას არ უშვებს.
+	The Mac's own graphics.	Mac-ის საკუთარი გრაფიკა.
+	The applications menu belongs to an AppImage on Linux: use the desktop app	აპლიკაციების მენიუ Linux-ზე AppImage-ს ეკუთვნის: გამოიყენეთ დესკტოპის აპი
+	The applications menu now starts this copy of AniCraft	აპლიკაციების მენიუ ახლა AniCraft-ის ამ ასლს უშვებს
+	The artwork has a warp mesh. Add more pins, then drag one to bend it around the others.	ნახატს გაღუნვის ბადე აქვს. დაამატეთ მეტი სამაგრი, შემდეგ კი რომელიმე გადაათრიეთ, რომ დანარჩენების გარშემო მოღუნოთ.
+	The artwork keeps its place and size: the stage changes around it.	ნახატი თავის ადგილსა და ზომას ინარჩუნებს: სცენა მის გარშემო იცვლება.
+	The base "{base}" is not one of "dark", "light" or "high-contrast".	საფუძველი „{base}“ არ არის „dark“, „light“ ან „high-contrast“.
+	The bones that move the point, and their shares	ძვლები, რომლებიც წერტილს ამოძრავებს, და მათი წილები
+	The brush's radius on the stage ({keys})	ფუნჯის რადიუსი სცენაზე ({keys})
+	The characters differ here; it shows the first one's. A change applies to all of them	სიმბოლოები აქ განსხვავდება; ნაჩვენებია პირველის მნიშვნელობა. ცვლილება ყველა მათგანზე გავრცელდება
+	The characters in this text	სიმბოლოები ამ ტექსტში
+	The colour of {role}, {value}, is not written as "#rrggbb" or "#rrggbbaa".	{role}-ის ფერი, {value}, ჩაწერილი არ არის „#rrggbb“ ან „#rrggbbaa“ სახით.
+	The column's number times this	სვეტის რიცხვი გამრავლებული ამაზე
+	The copied picture could not be pasted: {error}	დაკოპირებული სურათის ჩასმა ვერ მოხერხდა: {error}
+	The distance between dabs, as a part of the size	მანძილი ლაქებს შორის, ზომის წილად
+	The export stopped unexpectedly	ექსპორტირება მოულოდნელად შეწყდა
+	The fewest frames a mouth is held, so it doesn't flicker; lips together are kept however short	რამდენ კადრს რჩება პირის ფორმა სულ მცირე, რომ არ ციმციმებდეს; ერთად მიტანილი ტუჩები რჩება, რაც არ უნდა მოკლე იყოს
+	The file could not be read: {e}	ფაილის წაკითხვა ვერ მოხერხდა: {e}
+	The file dialog could not be shown	ფაილის დიალოგის ჩვენება ვერ მოხერხდა
+	The file has no "anicraft_theme" number, so it is not a theme.	ფაილს „anicraft_theme“ ნომერი არ აქვს, ამიტომ თემა არ არის.
+	The file held more than a table keeps; the rest was left out.	ფაილი იმაზე მეტს შეიცავდა, ვიდრე ცხრილი იტევს; დანარჩენი გამოტოვებულია.
+	The file is larger than {size} KB, so it is not a theme.	ფაილი {size} KB-ზე დიდია, ამიტომ თემა არ არის.
+	The file is not valid JSON: {e}	ფაილი სწორი JSON არ არის: {e}
+	The fill grows by the distance; its corners round	შევსება ამ მანძილით იზრდება; მისი კუთხეები მრგვალდება
+	The fill shrinks by the distance; its corners stay sharp	შევსება ამ მანძილით მცირდება; მისი კუთხეები მახვილი რჩება
+	The first frame of the span the table is played over	მონაკვეთის პირველი კადრი, რომელზეც ცხრილი იკვრება
+	The graphics card draws the stage again.	ვიდეობარათი სცენას ისევ ხატავს.
+	The graphics card stopped drawing the stage, so the CPU does for now; AniCraft tries the graphics card again soon. It said: {why}	ვიდეობარათმა სცენის ხატვა შეწყვიტა, ამიტომ ამჟამად მას CPU ხატავს; AniCraft ვიდეობარათს მალე ხელახლა სცდის. შეტყობინება: {why}
+	The graphics card stopped drawing the stage, so the CPU does for the rest of this session. It said: {why}	ვიდეობარათმა სცენის ხატვა შეწყვიტა, ამიტომ ამ სესიის ბოლომდე მას CPU ხატავს. შეტყობინება: {why}
+	The graphics card stopped drawing the stage, so the CPU draws it for the rest of this session.	ვიდეობარათმა სცენის ხატვა შეწყვიტა, ამიტომ ამ სესიის ბოლომდე მას CPU ხატავს.
+	The graphics card stopped drawing the stage, so the CPU draws it now; AniCraft tries the graphics card again in {seconds} s.	ვიდეობარათმა სცენის ხატვა შეწყვიტა, ამიტომ ახლა მას CPU ხატავს; AniCraft ვიდეობარათს {seconds} წმ-ში ხელახლა სცდის.
+	The graphics driver reported a problem; AniCraft carried on and autosaved your work (the details are in anicraft.log).	ვიდეოდრაივერმა პრობლემა შეატყობინა; AniCraft-მა მუშაობა გააგრძელა და თქვენი ნამუშევარი ავტომატურად შეინახა (დეტალები anicraft.log-შია).
+	The layer stays where it is on screen while the camera moves: for titles and HUDs	კამერის მოძრაობისას შრე ეკრანზე თავის ადგილზე რჩება: სათაურებისა და HUD-ებისთვის
+	The layer stays; it no longer shows a video	შრე რჩება; ის ვიდეოს აღარ აჩვენებს
+	The layer whose object the sound drives: the keys are written on it	შრე, რომლის ობიექტსაც ხმა მართავს: საკვანძო კადრები მასზე იწერება
+	The mask's brightness reveals: white shows, black hides, greys show partly	ნიღბის სიკაშკაშე აჩენს: თეთრი ჩანს, შავი იმალება, ნაცრისფერი ნაწილობრივ ჩანს
+	The mask's fills reveal fully, whatever their colour or opacity	ნიღბის შევსებები სრულად აჩენს, მიუხედავად მათი ფერისა ან გაუმჭვირვალობისა
+	The mask's opacity reveals: gradients to transparent and faded shapes give soft edges	ნიღბის გაუმჭვირვალობა აჩენს: გამჭვირვალემდე გრადიენტები და მკრთალი ფიგურები რბილ კიდეებს იძლევა
+	The menu starts another AppImage: {path}	მენიუ სხვა AppImage-ს უშვებს: {path}
+	The movie shows what the frame on the stage shows. Deeper layers (Window › Layer Depth) move and zoom less.	ფილმი იმას აჩვენებს, რასაც სცენაზე არსებული კადრი. უფრო ღრმა შრეები („ფანჯარა › შრის სიღრმე“) ნაკლებად მოძრაობს და მასშტაბირდება.
+	The name scripts use for the field, as in score_txt.text = "10" (letters, digits and _)	სახელი, რომლითაც სკრიპტები ველს მიმართავს, მაგალითად score_txt.text = "10" (ასოები, ციფრები და _)
+	The next segment starts as a corner. Click the point again, or press Enter, to finish.	შემდეგი სეგმენტი კუთხით იწყება. დასასრულებლად კიდევ ერთხელ დაწკაპეთ წერტილზე ან დააჭირეთ Enter-ს.
+	The object is not an instance of a graphic symbol	ობიექტი გრაფიკული სიმბოლოს ინსტანსი არ არის
+	The object on the layer that the sound drives	შრეზე არსებული ობიექტი, რომელსაც ხმა მართავს
+	The pen's tilt turns the tip: the way it leans adds to the brush's angle	კალმის დახრა წვერს აბრუნებს: დახრის მიმართულება ფუნჯის კუთხეს ემატება
+	The pictures' longest edge. A smaller video is never enlarged; smaller pictures make a smaller document	სურათების უგრძესი მხარე. უფრო პატარა ვიდეო არასოდეს დიდდება; პატარა სურათები უფრო პატარა დოკუმენტს ქმნის
+	The point whose weights show below (ringed on the stage). Click one with the Bind tool, or type its number	წერტილი, რომლის წონებიც ქვემოთ ჩანს (სცენაზე რგოლით მონიშნული). დაწკაპეთ რომელიმეზე მიბმის ხელსაწყოთი, ან აკრიფეთ მისი ნომერი
+	The previous AniCraft Nightly session did not finish normally. The start-up log in Preferences › About says what it did last; no report has been sent.	AniCraft Nightly-ის წინა სესია ნორმალურად არ დასრულებულა. „პარამეტრები › პროგრამის შესახებ“-ში გაშვების ჟურნალი გეტყვით, რა გააკეთა ბოლოს; ანგარიში არ გაგზავნილა.
+	The property's curve in the motion tween on the span (one is made for a lone object): the span stays whole, and the Motion Editor shows the curve	თვისების მრუდი მონაკვეთის მოძრაობის ინტერპოლაციაში (ცალკე მდგომი ობიექტისთვის ის იქმნება): მონაკვეთი მთლიანი რჩება, მოძრაობის რედაქტორი კი მრუდს აჩვენებს
+	The property's value on the sound's loudest frame	თვისების მნიშვნელობა ხმის ყველაზე ხმამაღალ კადრზე
+	The property's value where nothing sounds (or the sound is under the threshold)	თვისების მნიშვნელობა იქ, სადაც არაფერი ჟღერს (ან ხმა ზღვარს ქვემოთაა)
+	The reference video can't be shown: {why}	საორიენტაციო ვიდეოს ჩვენება შეუძლებელია: {why}
+	The reference video is relinked — {undo} to undo	საორიენტაციო ვიდეო ხელახლა დაუკავშირდა — დასაბრუნებლად: {undo}
+	The selected bitmaps become filled shapes, one for each area of colour. Pixels under half opacity stay empty.	მონიშნული ბიტმაპები შევსებულ ფიგურებად გარდაიქმნება, ფერის თითოეული არისთვის ერთი. ნახევარზე ნაკლები გაუმჭვირვალობის პიქსელები ცარიელი რჩება.
+	The selected objects turn, scale and skew together, as one arrangement	მონიშნული ობიექტები ერთად, ერთი კომპოზიციის სახით ბრუნავს, მასშტაბირდება და იხრება
+	The soft edge is added round the fill	რბილი კიდე შევსებას გარშემო ემატება
+	The soft edge is taken from the fill, which keeps its size	რბილი კიდე შევსებას აკლდება, რომელიც თავის ზომას ინარჩუნებს
+	The sound that is read: any sound on this timeline's keyframes	ხმა, რომელიც იკითხება: ამ ტაიმლაინის საკვანძო კადრებზე არსებული ნებისმიერი ხმა
+	The sound's loudness on each frame keys a property of an object.	ხმის სიმძლავრე თითოეულ კადრზე ობიექტის თვისებას საკვანძო კადრებით აყენებს.
+	The speech picks a mouth for each frame: a first pass to polish by hand.	მეტყველება თითოეული კადრისთვის პირის ფორმას ირჩევს: პირველი მიახლოება, რომელსაც ხელით დახვეწავთ.
+	The stage's height, in pixels	სცენის სიმაღლე, პიქსელებში
+	The stage's width, in pixels	სცენის სიგანე, პიქსელებში
+	The text follows the shape's outline. {undo} to undo.	ტექსტი ფიგურის კონტურს მიჰყვება. დასაბრუნებლად: {undo}.
+	The text is darker than the panels, but the base is dark. Use "base": "light".	ტექსტი პანელებზე მუქია, მაგრამ საფუძველი მუქია. გამოიყენეთ "base": "light".
+	The text is lighter than the panels, but the base is light. Use "base": "dark".	ტექსტი პანელებზე ღიაა, მაგრამ საფუძველი ღიაა. გამოიყენეთ "base": "dark".
+	The theme is in format {theirs}; this AniCraft reads format {ours}. Update AniCraft to use it.	თემა {theirs} ფორმატშია; AniCraft-ის ეს ვერსია {ours} ფორმატს კითხულობს. მის გამოსაყენებლად განაახლეთ AniCraft.
+	The theme “{name}” is not in the themes folder. Showing {palette}.	თემა „{name}“ თემების საქაღალდეში არ არის. ნაჩვენებია {palette}.
+	The theme “{name}” is not used: {why} Showing {palette}.	თემა „{name}“ არ გამოიყენება: {why} ნაჩვენებია {palette}.
+	The transformation point (the white circle Free Transform shows): what this instance turns, scales and skews about, on the stage, here and in tweens. Drag the circle with Free Transform, or set it here	გარდაქმნის წერტილი (თეთრი წრე, რომელსაც თავისუფალი გარდაქმნა აჩვენებს): რის მიმართაც ეს ინსტანსი ბრუნავს, მასშტაბირდება და იხრება სცენაზე, აქ და ინტერპოლაციებში. გადაათრიეთ წრე თავისუფალი გარდაქმნით ან აქ დააყენეთ
+	The video could not be imported: this computer would not start another thread.	ვიდეოს იმპორტი ვერ მოხერხდა: ამ კომპიუტერმა ახალი ნაკადი ვერ გაუშვა.
+	The video could not be read.	ვიდეოს წაკითხვა ვერ მოხერხდა.
+	The video could not be read: this computer would not start another thread.	ვიდეოს წაკითხვა ვერ მოხერხდა: ამ კომპიუტერმა ახალი ნაკადი ვერ გაუშვა.
+	The video was longer than one import takes: the rest was left out.	ვიდეო იმაზე გრძელი იყო, ვიდრე ერთი იმპორტი იღებს: დანარჩენი გამოტოვებულია.
+	The video was not imported: another document was opened while it was being read. Import it again.	ვიდეო არ შემოვიდა: წაკითხვისას სხვა დოკუმენტი გაიხსნა. ხელახლა შემოიტანეთ.
+	The video's frames become bitmaps on a new layer, one keyframe each at the document's frame rate, with its sound. They are saved in the document and export with the movie	ვიდეოს კადრები ახალ შრეზე ბიტმაპებად იქცევა, თითო საკვანძო კადრი დოკუმენტის კადრების სიხშირით, ხმასთან ერთად. ისინი დოკუმენტში ინახება და ფილმთან ერთად ექსპორტირდება
+	The video's sound goes on a layer of its own as a stream sound, in time with the frames	ვიდეოს ხმა ცალკე შრეზე ნაკადურ ხმად თავსდება, კადრებთან სინქრონულად
+	The viewer changed the field's text	მაყურებელმა ველის ტექსტი შეცვალა
+	The whole selection	მთელი მონიშნული
+	The whole table, however long it gets	მთელი ცხრილი, რა სიგრძისაც არ უნდა გახდეს
+	Then click a shape on the stage: the text follows its outline (Esc cancels)	შემდეგ დაწკაპეთ ფიგურაზე სცენაზე: ტექსტი მის კონტურს გაჰყვება (Esc აუქმებს)
+	There are too many workspaces; replace one of yours	სამუშაო სივრცეები ძალიან ბევრია; ჩაანაცვლეთ თქვენი რომელიმე
+	There is already a workspace of that name	ამ სახელის სამუშაო სივრცე უკვე არსებობს
+	There is no colour role named "{role}".	ფერის როლი სახელით „{role}“ არ არსებობს.
+	There is no data table yet: import one with File › Import › Import Data Table.	მონაცემთა ცხრილი ჯერ არ არის: შემოიტანეთ „ფაილი › იმპორტი › მონაცემთა ცხრილის იმპორტი“-თ.
+	This copy	ეს ასლი
+	This copy is portable, but {path} can't be written ({error}), so your user folder is used instead.	ეს ასლი პორტატულია, მაგრამ {path}-ში ჩაწერა შეუძლებელია ({error}), ამიტომ ნაცვლად თქვენი მომხმარებლის საქაღალდე გამოიყენება.
+	This copy of AniCraft has no themes folder	AniCraft-ის ამ ასლს თემების საქაღალდე არ აქვს
+	This file doesn't say how long it is, so it can only come in as frames	ეს ფაილი არ მიუთითებს თავის ხანგრძლივობას, ამიტომ მისი შემოტანა მხოლოდ კადრებად შეიძლება
+	This file is missing. Relink it to show the video again.	ეს ფაილი აკლია. ვიდეოს ხელახლა საჩვენებლად ხელახლა დააკავშირეთ.
+	This is a stable AniCraft build; nightly-v1 requires the nightly build	ეს AniCraft-ის სტაბილური აწყობაა; nightly-v1-ს nightly აწყობა სჭირდება
+	This kind of layer can't follow a parent	ამ ტიპის შრე მშობელს ვერ გაჰყვება
+	This preview build is managed by ArtCraft Launcher; its updates come from there.	ამ წინასწარ აწყობას ArtCraft Launcher მართავს; მისი განახლებებიც იქიდან მოდის.
+	This span has no tween: create a classic or motion tween to ease it	ამ მონაკვეთს ინტერპოლაცია არ აქვს: შესანელებლად შექმენით კლასიკური ან მოძრაობის ინტერპოლაცია
+	This table has no rows.	ამ ცხრილს სტრიქონები არ აქვს.
+	Three documents are open: click a tab to show it, or press {key}.	გახსნილია სამი დოკუმენტი: საჩვენებლად დაწკაპეთ ჩანართზე ან დააჭირეთ {key}-ს.
+	Threshold	ზღვარი
+	Throws dabs either side of the stroke, up to this part of the size away, and varies their size: spatter and stipple	მონასმის ორივე მხარეს ლაქებს ყრის, ზომის ამ წილამდე დაშორებით, და მათ ზომას ცვლის: შხეფები და პუნქტირი
+	Tight	მჭიდრო
+	Tilt	დახრა
+	Time	დრო
+	Timeline Panel	ტაიმლაინის პანელი
+	To Keyframes…	საკვანძო კადრებად…
+	Tools Panel	ხელსაწყოების პანელი
+	Tools panel menu	ხელსაწყოების პანელის მენიუ
+	Trace Bitmap	ბიტმაპის ვექტორიზაცია
+	Trace Bitmap…	ბიტმაპის ვექტორიზაცია…
+	Transform about	გარდაქმნის ცენტრი
+	Transformation origin: {mode}.	გარდაქმნის საწყისი წერტილი: {mode}.
+	Transformation point X	გარდაქმნის წერტილი X
+	Transformation point Y	გარდაქმნის წერტილი Y
+	Transformed the fill. {undo} to undo.	შევსება გარდაიქმნა. დასაბრუნებლად: {undo}.
+	Try this if the window flickers or goes black with another choice.	სცადეთ ეს, თუ სხვა არჩევანით ფანჯარა ციმციმებს ან შავდება.
+	Turn Off	გამორთვა
+	Turn On	ჩართვა
+	Turn off to see and pose the armature's keyed poses without the springs' swing; every export plays them on	გამორთეთ, რომ ჩონჩხის საკვანძო პოზები ზამბარების რხევის გარეშე ნახოთ და დააყენოთ; ყველა ექსპორტი მათ ჩართულს უკრავს
+	Turn {filter} off (it keeps its settings)	{filter}-ის გამორთვა (პარამეტრები შენარჩუნდება)
+	Turn {filter} on	{filter}-ის ჩართვა
+	Turns each selected line into a fill of its outline, in the line's colour, and keeps a fill the shape already has	თითოეულ მონიშნულ ხაზს მისი მოხაზულობის შევსებად აქცევს, ხაზის ფერში, და ფიგურის არსებულ შევსებას ინარჩუნებს
+	Tween on {layer}, frames {a}–{b}	ინტერპოლაცია შრეზე {layer}, კადრები {a}–{b}
+	Tweens using it keep their curves ({undo} to undo)	მის გამომყენებელ ინტერპოლაციებს მრუდები უნარჩუნდებათ (დასაბრუნებლად: {undo})
+	Type on the stage (or double-click the text); select characters to style them on their own	აკრიფეთ სცენაზე (ან ორჯერ დაწკაპეთ ტექსტზე); ცალკე სტილის მისაცემად მონიშნეთ სიმბოლოები
+	Underline	ხაზგასმული
+	Unfold Group	ჯგუფის გაშლა
+	Unfold this panel group	პანელების ამ ჯგუფის გაშლა
+	Unfold {filter}	{filter}-ის გაშლა
+	Ungroup	დაჯგუფების მოხსნა
+	Union	გაერთიანება
+	Unlock all layers	ყველა შრის განბლოკვა
+	Unmute sounds	ხმების დადუმების მოხსნა
+	Unpick Step	ნაბიჯის არჩევის მოხსნა
+	Unpick every step	ყველა ნაბიჯის არჩევის მოხსნა
+	Untick one to hide it from this menu	ამ მენიუდან დასამალად მოხსენით მონიშვნა
+	Untitled {n}	უსათაურო {n}
+	Uppercase (A–Z)	მთავრული (A–Z)
+	Use	გამოყენება
+	Use This Copy	ამ ასლის გამოყენება
+	User Guide	მომხმარებლის სახელმძღვანელო
+	User guide	მომხმარებლის სახელმძღვანელო
+	Value	მნიშვნელობა
+	Value at the loudest frame	მნიშვნელობა ყველაზე ხმამაღალ კადრზე
+	Value in silence	მნიშვნელობა სიჩუმეში
+	Variable	ცვლადი
+	Version	ვერსია
+	Version {version}	ვერსია {version}
+	Vertical	ვერტიკალური
+	Vertical ruler	ვერტიკალური სახაზავი
+	Vertical spacing	ვერტიკალური დაშორება
+	Very Smooth	ძალიან გლუვი
+	Very Tight	ძალიან მჭიდრო
+	Video	ვიდეო
+	Video Information	ვიდეოს ინფორმაცია
+	View Table	ცხრილის ნახვა
+	View only the active layer	მხოლოდ აქტიური შრის ნახვა
+	View only the active layer: hide the other layers' rows here (they stay on the stage). Click again to show every layer	მხოლოდ აქტიური შრის ნახვა: აქ სხვა შრეების სტრიქონების დამალვა (სცენაზე ისინი რჩება). ყველა შრის საჩვენებლად კიდევ ერთხელ დაწკაპეთ
+	Viewers can select the text while the movie plays	მაყურებლებს ფილმის დაკვრისას ტექსტის მონიშვნა შეუძლიათ
+	Vulkan	Vulkan
+	Wait for the export to finish first.	ჯერ ექსპორტირების დასრულებას დაელოდეთ.
+	Warp Mesh	გაღუნვის ბადე
+	Warp Mesh Resolution	გაღუნვის ბადის გარჩევადობა
+	Wears the edge in by up to this part of the size, like chalk. The same every time	კიდეს ზომის ამ წილამდე ცვეთს, როგორც ცარცი. ყოველ ჯერზე ერთნაირად
+	Weight	წონა
+	Weight brush size	წონის ფუნჯის ზომა
+	Weight brush strength	წონის ფუნჯის სიძლიერე
+	Weights	წონები
+	What several selected objects are transformed about. Give Modify › Transform › Next Transformation Origin a key in the shortcut editor to change it from the keyboard.	რის მიმართ გარდაიქმნება რამდენიმე მონიშნული ობიექტი. კლავიატურიდან შესაცვლელად მალსახმობების რედაქტორში მიანიჭეთ კლავიში ბრძანებას „შეცვლა › გარდაქმნა › გარდაქმნის შემდეგი საწყისი წერტილი“.
+	What several selected objects are transformed about. {key} moves to the next choice.	რის მიმართ გარდაიქმნება რამდენიმე მონიშნული ობიექტი. {key} შემდეგ არჩევანზე გადადის.
+	What the binding gives at the playhead (the instance stays as placed when the table or column is missing or has no number)	რას იძლევა მიბმა დაკვრის კურსორთან (ინსტანსი ისე რჩება, როგორც განთავსდა, როცა ცხრილი ან სვეტი აკლია ან რიცხვი არ აქვს)
+	What the span's first frame shows	რას აჩვენებს მონაკვეთის პირველი კადრი
+	What the span's last frame shows. Before the first plays the table backwards	რას აჩვენებს მონაკვეთის ბოლო კადრი. პირველზე ნაკლები ცხრილს უკუღმა უკრავს
+	Where the characters link to in SVG and other exports; empty for no link	სად მიუთითებს სიმბოლოების ბმული SVG-სა და სხვა ექსპორტებში; ცარიელი — ბმულის გარეშე
+	Where the ramp starts, from the centre along the gradient's axis (drag the triangle with the Gradient Transform tool)	სად იწყება გადასვლა, ცენტრიდან გრადიენტის ღერძის გასწვრივ (გადაათრიეთ სამკუთხედი გრადიენტის გარდაქმნის ხელსაწყოთი)
+	Where the text sits along the path: its alignment decides whether it starts, is centred or ends there	სად დგას ტექსტი ტრაექტორიის გასწვრივ: მისი სწორება განსაზღვრავს, იქ იწყება, ცენტრშია თუ მთავრდება
+	Whether sharp turns in the outlines stay corners or are smoothed	კონტურებში მკვეთრი მოხვევები კუთხეებად რჩება თუ გლუვდება
+	Wide	გაშლილი
+	Window graphics	ფანჯრის გრაფიკა
+	Window grip: drag to dock this window	ფანჯრის სახელური: გადაათრიეთ ამ ფანჯრის მისამაგრებლად
+	Window › Brush Library: every brush with a preview, and your own	„ფანჯარა › ფუნჯების ბიბლიოთეკა“: ყველა ფუნჯი გადახედვით, თქვენი საკუთარიც
+	Windows' own graphics: try this if the window flickers or goes black with another choice.	Windows-ის საკუთარი გრაფიკა: სცადეთ ეს, თუ სხვა არჩევანით ფანჯარა ციმციმებს ან შავდება.
+	Without a pen: drawing faster makes the stroke thinner, as a pen pressed lightly would	კალმის გარეშე: უფრო სწრაფი ხატვა მონასმს ათხელებს, როგორც მსუბუქად დაჭერილი კალამი
+	Workspace	სამუშაო სივრცე
+	Workspace “{name}” deleted	სამუშაო სივრცე „{name}“ წაიშალა
+	Workspace “{name}” reset	სამუშაო სივრცე „{name}“ ჩამოიყარა
+	Workspace “{name}” saved	სამუშაო სივრცე „{name}“ შეინახა
+	Workspace “{old}” renamed “{new}”	სამუშაო სივრცეს „{old}“ სახელი შეეცვალა: „{new}“
+	Write	ჩაწერა
+	Write your filter presets to a file, to use on another computer	თქვენი ფილტრის პრესეტების ფაილში ჩაწერა, სხვა კომპიუტერზე გამოსაყენებლად
+	Writes the look in use to the themes folder as a file to start your own from.	მიმდინარე იერსახეს თემების საქაღალდეში ფაილად წერს, რომ მისგან საკუთარი შექმნათ.
+	Writes what the bindings show as plain keyframes and removes the bindings: every frame looks as it did	მიბმების ნაჩვენებს ჩვეულებრივ საკვანძო კადრებად წერს და მიბმებს შლის: ყველა კადრი ისე გამოიყურება, როგორც ადრე
+	Writes your brushes to a brush set file, to use on another computer	თქვენს ფუნჯებს ფუნჯების ნაკრების ფაილში წერს, სხვა კომპიუტერზე გამოსაყენებლად
+	X offset	X წანაცვლება
+	X translation	X-გადაადგილება
+	Y offset	Y წანაცვლება
+	Y translation	Y-გადაადგილება
+	You can add AniCraft to the applications menu any time in Preferences › About.	AniCraft-ის აპლიკაციების მენიუში დამატება ნებისმიერ დროს შეგიძლიათ „პარამეტრები › პროგრამის შესახებ“-ში.
+	Your brush. Right-click to rename, export or delete it.	თქვენი ფუნჯი. სახელის შესაცვლელად, ექსპორტირებისთვის ან წასაშლელად დაწკაპეთ მარჯვენა ღილაკით.
+	Your brushes	თქვენი ფუნჯები
+	Your theme, by {author}, from {file}.	თქვენი თემა, ავტორი: {author}, ფაილი: {file}.
+	Your theme, from {file}.	თქვენი თემა, ფაილი: {file}.
+	Yours	თქვენი
+	Zoom presets	მასშტაბის პრესეტები
+	built in	ჩაშენებული
+	can't be kept: {why}	შენახვა შეუძლებელია: {why}
+	cannot create the nightly profile: {e}	nightly პროფილის შექმნა შეუძლებელია: {e}
+	cannot establish the installation boundary	ინსტალაციის საზღვრის დადგენა შეუძლებელია
+	cannot establish the stable {key} boundary	სტაბილური {key}-ის საზღვრის დადგენა შეუძლებელია
+	cannot inspect the nightly profile: {e}	nightly პროფილის შემოწმება შეუძლებელია: {e}
+	cannot inspect the profile boundary: {e}	პროფილის საზღვრის შემოწმება შეუძლებელია: {e}
+	cannot read back the nightly Windows identity: {e}	nightly-ის Windows-იდენტობის უკან წაკითხვა შეუძლებელია: {e}
+	cannot resolve the created nightly profile: {e}	შექმნილი nightly პროფილის განსაზღვრა შეუძლებელია: {e}
+	cannot resolve the profile boundary: {e}	პროფილის საზღვრის განსაზღვრა შეუძლებელია: {e}
+	cannot set the nightly Windows identity: {e}	nightly-ის Windows-იდენტობის დაყენება შეუძლებელია: {e}
+	characters	სიმბოლოები
+	could not show {path}: {e}	{path}-ის ჩვენება ვერ მოხერხდა: {e}
+	could not write the user guide to {path}: {e}	მომხმარებლის სახელმძღვანელოს {path}-ში ჩაწერა ვერ მოხერხდა: {e}
+	for	მომდევნო
+	help for what you are pointing at	დახმარება იმის შესახებ, რაზეც კურსორი გაქვთ მიტანილი
+	https://…	https://…
+	in use	გამოიყენება
+	keys stay (Shift)	საკვანძო კადრები რჩება (Shift)
+	keys stretch	საკვანძო კადრები იჭიმება
+	nightly-v1 accepts only its selector/root followed by -- and file names	nightly-v1 იღებს მხოლოდ თავის selector/root-ს, რომელსაც მოსდევს -- და ფაილების სახელები
+	nightly-v1 cannot be combined with {name}	nightly-v1-ის {name}-თან შეთავსება შეუძლებელია
+	nightly-v1 is not defined for this operating system	nightly-v1 ამ ოპერაციული სისტემისთვის განსაზღვრული არ არის
+	nightly-v1 native packages cannot inherit a Flatpak instance; launch through the native Launcher	nightly-v1-ის მშობლიურ პაკეტებს Flatpak-ის ეგზემპლარის მემკვიდრეობა არ შეუძლიათ; გაუშვით მშობლიური Launcher-ით
+	nightly-v1 takes its profile from the Launcher or {name}, not both	nightly-v1 პროფილს იღებს Launcher-იდან ან {name}-იდან, ორივედან არა
+	no limit	შეზღუდვის გარეშე
+	no name	უსახელო
+	no sound	ხმის გარეშე
+	no value	მნიშვნელობის გარეშე
+	profile entry	პროფილის ჩანაწერი
+	recovery folder	აღდგენის საქაღალდე
+	the Nightly Flatpak's profile must stay in its own home	Nightly Flatpak-ის პროფილი თავის საკუთარ საწყის საქაღალდეში უნდა დარჩეს
+	the browser didn't open {url}	ბრაუზერმა {url} ვერ გახსნა
+	the executable	შესრულებადი ფაილი
+	the launch profile was already selected	გაშვების პროფილი უკვე არჩეული იყო
+	the native Windows identity did not match the selected nightly channel	მშობლიური Windows-იდენტობა არჩეულ nightly არხს არ ემთხვევა
+	the nightly profile changed while it was being validated	nightly პროფილი შემოწმებისას შეიცვალა
+	the nightly profile is not writable: {e}	nightly პროფილში ჩაწერა შეუძლებელია: {e}
+	the nightly profile root	nightly პროფილის ძირეული საქაღალდე
+	the nightly profile root must be absolute and contain no parent traversal	nightly პროფილის ძირეული საქაღალდე აბსოლუტური უნდა იყოს და მშობელ საქაღალდეზე გადასვლას არ უნდა შეიცავდეს
+	the nightly protocol requires separate literal selector/root argument tokens	nightly პროტოკოლი selector-ისა და root-ის ცალ-ცალკე, ლიტერალურ არგუმენტებს მოითხოვს
+	the nightly root must not overlap stable data or an installation	nightly-ის ძირეული საქაღალდე სტაბილურ მონაცემებს ან ინსტალაციას არ უნდა ფარავდეს
+	the nightly root must not use a portable AniCraft installation or its data folder	nightly-ის ძირეულმა საქაღალდემ არ უნდა გამოიყენოს AniCraft-ის პორტატული ინსტალაცია ან მისი მონაცემების საქაღალდე
+	the nightly {label} must stay inside its selected profile	nightly-ის {label} თავისი არჩეული პროფილის შიგნით უნდა დარჩეს
+	the profile root has no existing ancestor	პროფილის ძირეულ საქაღალდეს არსებული წინაპარი არ აქვს
+	the profile selector and root must each occur exactly once	პროფილის selector და root თითოეული ზუსტად ერთხელ უნდა იყოს მითითებული
+	the profile selector/root needs a value	პროფილის selector/root-ს მნიშვნელობა სჭირდება
+	the sound device stopped working	ხმის მოწყობილობამ მუშაობა შეწყვიტა
+	the themes folder is full of exported themes	თემების საქაღალდე ექსპორტირებული თემებით სავსეა
+	the window launch identity was already selected	ფანჯრის გაშვების იდენტობა უკვე არჩეული იყო
+	this page has no window	ამ გვერდს ფანჯარა არ აქვს
+	to the end	ბოლომდე
+	unsupported launch profile (expected nightly-v1)	გაშვების პროფილი მხარდაჭერილი არ არის (მოსალოდნელი იყო nightly-v1)
+	with sound	ხმით
+	{axis} guide {n} position	{axis} დამხმარე ხაზის {n} პოზიცია
+	{column} (missing)	{column} (აკლია)
+	{description} (plug-in · .{ext})	{description} (პლაგინი · .{ext})
+	{family} {direction}	{family}, {direction}
+	{file} is not used. {why}	{file} არ გამოიყენება. {why}
+	{file} isn't a saved command: {why}	{file} შენახული ბრძანება არ არის: {why}
+	{filter} (off)	{filter} (გამორთული)
+	{filter}: {colour}	{filter}: {colour}
+	{filter}: {colour} · {channel}	{filter}: {colour} · {channel}
+	{filter}: {property}	{filter}: {property}
+	{frame}: {label}	{frame}: {label}
+	{from} to {to}	{from}–{to}
+	{hex}, a document swatch	{hex}, დოკუმენტის ფერის ნიმუში
+	{label} must be absolute and contain no parent traversal	{label} აბსოლუტური უნდა იყოს და მშობელ საქაღალდეზე გადასვლას არ უნდა შეიცავდეს
+	{name} (imported)	{name} (იმპორტირებული)
+	{name} (refused)	{name} (უარყოფილი)
+	{name} ({hex}), a document swatch	{name} ({hex}), დოკუმენტის ფერის ნიმუში
+	{name} ({number} of {count})	{name} ({number} / {count})
+	{name} brush	ფუნჯი „{name}“
+	{name} can lead other layers: drag from their dots to this layer	{name} სხვა შრეებს შეიძლება წარმართავდეს: გადაათრიეთ მათი წერტილებიდან ამ შრემდე
+	{name} follows {parent}. Drag to another layer to change its parent; click to pick or remove it	{name} მიჰყვება {parent}-ს. მშობლის შესაცვლელად გადაათრიეთ სხვა შრეზე; ასარჩევად ან მოსაშორებლად დაწკაპეთ
+	{name} is in the Library: {rows} × {columns}. Select an instance and choose Modify › Data › Bind to Data.	{name} ბიბლიოთეკაშია: {rows} × {columns}. მონიშნეთ ინსტანსი და აირჩიეთ „შეცვლა › მონაცემები › მონაცემებზე მიბმა“.
+	{name} now has {rows} × {columns}; what is bound to it follows.	{name}-ს ახლა აქვს {rows} × {columns}; მასზე მიბმული ყველაფერი მიჰყვება.
+	{name}, imported	{name}, იმპორტირებული
+	{name}, imported, unsaved changes	{name}, იმპორტირებული, შეუნახავი ცვლილებები
+	{name}, unsaved changes	{name}, შეუნახავი ცვლილებები
+	{name}: {detail}	{name}: {detail}
+	{pair} has a contrast of {ratio}:1; it needs {needs}:1.	{pair}-ის კონტრასტია {ratio}:1; საჭიროა {needs}:1.
+	{panel} (floating)	{panel} (მცურავი)
+	{panel} panel menu	{panel}: პანელის მენიუ
+	{property} curve: Left and Right move the picked keys a frame	{property}-ის მრუდი: მარცხენა და მარჯვენა ისრები არჩეულ საკვანძო კადრებს ერთი კადრით გადააადგილებს
+	{property} follows {table} · {column}. Change it under Data in Properties. {undo} to undo.	{property} მიჰყვება: {table} · {column}. შეცვალეთ „თვისებებში“, „მონაცემების“ ქვეშ. დასაბრუნებლად: {undo}.
+	{property} has no keyframes: Keep area moves it against the other scale axis. Click ◇ or drag its value to key it yourself.	{property}-ს საკვანძო კადრები არ აქვს: „ფართობის შენარჩუნება“ მას მასშტაბის მეორე ღერძის საპირისპიროდ ცვლის. საკვანძო კადრის თავად დასასმელად დაწკაპეთ ◇-ზე ან გადაათრიეთ მისი მნიშვნელობა.
+	{role} must be a solid colour ("#rrggbb"): text and surfaces can't be see-through.	{role} ერთიანი ფერი უნდა იყოს („#rrggbb“): ტექსტი და ზედაპირები გამჭვირვალე ვერ იქნება.
+	{row} · {percent} % opacity	{row} · {percent} % გაუმჭვირვალობა
+	{sound} on {layer}, frame {frame}	{sound} შრეზე {layer}, კადრი {frame}
+	“{name}” is already open.	„{name}“ უკვე გახსნილია.
+button state	Down	დაჭერილი
+button state	Up	ჩვეულებრივი
+@plural	Baked the data into {n} new keyframe. {undo} to undo.|Baked the data into {n} new keyframes. {undo} to undo.	მონაცემები ჩაიწერა {n} ახალ საკვანძო კადრში. დასაბრუნებლად: {undo}.|მონაცემები ჩაიწერა {n} ახალ საკვანძო კადრში. დასაბრუნებლად: {undo}.
+@plural	Cleared {n} guide. {undo} to undo.|Cleared {n} guides. {undo} to undo.	გასუფთავდა {n} დამხმარე ხაზი. დასაბრუნებლად: {undo}.|გასუფთავდა {n} დამხმარე ხაზი. დასაბრუნებლად: {undo}.
+@plural	Copied {n} filter.|Copied {n} filters.	დაკოპირდა {n} ფილტრი.|დაკოპირდა {n} ფილტრი.
+@plural	Copied {n} frame — {undo} to undo|Copied {n} frames — {undo} to undo	დაკოპირდა {n} კადრი — დასაბრუნებლად: {undo}|დაკოპირდა {n} კადრი — დასაბრუნებლად: {undo}
+@plural	Deleted {n} layer — {undo} to undo|Deleted {n} layers — {undo} to undo	წაიშალა {n} შრე — დასაბრუნებლად: {undo}|წაიშალა {n} შრე — დასაბრუნებლად: {undo}
+@plural	Drives {n} property|Drives {n} properties	მართავს {n} თვისებას|მართავს {n} თვისებას
+@plural	Group of {n} item|Group of {n} items	{n} ელემენტის ჯგუფი|{n} ელემენტის ჯგუფი
+@plural	Joined {n} motion tween into one — {undo} to undo|Joined {n} motion tweens into one — {undo} to undo	{n} მოძრაობის ინტერპოლაცია ერთად შეერთდა — დასაბრუნებლად: {undo}|{n} მოძრაობის ინტერპოლაცია ერთად შეერთდა — დასაბრუნებლად: {undo}
+@plural	Left out {n} column with no numbers ({names}).|Left out {n} columns with no numbers ({names}).	გამოტოვებულია {n} სვეტი რიცხვების გარეშე ({names}).|გამოტოვებულია {n} სვეტი რიცხვების გარეშე ({names}).
+@plural	Low contrast in {n} place: {pair} is {ratio}:1.|Low contrast in {n} places, such as {pair}, which is {ratio}:1.	დაბალი კონტრასტი, ადგილი: {n}; მაგალითად, {pair}: {ratio}:1.|დაბალი კონტრასტი, ადგილი: {n}; მაგალითად, {pair}: {ratio}:1.
+@plural	Moved {n} layer — {undo} to undo|Moved {n} layers — {undo} to undo	გადაადგილდა {n} შრე — დასაბრუნებლად: {undo}|გადაადგილდა {n} შრე — დასაბრუნებლად: {undo}
+@plural	Moved {n} property keyframe by {by} frames — {undo} to undo|Moved {n} property keyframes by {by} frames — {undo} to undo	{n} თვისების საკვანძო კადრი გადაადგილდა {by} კადრით — დასაბრუნებლად: {undo}|{n} თვისების საკვანძო კადრი გადაადგილდა {by} კადრით — დასაბრუნებლად: {undo}
+@plural	Moved {n} property keyframe — {undo} to undo|Moved {n} property keyframes — {undo} to undo	გადაადგილდა {n} თვისების საკვანძო კადრი — დასაბრუნებლად: {undo}|გადაადგილდა {n} თვისების საკვანძო კადრი — დასაბრუნებლად: {undo}
+@plural	Paste {n} Filter|Paste {n} Filters	{n} ფილტრის ჩასმა|{n} ფილტრის ჩასმა
+@plural	Put {n} layer in a new folder — {undo} to undo|Put {n} layers in a new folder — {undo} to undo	{n} შრე ახალ საქაღალდეში მოთავსდა — დასაბრუნებლად: {undo}|{n} შრე ახალ საქაღალდეში მოთავსდა — დასაბრუნებლად: {undo}
+@plural	Ran “{name}” ({n} step) — {undo} to undo|Ran “{name}” ({n} steps) — {undo} to undo	შესრულდა „{name}“ ({n} ნაბიჯი) — დასაბრუნებლად: {undo}|შესრულდა „{name}“ ({n} ნაბიჯი) — დასაბრუნებლად: {undo}
+@plural	Removed {n} data binding. {undo} to undo.|Removed {n} data bindings. {undo} to undo.	წაიშალა მონაცემებზე {n} მიბმა. დასაბრუნებლად: {undo}.|წაიშალა მონაცემებზე {n} მიბმა. დასაბრუნებლად: {undo}.
+@plural	Save changes to {n} document before closing?|Save changes to {n} documents before closing?	შევინახო {n} დოკუმენტის ცვლილებები დახურვამდე?|შევინახო {n} დოკუმენტის ცვლილებები დახურვამდე?
+@plural	Stretched the tween to {n} frame, its keys in proportion — {undo} to undo|Stretched the tween to {n} frames, its keys in proportion — {undo} to undo	ინტერპოლაცია გაიჭიმა {n} კადრამდე, საკვანძო კადრები პროპორციულად — დასაბრუნებლად: {undo}|ინტერპოლაცია გაიჭიმა {n} კადრამდე, საკვანძო კადრები პროპორციულად — დასაბრუნებლად: {undo}
+@plural	Take the {n} step that can't be kept out of the picks (Ctrl+click it) to save the others.|Take the {n} steps that can't be kept out of the picks (Ctrl+click them) to save the others.	დანარჩენების შესანახად არჩეულიდან ამოიღეთ {n} ნაბიჯი, რომლის შენახვაც შეუძლებელია (Ctrl+დაწკაპება).|დანარჩენების შესანახად არჩეულიდან ამოიღეთ {n} ნაბიჯი, რომლის შენახვაც შეუძლებელია (Ctrl+დაწკაპება).
+@plural	Text: {n} character selected|Text: {n} characters selected	ტექსტი: მონიშნულია {n} სიმბოლო|ტექსტი: მონიშნულია {n} სიმბოლო
+@plural	The bone moves {n} point. {undo} to undo the stroke.|The bone moves {n} points. {undo} to undo the stroke.	ძვალი ამოძრავებს {n} წერტილს. მონასმის დასაბრუნებლად: {undo}.|ძვალი ამოძრავებს {n} წერტილს. მონასმის დასაბრუნებლად: {undo}.
+@plural	The span is {n} frame long — {undo} to undo|The span is {n} frames long — {undo} to undo	მონაკვეთის სიგრძეა {n} კადრი — დასაბრუნებლად: {undo}|მონაკვეთის სიგრძეა {n} კადრი — დასაბრუნებლად: {undo}
+@plural	The video is longer than one import takes: only the first {n} picture ({secs} s) comes in. Raise the frame step, lower the size, shorten the length, or use a reference layer.|The video is longer than one import takes: only the first {n} pictures ({secs} s) come in. Raise the frame step, lower the size, shorten the length, or use a reference layer.	ვიდეო იმაზე გრძელია, ვიდრე ერთი იმპორტი იღებს: შემოდის მხოლოდ პირველი {n} სურათი ({secs} წმ). გაზარდეთ კადრის ბიჯი, შეამცირეთ ზომა, შეამოკლეთ სიგრძე ან გამოიყენეთ საორიენტაციო შრე.|ვიდეო იმაზე გრძელია, ვიდრე ერთი იმპორტი იღებს: შემოდის მხოლოდ პირველი {n} სურათი ({secs} წმ). გაზარდეთ კადრის ბიჯი, შეამცირეთ ზომა, შეამოკლეთ სიგრძე ან გამოიყენეთ საორიენტაციო შრე.
+@plural	The video is on a locked guide layer under the layer you are on, for {n} frame. Draw on the layers above it; it is never exported. {undo} to undo.|The video is on a locked guide layer under the layer you are on, for {n} frames. Draw on the layers above it; it is never exported. {undo} to undo.	ვიდეო თქვენი მიმდინარე შრის ქვემოთ, ჩაკეტილ დამხმარე შრეზეა, {n} კადრის განმავლობაში. ხატეთ მის ზემოთ მდებარე შრეებზე; ის არასოდეს ექსპორტირდება. დასაბრუნებლად: {undo}.|ვიდეო თქვენი მიმდინარე შრის ქვემოთ, ჩაკეტილ დამხმარე შრეზეა, {n} კადრის განმავლობაში. ხატეთ მის ზემოთ მდებარე შრეებზე; ის არასოდეს ექსპორტირდება. დასაბრუნებლად: {undo}.
+@plural	Took {n} point from the bone; it follows {bound} points.|Took {n} points from the bone; it follows {bound} points.	ძვალს ჩამოშორდა {n} წერტილი; ის {bound} წერტილს მიჰყვება.|ძვალს ჩამოშორდა {n} წერტილი; ის {bound} წერტილს მიჰყვება.
+@plural	Turned {n} line into a fill. {undo} to undo.|Turned {n} lines into fills. {undo} to undo.	შევსებად გარდაიქმნა {n} ხაზი. დასაბრუნებლად: {undo}.|შევსებად გარდაიქმნა {n} ხაზი. დასაბრუნებლად: {undo}.
+@plural	Up to {n} picture of {size} from frame {from}, at most {memory} in memory while you edit.|Up to {n} pictures of {size} from frame {from}, at most {memory} in memory while you edit.	კადრი {from}-დან მაქსიმუმ {n} სურათი, ზომა {size}, რედაქტირებისას მეხსიერებაში არაუმეტეს {memory}.|კადრი {from}-დან მაქსიმუმ {n} სურათი, ზომა {size}, რედაქტირებისას მეხსიერებაში არაუმეტეს {memory}.
+@plural	and {n} more|and {n} more	და კიდევ {n}|და კიდევ {n}
+@plural	{n} character embedded in the HTML export|{n} characters embedded in the HTML export	HTML ექსპორტში ჩაშენებულია {n} სიმბოლო|HTML ექსპორტში ჩაშენებულია {n} სიმბოლო
+@plural	{n} column|{n} columns	{n} სვეტი|{n} სვეტი
+@plural	{n} document is open, the most at once. Close one to open another.|{n} documents are open, the most at once. Close one to open another.	გახსნილია {n} დოკუმენტი, რაც მაქსიმუმია. სხვის გასახსნელად ერთ-ერთი დახურეთ.|გახსნილია {n} დოკუმენტი, რაც მაქსიმუმია. სხვის გასახსნელად ერთ-ერთი დახურეთ.
+@plural	{n} ease, in the ease menus|{n} eases, in the ease menus	{n} შენელება, შენელების მენიუებში|{n} შენელება, შენელების მენიუებში
+@plural	{n} key from the sound. {undo} to undo.|{n} keys from the sound. {undo} to undo.	ხმიდან {n} საკვანძო კადრი. დასაბრუნებლად: {undo}.|ხმიდან {n} საკვანძო კადრი. დასაბრუნებლად: {undo}.
+@plural	{n} key on the motion tween's curve|{n} keys on the motion tween's curve	{n} საკვანძო კადრი მოძრაობის ინტერპოლაციის მრუდზე|{n} საკვანძო კადრი მოძრაობის ინტერპოლაციის მრუდზე
+@plural	{n} key · {by} frames → frame {frame}|{n} keys · {by} frames → frame {frame}	{n} საკვანძო კადრი · {by} კადრი → კადრი {frame}|{n} საკვანძო კადრი · {by} კადრი → კადრი {frame}
+@plural	{n} keyframe|{n} keyframes	{n} საკვანძო კადრი|{n} საკვანძო კადრი
+@plural	{n} layer selected|{n} layers selected	მონიშნულია {n} შრე|მონიშნულია {n} შრე
+@plural	{n} more theme file in the folder is not listed.|{n} more theme files in the folder are not listed.	საქაღალდეში თემის კიდევ {n} ფაილი არ არის ჩამოთვლილი.|საქაღალდეში თემის კიდევ {n} ფაილი არ არის ჩამოთვლილი.
+@plural	{n} mouth keyframe from the speech. {undo} to undo.|{n} mouth keyframes from the speech. {undo} to undo.	მეტყველებიდან პირის {n} საკვანძო კადრი. დასაბრუნებლად: {undo}.|მეტყველებიდან პირის {n} საკვანძო კადრი. დასაბრუნებლად: {undo}.
+@plural	{n} picture of {size} from frame {from}, about {memory} in memory while you edit.|{n} pictures of {size} from frame {from}, about {memory} in memory while you edit.	კადრი {from}-დან {n} სურათი, ზომა {size}, რედაქტირებისას მეხსიერებაში დაახლოებით {memory}.|კადრი {from}-დან {n} სურათი, ზომა {size}, რედაქტირებისას მეხსიერებაში დაახლოებით {memory}.
+@plural	{n} point now follows only this bone; it moves {bound} points.|{n} points now follow only this bone; it moves {bound} points.	{n} წერტილი ახლა მხოლოდ ამ ძვალს მიჰყვება; ის {bound} წერტილს ამოძრავებს.|{n} წერტილი ახლა მხოლოდ ამ ძვალს მიჰყვება; ის {bound} წერტილს ამოძრავებს.
+@plural	{n} point now shares the bone; it moves {bound} points.|{n} points now share the bone; it moves {bound} points.	{n} წერტილი ახლა ძვალს იზიარებს; ის {bound} წერტილს ამოძრავებს.|{n} წერტილი ახლა ძვალს იზიარებს; ის {bound} წერტილს ამოძრავებს.
+@plural	{n} step picked|{n} steps picked	არჩეულია {n} ნაბიჯი|არჩეულია {n} ნაბიჯი
+@plural	{n} step, run in order as one undo step:|{n} steps, run in order as one undo step:	{n} ნაბიჯი, რიგრიგობით შესრულებული, როგორც დაბრუნების ერთი ნაბიჯი:|{n} ნაბიჯი, რიგრიგობით შესრულებული, როგორც დაბრუნების ერთი ნაბიჯი:
+@plural	{n} theme read from the themes folder|{n} themes read from the themes folder	თემების საქაღალდიდან წაკითხულია {n} თემა|თემების საქაღალდიდან წაკითხულია {n} თემა
+@plural	{n} theme read; {refused} refused (see Preferences › Theme)|{n} themes read; {refused} refused (see Preferences › Theme)	წაკითხულია {n} თემა; უარყოფილია {refused} (იხ. „პარამეტრები › თემა“)|წაკითხულია {n} თემა; უარყოფილია {refused} (იხ. „პარამეტრები › თემა“)
+@plural	{n} video frame is on a new layer from frame {from}, with its sound on the layer below. {undo} to undo.|{n} video frames are on a new layer from frame {from}, with their sound on the layer below. {undo} to undo.	ვიდეოს {n} კადრი ახალ შრეზეა, კადრი {from}-დან, ხმა კი ქვედა შრეზეა. დასაბრუნებლად: {undo}.|ვიდეოს {n} კადრი ახალ შრეზეა, კადრი {from}-დან, ხმა კი ქვედა შრეზეა. დასაბრუნებლად: {undo}.
+@plural	{n} video frame is on a new layer from frame {from}. {undo} to undo.|{n} video frames are on a new layer from frame {from}. {undo} to undo.	ვიდეოს {n} კადრი ახალ შრეზეა, კადრი {from}-დან. დასაბრუნებლად: {undo}.|ვიდეოს {n} კადრი ახალ შრეზეა, კადრი {from}-დან. დასაბრუნებლად: {undo}.
+@plural	{pair} has a contrast of {ratio}:1; it needs {needs}:1. {n} more pair is too low.|{pair} has a contrast of {ratio}:1; it needs {needs}:1. {n} more pairs are too low.	{pair}-ის კონტრასტია {ratio}:1; საჭიროა {needs}:1. კიდევ {n} წყვილს ძალიან დაბალი კონტრასტი აქვს.|{pair}-ის კონტრასტია {ratio}:1; საჭიროა {needs}:1. კიდევ {n} წყვილს ძალიან დაბალი კონტრასტი აქვს.
 	$1 puts back a group	$1 ჯგუფს უკან აბრუნებს
 	32-bit float	32 ბიტი (მცურავი)
 	9-Slice Scaling	ცხრანაწილიანი მასშტაბირება
