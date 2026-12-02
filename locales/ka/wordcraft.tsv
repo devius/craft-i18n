@@ -3727,3 +3727,38 @@ spacing	Open	ფართო
 	Then add it to WordCraft	შემდეგ დაამატეთ ის WordCraft-ში
 	by {developer}	შემქმნელი: {developer}
 	only floating connectors in the body text can be glued	ფიგურებზე მიმაგრება მხოლოდ ძირითად ტექსტში თავისუფლად განთავსებულ შემაერთებლებს შეუძლია
+	Bengali	ბენგალური
+	Centre	ცენტრში
+	Click to sort.	დაწკაპეთ სორტირებისთვის.
+	Devanagari	დევანაგარი
+	Drag its edge to resize it.	ზომის შესაცვლელად გადაათრიეთ მისი კიდე.
+	Drag to move the column.	გადაათრიეთ სვეტის გადასატანად.
+	East Asian	აღმოსავლეთაზიური
+	Feet & Inches	ფუტი და დუიმი
+	Find whole words only	მხოლოდ მთლიანი სიტყვების ძებნა
+	Gujarati	გუჯარათული
+	Gurmukhi	გურმუხი
+	Kannada	კანნადა
+	License	ლიცენზია
+	Licenses	ლიცენზიები
+	Malayalam	მალაიალამური
+	Milliseconds	მილიწამი
+	Odia	ორია
+	Per Inch	დუიმზე
+	Prev	წინა
+	Select a shape, text box or drawing canvas to format it.	ფორმატირებისთვის მონიშნეთ ფიგურა, ტექსტური ბლოკი ან სახატავი ტილო.
+	Telugu	ტელუგუ
+	Type a size in any unit, such as 3 cm or 300 px.	შეიყვანეთ ზომა ნებისმიერ ერთეულში, მაგალითად 3 cm ან 300 px.
+	Update checks are turned off in {app}.	{app}-ში განახლებების შემოწმება გამორთულია.
+	{app} {version} is available with the latest features and bug fixes.	ხელმისაწვდომია {app} {version} უახლესი ფუნქციებითა და შეცდომების გასწორებებით.
+	{columns}x{rows} Table	ცხრილი {columns}x{rows}
+	{distance} above centre	{distance} ცენტრის ზემოთ
+	{distance} below centre	{distance} ცენტრის ქვემოთ
+	{distance} left of centre	{distance} ცენტრიდან მარცხნივ
+	{distance} right of centre	{distance} ცენტრიდან მარჯვნივ
+	{label} options	{label}: პარამეტრები
+	{name} opacity	{name}: გაუმჭვირვალობა
+	{n} ms	{n} მწმ
+	{n}/in	{n}/დუიმი
+	{title} — Edited	{title} — შეცვლილია
+	…and {n} more	…და კიდევ {n}
