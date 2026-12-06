@@ -11,6 +11,51 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
+	0 picks a free port; AI apps find it by themselves	0 თავისუფალ პორტს ირჩევს; AI აპლიკაციები მას თავად პოულობს
+	AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect.	AI აპლიკაციებს, მაგალითად Claude-ს, შეუძლია ამ ფანჯარაში დოკუმენტების გახსნა, რედაქტირება და შენახვა, როცა ჩართულია ArtCraft Launcher › პარამეტრები › AI აგენტები › AI აგენტებისთვის Craft აპლიკაციების გამოყენების დაშვება. დაკავშირება მხოლოდ ამ კომპიუტერზე გაშვებულ პროგრამებს შეუძლია.
+	Agents can connect on 127.0.0.1:{port}.	აგენტებს დაკავშირება შეუძლიათ მისამართზე 127.0.0.1:{port}.
+	Agents can't connect: Allow Agent Control is off in the preferences file.	აგენტების დაკავშირება შეუძლებელია: პარამეტრების ფაილში „აგენტის მიერ მართვის დაშვება“ გამორთულია.
+	Agents can't connect: the control port {port} is outside 0 to 65535.	აგენტების დაკავშირება შეუძლებელია: მართვის პორტი {port} არ არის 0-დან 65535-მდე შუალედში.
+	Agents can't connect: the token file could not be written: {error}	აგენტების დაკავშირება შეუძლებელია: ტოკენის ფაილის ჩაწერა ვერ მოხერხდა: {error}
+	Agents can't connect: {app} has no settings folder (no home folder).	აგენტების დაკავშირება შეუძლებელია: {app}-ს პარამეტრების საქაღალდე არ აქვს (საწყისი საქაღალდე არ არის).
+	Allow Agent Control	აგენტის მიერ მართვის დაშვება
+	Any	ნებისმიერი
+	Appearance	იერსახე
+	Ask to open {app}	{app}-ის გახსნის თხოვნა
+	Caps Only	მხოლოდ მთავრული
+	Case	რეგისტრი
+	Collapse Class and Tag List	კლასებისა და ტეგების სიის ჩაკეცვა
+	Contrast	კონტრასტი
+	Control Port	მართვის პორტი
+	Couldn't listen on 127.0.0.1:{port}: {error}	127.0.0.1:{port} მისამართზე კავშირების მიღება ვერ მოხერხდა: {error}
+	Couldn't publish the agent connection: {error}	აგენტებისთვის კავშირის მონაცემების გამოქვეყნება ვერ მოხერხდა: {error}
+	Exit Focus	ფოკუსიდან გასვლა
+	Exit Focus (Esc)	ფოკუსიდან გასვლა (Esc)
+	Figures	ციფრები
+	Folder agents can open from	საქაღალდე, საიდანაც აგენტებს ფაილების გახსნა შეუძლიათ
+	Folder agents can save to	საქაღალდე, სადაც აგენტებს ფაილების შენახვა შეუძლიათ
+	Font information is loading.	შრიფტების ინფორმაცია იტვირთება.
+	Heavy	მუქი
+	High	მაღალი
+	Lining	ხაზოვანი
+	Low	დაბალი
+	Managed by the launch options (--control).	იმართება გაშვების პარამეტრებით (--control).
+	No matches found.	დამთხვევები ვერ მოიძებნა.
+	Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents.	გამორთულია: AI აგენტები ჩართეთ აქ: ArtCraft Launcher › პარამეტრები › AI აგენტები.
+	Oldstyle	ძველი სტილის ციფრები
+	Open {app}	{app}-ის გახსნა
+	Regular	ჩვეულებრივი
+	Screen Text Smoothing	ტექსტის დაგლუვება ეკრანზე
+	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	მხოლოდ ეკრანზე. სუბპიქსელური დაგლუვებისას გვერდის ტექსტის კიდეები ჰორიზონტალურად უფრო ზუსტი და ოდნავ შეფერილია, დახატვას კი მეტი დრო სჭირდება. ბეჭდვა და ექსპორტი არ იცვლება.
+	Screen text smoothing:	ტექსტის დაგლუვება ეკრანზე:
+	Search and select fonts	შრიფტების ძიება და არჩევა
+	Show Variable Fonts	ცვლადი შრიფტების ჩვენება
+	Studio handbook	სტუდიის სახელმძღვანელო
+	Subpixel (LCD)	სუბპიქსელური (LCD)
+	The font list is ready.	შრიფტების სია მზადაა.
+	Update	განახლება
+	When {app} is closed	როცა {app} დახურულია
+	Work without a window	ფანჯრის გარეშე მუშაობა
 	% of all commits	ყველა კომიტის %
 	(All)	(ყველა)
 	(Custom)	(მორგებული)
