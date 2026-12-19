@@ -1848,6 +1848,7 @@ numerals	Hindi	ჰინდი
 	Last	ბოლო
 	Last Column	ბოლო სვეტი
 	Last commit	ბოლო კომიტი
+	Last Modified	ბოლო ცვლილება
 	Last Name	გვარი
 	Last Record	ბოლო ჩანაწერი
 	Last, First; Last, First	გვარი, სახელი; გვარი, სახელი
@@ -3807,3 +3808,7 @@ spacing	Open	ფართო
 	{n}/in	{n}/დუიმი
 	{title} — Edited	{title} — შეცვლილია
 	…and {n} more	…და კიდევ {n}
+
+@id	age.nowShort	ახლახან
+@plural	{n} h ago|{n} h ago	{n} საათის წინ|{n} საათის წინ
+@plural	{n} min ago|{n} min ago	{n} წუთის წინ|{n} წუთის წინ
