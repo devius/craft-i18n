@@ -4797,18 +4797,18 @@ navigator	Zoom	მასშტაბი
 	Nonessential data skipped	არაარსებითი მონაცემები გამოტოვებულია
 	Unknown outcome	უცნობი შედეგი
 	Native rules	საკუთარი წესები
-	Native capability limit	საკუთარი შესაძლებლობების ზღვარი
+	Native capability limit	საკუთარი შესაძლებლობების შეზღუდვა
 	Conversion not implemented	კონვერტაცია არ არის განხორციელებული
 	Resource unavailable	რესურსი მიუწვდომელია
 	Invalid optional data	არასწორი არასავალდებულო მონაცემები
-	Retention limit	შენახვის ზღვარი
+	Retention limit	შენახვის ლიმიტი
 	Precision conversion	სიზუსტის გარდაქმნა
 	Unknown reason	უცნობი მიზეზი
 	Native layer {id} (removed; historical reference)	საკუთარი შრე {id} (წაშლილია; ისტორიული მითითება)
 	Native layer: {name}	საკუთარი შრე: {name}
-	Alpha Percentile	ალფას პერცენტილი
+	Alpha Percentile	ალფას პროცენტილი
 	Alpha Weighted	ალფით შეწონილი
-	Color Percentile	ფერის პერცენტილი
+	Color Percentile	ფერის პროცენტილი
 	Connectivity	დაკავშირებადობა
 	Disc	წრიული სამეზობლო
 	Each	თითოეული
