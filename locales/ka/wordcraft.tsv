@@ -3608,7 +3608,7 @@ preview	Title	სათაური
 	Uruguay	ურუგვაი
 	Venezuela	ვენესუელა
 	South Africa	სამხრეთ აფრიკა
-	*Bold* and _italic_ as real formatting	*მუქი* და _დახრილი_ ნამდვილი ფორმატირებით
+	*Bold* and _italic_ as real formatting	*მუქი* და _დახრილი_ ნამდვილ ფორმატირებად
 	Add a period with double-space	წერტილის დასმა ორმაგი შორისით
 	Built-in Heading styles	ჩაშენებული სათაურის სტილები
 	Custom Document Properties	დოკუმენტის მორგებული თვისებები
@@ -3658,7 +3658,7 @@ spacing	Open	ფართო
 	{n} KB	{n} KB
 	Couldn't get the list of languages: {error}	ენების სიის მიღება ვერ მოხერხდა: {error}
 	Couldn't install: {error}	დაინსტალირება ვერ მოხერხდა: {error}
-	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	ჩამოტვირთვის ჩართვა მხოლოდ თქვენ შეგიძლიათ: ღილაკს თავად დაწკაპეთ. ჩართვის შემდეგ აგენტებსაც შეეძლებათ დაინსტალირება.
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	ჩამოტვირთვის ჩართვა მხოლოდ თქვენ შეგიძლიათ: თავად დაწკაპეთ ღილაკზე. ჩართვის შემდეგ აგენტებსაც შეეძლებათ დაინსტალირება.
 	Couldn't turn on downloading: {error}	ჩამოტვირთვის ჩართვა ვერ მოხერხდა: {error}
 	Couldn't remove: {error}	წაშლა ვერ მოხერხდა: {error}
 	{language} proofing isn't installed.	კორექტურა ({language}) დაინსტალირებული არ არის.
