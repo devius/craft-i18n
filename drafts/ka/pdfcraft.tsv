@@ -479,7 +479,6 @@
 	Each page on its own sheet, named Page 1, Page 2…
 	Each page prints on the standard sheet it matches (A4, US Letter, …); pages of another size print on the paper above. Only with Size.
 	earlier saves are still waiting for the website
-	Easting
 	Edit Content
 	Editable text
 	Editorial
@@ -539,7 +538,6 @@
 	Fix hairlines…
 	Fixed layout
 	Fixed {n} hairlines on {p} pages
-	Fixup: {fixup}
 	Flags
 	Flatbed
 	Flatpak manages this installation. Check for updates in your system software manager or with flatpak update.
@@ -1087,7 +1085,6 @@
 	Refresh lists scanners. It does not feed paper.
 	Refresh plugins
 	Region in inches. Leave the width or the height at zero to scan the whole area.
-	Registration residual
 	Reject entire page
 	Remember this paper for {printer}
 	Remind Me Later
