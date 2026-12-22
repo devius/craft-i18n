@@ -194,7 +194,6 @@
 	After Every Pass
 	After Playback
 	After Write Pass, Switch To
-	All
 	All audio clips checked
 	All audio clips have loaded media within source bounds.
 	All Automation
@@ -210,7 +209,6 @@
 	Allow External Transport Commands in Local Mode
 	Allow Latch Prime in Stop
 	Allow Sends to Persist During Low-Latency Monitoring
-	Always
 	Always Fill Channel Strips when Banking
 	Always On
 	Always Show Assignable Knob Highlight
@@ -225,10 +223,8 @@
 	Analyses the edit selection on the selected tracks.
 	Analyze
 	Anonymous Usage Data
-	Appearance
 	Applies across the edit selection (constant: at the insertion point; scale: factor = end / start; stretch: factor = start / end).
 	Applies to the selected MIDI clips (or those under the selection).
-	Apply
 	Apply to selected tracks (Shift: selected clips)
 	ARA
 	ARA Note Overlay
@@ -243,7 +239,6 @@
 	At Timecode Lock
 	At Transients
 	Attack
-	Audio
 	audio
 	Audio as MIDI
 	Audio Device
@@ -346,7 +341,6 @@
 	Bouncing {name}
 	Bouncing {} ({:.0}%)
 	bpm
-	Browse…
 	Browse… isn't available on this page yet: type the folder's path.
 	Buffer size
 	Built-in
@@ -363,7 +357,6 @@
 	Calibration Mode
 	Calibration Reference Level
 	Can't Redo
-	Cancel
 	Cancel Zoom Toggle
 @msg	cannot create `{id}`
 	Cannot import: {}
@@ -373,9 +366,7 @@
 @msg	cannot write `{name}` files (supported: {list})
 	Capture...
 	Category & Manufacturer
-	Center
 	Center Playhead
-	Change
 	Change Documentation and Settings Location
 	Change Duration...
 	Change Edit to Match Timeline
@@ -387,7 +378,6 @@
 	Change Track Width
 	change velocity
 	Change Velocity...
-	Channel
 	Channel format
 	Channel Name
 	Channel Strip
@@ -399,8 +389,6 @@
 	Chords
 	Chorus
 	CLAP
-	Classic
-	Clear
 	Clear All Clip Indicators
 	Clear All Mutes
 	Clear All Solos
@@ -523,11 +511,9 @@
 	Current Session Fold Down
 	Current Session Includes LFE in Fold Down
 	Current Session Surround to Stereo
-	Current Time
 	Current Timecode Position...
 @msg	curvature must be a finite number from -1 to 1
 @msg	curvature requires a clip and side
-	Curve
 	custom
 	Custom Fast Forward/Rewind Speed
 	Custom Shuttle Lock Speed
@@ -545,7 +531,6 @@
 	Decay
 	Decrease Track Height
 	DeEss
-	Default
 	Default ({default})
 	Default Automatic Naming to English
 	default buffer
@@ -571,8 +556,6 @@
 	Delay Compensation
 	Delay compensation
 	Delay Compensation for External Devices
-	Delete
-	Delete Group
 	Delete marker
 	Delete Memory Location
 	Delete note
@@ -581,8 +564,6 @@
 	Delete Unused Playlists
 	Delete Unused...
 	Delete {n} tracks ({names})?
-	Depth
-	Deselect All
 @msg	designate a target playlist first (Track › Designate as Target Playlist)
 	Designate as Target Playlist
 	Desktop Drag-and-Drop Conforms to Session Tempo
@@ -626,21 +607,18 @@
 	Drums
 	DSP Management
 	Dual-licensed MIT OR Apache-2.0. Made with Rust and egui.
-	Duplicate
 	Duplicate and Extend Edit
 	Duplicate Dolby Atmos Plugin Automation to Pan Automation
 	Duplicate of Main Playlist
 	Duplicate Pan Automation to Dolby Atmos Plugin Automation
 	Duplicate Playlist
 	Duplicate...
-	Duration
 	Duration %
 	Dyn3 Compressor/Limiter
 	Dyn3 De-Esser
 	Dyn3 Expander/Gate
 	Dynamic Transport
 	Dynamic Transport Follows Selection During Playback
-	Dynamics
 @msg	each note needs `start` or `start_ticks`
 @msg	each row must be an object without nested rows
 	Edit group
@@ -658,14 +636,12 @@
 	Edit Window Scrolling
 	Edit Window Views
 	Edit/Tool Mode Keyboard Lock
-	Effect
 	Elastic Audio
 	Elastic Properties
 	Elevation (height speakers)
 	Eleven Lite
 @msg	empty send slot
 @msg	empty slot
-	Enable
 	Enable Analog Console Processing in New Sessions
 	Enable Automation in Record
 	Enable DSP Mode for Record-Armed or Input-Monitored Tracks
@@ -710,7 +686,6 @@
 	Extend Edit Up
 	Extend Edit Up to Members
 	External Timecode Offset...
-	Extract
 	Extract Chords from Selection
 	Extract MIDI to New Track
 	extreme
@@ -754,13 +729,10 @@
 	Folder path
 	Follow Main Time Scale
 	Follow Session Settings
-	Format
 	Format Time
 	Freeze
-	French
 	Freq
 	FreqShft
-	Frequency
 	Frequency Shifter
 	From {start} to {end}.
 	front
@@ -788,7 +760,6 @@
 	Go to Previous Marker
 	Grabber
 	GRID
-	Grid
 	Grid mode ({fkey}; again for Relative); Shift-click: Snap to Grid in the other modes
 @msg	Grid mode always snaps
 	Grid Value
@@ -805,11 +776,9 @@
 	HF Freq
 	HF Gain
 	HF Q
-	Hide
 	Hide All Floating Windows
 	Hide automation
 	Hide Track
-	High
 	High Freq
 	High Gain
 	Highest
@@ -835,7 +804,6 @@
 	Identify Beat: selection is
 	Identify Sync Point
 	Ignore Track Arming
-	Import
 	Import Audio
 	Import MIDI
 	Import Sliced Loops as Clip Groups
@@ -886,10 +854,8 @@
 	Interface scale
 	internal error (see the log)
 @msg	internal error in `{c}`: {why}
-	Invert
 	invert
 	is unavailable
-	Join us on Discord
 	Joining a Project Downloads All Shared Tracks
 @msg	journal entry cap
 	jumbo
@@ -909,7 +875,6 @@
 	key:Space
 	key:Up
 	Keyboard Focus
-	Keyboard Shortcuts
 	Keyboard Shortcuts...
 	Kick Decay
 	Kick Tune
@@ -926,19 +891,15 @@
 	Learn
 @msg	leave Shuffle mode before locking it
 	Legato
-	Length
 @msg	length must be a positive sample count
 	Length ratio
 	less than a minute ago
 	Let AI agents use this window
-	Level
 	Levels of Undo
 	LF Freq
 	LF Gain
 	LF Q
-	Light
 	Limit
-	Linear
 	linear
 	Linear Extended
 	Linear...
@@ -1112,17 +1073,13 @@
 	Mod Rate
 	Mod Source
 	ModDly
-	Mode
 @msg	mode must be shuffle|slip|spot|grid|relative_grid
 @msg	mode must be strip, extract or separate
-	Model
-	Modern
 	modified
 	Modify Group
 	Modify Group…
 	Modulation
 	Momentary
-	Mono
 	Mouse Wheel Scrolling Snaps to Track
 	Move Clips
 	Move Edit Left
@@ -1148,10 +1105,8 @@
 	Mute Record-Armed Tracks While Stopped
 	Mute send
 	Mute Sends
-	Name
 	Name Dialog
 	Narrow Mix
-	Never
 	new
 	New Bus
 	new bus...
@@ -1174,7 +1129,6 @@
 	New Tracks Default to Tick Timebase
 	New Tracks…
 	New Tracks… ({})
-	New Workspace
 	New...
 	no audio engine
 @msg	no audio file with id {id}
@@ -1228,13 +1182,11 @@
 	No Video track — File › Import › Video…
 	No VST3 plugins found
 	nogrp
-	Noise
 	Noise Burst Peak Protection
 	Noise Shaping
 	Non-destructive, applied at playback to the selected MIDI tracks.
 	Non-Linear Device
 	Non-Linear Transport Error Suppression
-	None
 @msg	none of the requested tracks hold MIDI
 	Normalize
 	Normalize to -0.1 dBFS
@@ -1268,19 +1220,14 @@
 	Number of Places
 	Numeric Keypad
 	OBJECT
-	Object
-	Off
 	off
 	Offline Processing
-	OK
-	On
 	On Exiting Trim Mode
 	On Grid
 	Online Recording Starts
 	Only During Playback
 @msg	only instrument tracks have a sampler
 @msg	only instrument tracks have an instrument
-	Open
 	Open folder
 	Open Hat Decay
 	Open Plugin Editor
@@ -1298,11 +1245,9 @@
 	Osc 2 Detune
 	Osc 2 Pitch
 	Osc Mix
-	Other
 	Other Displays
 	Out 1-2
 	Outlines
-	Output
 	Output device
 	Output for {}
 	Output Meters
@@ -1325,7 +1270,6 @@
 @msg	pass `start` and/or `end`
 	Paste Clip Effects
 	Paste Clip Gain
-	Paste Special
 	Peak
 	Peak / Clip
 	Peak dB
@@ -1409,10 +1353,8 @@
 	QuickPunch
 	Quit
 	Randomize Marker Color Upon Creation
-	Range
 	Rate (BPM)
 	Rating
-	Ratio
 	read
 @msg	read {a}; write {b}
 	Readout
@@ -1436,7 +1378,6 @@
 	Recording at 24-bit uses {per_min:.1} MB per mono track-minute
 	Recording stopped: {cause} The take is kept up to there. {then}
 	Recording stopped: {what} The take is kept up to there. {then}
-	Recover
 	Recover Unsaved Work
 	Recovered “{name}”, but {n} audio file(s) are missing. Save it to keep the changes.
 	Recovered “{name}”. Save it to keep the changes.
@@ -1444,7 +1385,6 @@
 	Rectified
 	Rectifier
 	Rectify
-	Redo
 	Redo {l}
 	Reduce motion
 	Reduce Visual Effects
@@ -1455,7 +1395,6 @@
 	Regroup
 	REL GRID
 	Remote Mode
-	Remove
 	Remove configuration
 	Remove deletes the loop iterations and keeps the source clip. Flatten keeps each loop iteration as its own clip.
 	Remove Duplicate Notes
@@ -1487,10 +1426,8 @@
 	Reopen the audio devices with these settings
 	Repeat to Fill Selection
 	Repeat...
-	Replace
 	Report a problem
 	Reserve Voices for Preview in Context
-	Reset
 	Reset Advanced Meter Settings
 	Reset Edit Settings
 	Reset Logging
@@ -1504,7 +1441,6 @@
 	Return to Zero
 	Return to Zero (Home)
 	Reverb
-	Reverse
 	Revert Session to Saved...
 	Revert “{name}” to its last saved version?
 	Rewind
@@ -1519,7 +1455,6 @@
 	Routing Folder Track
 	Ruler Lane Color
 	Ruler Lines
-	Rulers
 	S-Curve
 	s-curve
 	S-Curve...
@@ -1562,7 +1497,6 @@
 	Scroll to Track Banks Controllers
 	Scroll to Track...
 	Scrubber
-	Search
 	Search buses…
 	Search commands…
 	Search inputs…
@@ -1579,7 +1513,6 @@
 @msg	select a range on the timeline
 @msg	select a range to analyse
 @msg	select a VCA master
-	Select All
 @msg	select an audio clip
 	Select an audio clip.
 @msg	select an audio track to generate on
@@ -1597,7 +1530,6 @@
 	Selected Tracks as New AAF/OMF...
 	Selected Tracks as New Media Composer Compatible Session...
 	Selected Tracks as New Session...
-	Selection
 @msg	selection is empty
 	Selector
 	Semitones
@@ -1620,7 +1552,6 @@
 	send mute
 	send pan
 	Send Pans Default to Follow Main Pan
-	Send to Back
 	Send To...
 	Send {which}
 	Send {which} level for {track}
@@ -1633,7 +1564,6 @@
 	Sends Default to
 	SENDS F-J
 	Sends F-J
-	Sensitivity
 	Separate
 	Separate Clip Operates on All Related Takes
 	Separate clips at detected beats
@@ -1670,7 +1600,6 @@
 @msg	shape must be linear|equal power|s-curve|exponential|logarithmic
 	Shift (seconds)
 	Shift...
-	Show
 	Show / Hide...
 	Show Dashboard After Closing a Session
 	Show Dashboard Window at Startup
@@ -1703,7 +1632,6 @@
 	silent clock
 	Simplified Chinese
 	SIP (Solo In Place)
-	Size
 	Sketch to Front
 	Sketch...
 	Slewing
@@ -1711,14 +1639,12 @@
 	Slip mode ({fkey}); Shift-click adds Snap to Grid
 @msg	slot out of range
 	Slow Down
-	Small
 	small
 	Smart Tool
 	Smart Tool (F6+F7 / F7+F8)
 	Smart Tool Fade Adjustment
 	Smooth and Thin Data after Pass
 	Snap to
-	Snap to Grid
 	Snare Decay
 	Snare Snappy
 	Snare Tune
@@ -1739,7 +1665,6 @@
 @msg	source channel unavailable
 @msg	source_bpm must be 5..1000
 	Space Clips…
-	Spanish
 	Speed Ramp
 	Speed Up
 	Splice
@@ -1792,7 +1717,6 @@
 	Sync Point
 	Synchronization
 	System Usage
-	Tab
 	Tab Respects Breakpoints in Automation Lanes
 	Tab to Transient
 	Tagged Loop Files Only
@@ -1846,7 +1770,6 @@
 @msg	the track's instrument is not the sampler
 	The tracks changed since Delete was chosen; nothing was deleted.
 @msg	the Video track has no clips
-	Theme
 @msg	there is no audio to prepare
 	These settings are saved as you change them; Cancel doesn't undo them.
 	Thin
@@ -1855,7 +1778,6 @@
 	This preference is not available yet.
 	Threshold dB
 	Ticks
-	Tile
 	Tile Horizontal
 	Tile Vertical
 	Time (seconds)
@@ -1871,14 +1793,12 @@
 	Timebase
 	Timebase: samples
 	Timebase: ticks
-	Timecode
 	Timecode 2
 	Timecode burn-in
 	Timecode Rate
 	Timecode rate
 	Timeline Insertion and Play Start Follow Playback
 	times
-	Title
 	To Current Automation Type
 	To File Boundaries
 	To File End
@@ -1948,7 +1868,6 @@
 	UI Customization
 	UI frame time: {:.1} ms
 	UI Theme
-	Undo
 	UNDO HISTORY
 	Undo steps: {}
 	Undo {l}
@@ -2013,10 +1932,8 @@
 	Velocity +
 	Velocity Sens
 	VENUE Channel Names as Track Names
-	Version
 	Version {}
 	Vertical MIDI Zoom
-	Video
 	video
 	Video Sync Offset...
 	Video Track
@@ -2024,7 +1941,6 @@
 	Video Track Online
 	Video Universe
 	Video...
-	View
 	View Flags
 	Views
 	Voice for {}
@@ -2041,14 +1957,10 @@
 	Wet Solo
 	Whole File
 	Whole note
-	Width
-	Window
 	Window configuration could not be restored: {error}
 	Window Configuration List
 	Window Configurations
 	Without a name, the clips keep their names.
-	Workspace
-	Workspaces
 	Workspaces to Front
 	write
 	Write automation for the selected tracks:
