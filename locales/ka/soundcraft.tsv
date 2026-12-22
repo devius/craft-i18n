@@ -189,6 +189,7 @@
 	A kept window stays open; the reusable one shows the next insert you click	მუდმივი ფანჯარა ღია რჩება; საერთო ფანჯარა იმ ინსერტს აჩვენებს, რომელსაც შემდეგ დააწკაპებთ
 @msg	a single creation is limited to 128 tracks	ერთ ჯერზე მაქსიმუმ 128 ტრეკის შექმნაა შესაძლებელი
 @msg	a track named `{name}` already exists	ტრეკი სახელით `{name}` უკვე არსებობს
+	AAF with embedded audio	AAF ჩაშენებული აუდიოთი
 	Ableton Link	Ableton Link
 	About	პროგრამის შესახებ
 	About SoundCraft	SoundCraft-ის შესახებ
@@ -212,6 +213,7 @@
 	After Every Pass	ყოველი გავლის შემდეგ
 	After Playback	დაკვრის შემდეგ
 	After Write Pass, Switch To	ჩაწერის გავლის შემდეგ გადართვა რეჟიმზე
+	AI Agents	AI აგენტები
 	All	ყველა
 	All audio clips checked	ყველა აუდიო კლიპი შემოწმებულია
 	All audio clips have loaded media within source bounds.	ყველა აუდიო კლიპის მედია ჩატვირთულია და წყაროს საზღვრებშია.
@@ -240,9 +242,12 @@
 	An open-source digital audio workstation from the ArtCraft team.	ღია კოდის ციფრული აუდიოსამუშაო სადგური ArtCraft-ის გუნდისგან.
 @msg	an output named `{name}` exists	გამოსასვლელი სახელით `{name}` უკვე არსებობს
 @msg	analyse at most 20 minutes at a time	ერთ ჯერზე გააანალიზეთ არაუმეტეს 20 წუთისა
+	Analyses the captured range on the selected tracks.	აანალიზებს დაფიქსირებულ დიაპაზონს მონიშნულ ტრეკებზე.
 	Analyses the edit selection on the selected tracks.	აანალიზებს რედაქტირების მონიშნულს მონიშნულ ტრეკებზე.
 	Analyze	ანალიზი
+	Analyze at most {minutes} minutes at a time.	ერთ ჯერზე გააანალიზეთ არაუმეტეს {minutes} წუთისა.
 	Anonymous Usage Data	გამოყენების ანონიმური მონაცემები
+	Another memory location already has this number.	ეს ნომერი მეხსიერების სხვა ნიშნულს უკვე აქვს.
 	Appearance	იერსახე
 	Applies across the edit selection (constant: at the insertion point; scale: factor = end / start; stretch: factor = start / end).	ვრცელდება რედაქტირების მონიშნულზე (მუდმივი: ჩასმის წერტილში; მასშტაბირება: კოეფიციენტი = ბოლო / დასაწყისი; გაწელვა: კოეფიციენტი = დასაწყისი / ბოლო).
 	Applies to the selected MIDI clips (or those under the selection).	ვრცელდება მონიშნულ MIDI კლიპებზე (ან მონიშნულ არეში მოქცეულ კლიპებზე).
@@ -356,6 +361,7 @@
 	Bit depth	ბიტური სიღრმე
 @msg	bit_depth must be 16, 24 or 32f	bit_depth უნდა იყოს 16, 24 ან 32f
 	blocks	ბლოკები
+	Blue	ლურჯი
 	Bounce	რენდერი
 	Bounce cancelled	რენდერი გაუქმდა
 	Bounce Mix	მიქსის რენდერი
@@ -396,7 +402,9 @@
 	Cannot record: the audio engine has not finished the previous record pass yet (is the audio device running?)	ჩაწერა ვერ ხერხდება: აუდიოძრავას ჯერ არ დაუსრულებია ჩაწერის წინა გავლა (აუდიომოწყობილობა მუშაობს?)
 	Cannot record: {err}	ჩაწერა ვერ ხერხდება: {err}
 @msg	cannot write `{name}` files (supported: {list})	`{name}` ფაილების ჩაწერა შეუძლებელია (მხარდაჭერილია: {list})
+	Capture Selection	მონიშნულის დაფიქსირება
 	Capture...	კლიპად შენახვა...
+	Captured analysis range from {start} to {end} samples.	ანალიზის დიაპაზონი დაფიქსირებულია: {start}–{end} სემპლი.
 	Cascade	კასკადად
 	Category & Manufacturer	კატეგორია და მწარმოებელი
 	Ceiling	ზედა ზღვარი
@@ -730,6 +738,7 @@
 	End to Fill Selection	ბოლოს გაწევა მონიშნულის შესავსებად
 	End to Insertion	ბოლოს გაწევა ჩასმის წერტილამდე
 	English	ინგლისური
+	Enter a start and an end in samples, with the end after the start.	შეიყვანეთ დასაწყისი და დასასრული სემპლებში; დასასრული დასაწყისის შემდეგ უნდა იყოს.
 	EQ	ეკვალაიზერი
 	EQ 1-Band	EQ, 1 ზოლი
 	EQ 7-Band	EQ, 7 ზოლი
@@ -846,6 +855,7 @@
 	Go to Previous Marker	წინა მარკერზე გადასვლა
 	Grab bag	სხვადასხვა
 	Grabber	გადატანა
+	Green	მწვანე
 	GRID	ბადე
 	Grid	ბადე
 	Grid mode ({fkey}; again for Relative); Shift-click: Snap to Grid in the other modes	ბადის რეჟიმი ({fkey}; კიდევ ერთხელ — ფარდობითი); Shift+დაწკაპება: ბადეზე მიბმა სხვა რეჟიმებში
@@ -1077,6 +1087,7 @@
 	Main Output Format	მთავარი გამოსასვლელის ფორმატი
 	Main output: {}	მთავარი გამოსასვლელი: {}
 @msg	make a timeline selection first	ჯერ მონიშნეთ დიაპაზონი დროის ხაზზე
+	Make Active	აქტივაცია
 	make an edit selection first	ჯერ მონიშნეთ არე რედაქტირების ფანჯარაში
 	Make Inactive	დეაქტივაცია
 	Makeup	კომპენსაციური გაძლიერება
@@ -1385,8 +1396,10 @@
 	Opened {name} ({missing} missing media)	გახსნილია: {name} (აკლია მედიაფაილი: {missing})
 	Operation	ოპერაცია
 	Options	პარამეტრები
+	Orange	ნარინჯისფერი
 	Organize Plugin Menus By	პლაგინების მენიუების დალაგების წესი
 	Organize Track I/O Menus By	ტრეკის შესასვლელ-გამოსასვლელის მენიუების დალაგების წესი
+	Original color	საწყისი ფერი
 	Original Time Stamp	თავდაპირველი დროის შტამპი
 	Original Track Height While Pinned	ტრეკის საწყისი სიმაღლე მიმაგრებისას
 	Osc 2 Detune	ოსც. 2-ის დეტიუნი
@@ -1437,6 +1450,7 @@
 	Phase Invert	ფაზის ინვერსია
 	Phaser	ფეიზერი
 	Pin Track	ტრეკის მიმაგრება
+	Pink	ვარდისფერი
 	Pinned Tracks	მიმაგრებული ტრეკები
 	Pitch	ტონი
 	Pitch II	Pitch II
@@ -1504,6 +1518,7 @@
 	Punch Out Frame Offset	ჩაწერის გამორთვის წანაცვლება კადრებში
 	Punch Recording	ჩასმითი ჩაწერა
 	Punch Recording Crossfade Length	ჩასმითი ჩაწერის ჯვარედინი მიქრობის ხანგრძლივობა
+	Purple	იისფერი
 	Q	Q
 	Quad	კვადრო
 	Quantize	კვანტიზაცია
@@ -1553,6 +1568,7 @@
 	Rectified	გასწორებული
 	Rectifier	გამმართველი
 	Rectify	გამმართ.
+	Red	წითელი
 	Redo	ხელახლა შესრულება
 	Redo {l}	ხელახლა შესრულება: {l}
 	Reduce motion	მოძრაობის შემცირება
@@ -1929,6 +1945,7 @@
 	Target Playlist	სამიზნე პლეილისტი
 	Task Manager	ამოცანების მენეჯერი
 	TCE Edit to Timeline Selection	TCE: რედაქტირების მონიშნულის დროის ხაზის მონიშნულზე მორგება
+	Teal	ზღვისფერი
 	Tempo	ტემპი
 	Tempo (BPM)	ტემპი (BPM)
 	Tempo Change	ტემპის ცვლილება
@@ -1949,6 +1966,7 @@
 @msg	the clip's audio is not loaded	კლიპის აუდიო ჩატვირთული არ არის
 	the clipboard is empty	გაცვლის ბუფერი ცარიელია
 @msg	the clips can't land there: past the last track, or on a track that can't hold them	კლიპები იქ ვერ განთავსდება: ბოლო ტრეკის მიღმა ან ტრეკზე, რომელიც მათ ვერ დაიტევს
+	The color must be three whole numbers from 0 to 255.	ფერი უნდა იყოს სამი მთელი რიცხვი 0-დან 255-მდე.
 	The device allows {}–{} samples; it runs at its default buffer, {} samples.	მოწყობილობა {}–{} სემპლს იღებს; ის ნაგულისხმევი ბუფერით მუშაობს ({} სემპლი).
 	The device allows {}–{} samples; it runs at its default buffer.	მოწყობილობა {}–{} სემპლს იღებს; ის ნაგულისხმევი ბუფერით მუშაობს.
 	The device did not take {} samples; it runs at its default buffer, {} samples.	მოწყობილობამ {} სემპლი არ მიიღო; ის ნაგულისხმევი ბუფერით მუშაობს ({} სემპლი).
@@ -1956,6 +1974,10 @@
 	The device runs at {} samples, not {}.	მოწყობილობა {} სემპლით მუშაობს და არა {} სემპლით.
 	The device runs only at {} samples.	მოწყობილობა მხოლოდ {} სემპლით მუშაობს.
 	The disk is too slow: this take has lost {lost} ms of input so far.	დისკი ზედმეტად ნელია: ამ დუბლმა უკვე დაკარგა {lost} ms შემავალი სიგნალი.
+	The end cannot be beyond {max} samples.	დასასრული {max} სემპლს ვერ გასცდება.
+	The end is before the start.	დასასრული დასაწყისზე ადრეა.
+	The end is later than a session can reach.	დასასრული სესიის დასაშვებ ხანგრძლივობას სცდება.
+	The end is not a position.	დასასრულში პოზიცია სწორად არ არის მითითებული.
 	the file "{name}"	ფაილი „{name}“
 	The mix runs in 512-sample blocks; the buffer size sets the device's own latency.	მიქსი მუშავდება 512-სემპლიან ბლოკებად; ბუფერის ზომა მოწყობილობის საკუთარ დაყოვნებას განსაზღვრავს.
 @msg	the range contains more than 10,000 grid boundaries	დიაპაზონი ბადის 10 000-ზე მეტ საზღვარს შეიცავს
@@ -1969,6 +1991,9 @@
 	the session has no tracks	სესიაში ტრეკები არ არის
 @msg	the session has no Video track	სესიას ვიდეო ტრეკი არ აქვს
 	the session has not been saved	სესია არ არის შენახული
+	The start cannot be negative.	დასაწყისი უარყოფითი ვერ იქნება.
+	The start is later than a session can reach.	დასაწყისი სესიის დასაშვებ ხანგრძლივობას სცდება.
+	The start is not a position.	დასაწყისში პოზიცია სწორად არ არის მითითებული.
 @msg	the target length must be between 1 sample and {secs} s	სამიზნე სიგრძე უნდა იყოს 1 სემპლიდან {secs} წმ-მდე
 @msg	the target playlist is the main playlist	სამიზნე პლეილისტი მთავარი პლეილისტია
 @msg	the track has no instrument	ტრეკს ინსტრუმენტი არ აქვს
@@ -2083,6 +2108,8 @@
 	TShift	დრ. წანაც.
 	Type	ტიპი
 	Type to search preferences	აკრიფეთ პარამეტრების მოსაძებნად
+	Type: AAF • external MXF recordings	ტიპი: AAF • გარე MXF ჩანაწერები
+	Type: AAF • external PCM WAV	ტიპი: AAF • გარე PCM WAV
 	UI Customization	ინტერფეისის მორგება
 	UI frame time: {:.1} ms	ინტერფეისის კადრის დრო: {:.1} ms
 	UI Theme	ინტერფეისის თემა
@@ -2204,6 +2231,7 @@
 	Write to Notes	ნოტებში ჩაწერა
 	Write Trim Automation	ტრიმის ავტომატიზაციის ჩაწერა
 	X-OR (Cancels Previous Solo)	X-OR (აუქმებს წინა სოლოს)
+	Yellow	ყვითელი
 	Zeros	ნულები
 	Zoom By	მასშტაბირება კოეფიციენტით
 	Zoom In	გადიდება
@@ -2252,6 +2280,7 @@
 	{question} Your changes will be lost.	{question} თქვენი ცვლილებები დაიკარგება.
 	{seconds:.2} s	{seconds:.2} წმ
 	{sr} Hz{note}	{sr} Hz{note}
+	{tracks} new tracks • {sources} audio sources	{tracks} ახალი ტრეკი • {sources} აუდიოწყარო
 	{undo}   {ms:.1} ms/frame	{undo}   {ms:.1} ms/კადრი
 	{v} {unit}	{v} {unit}
 	{}  (missing)	{}  (ვერ მოიძებნა)
@@ -2266,6 +2295,7 @@
 	{} object track(s)	ობიექტის ტრეკი: {}
 	{} pan {}	{} — პანორამა {}
 	{} samples	{} სემპლი
+	{} track name	{} — ტრეკის სახელი
 	{} volume	{} — ხმის დონე
 	{} · {} Hz · {} ch	{} · {} Hz · {} არხი
 	{} · {} Hz · {} ch · {}	{} · {} Hz · {} არხი · {}
