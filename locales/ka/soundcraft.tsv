@@ -235,7 +235,7 @@
 	Always Use 32-bit	ყოველთვის 32 ბიტი
 	Amp Attack	ამპლიტუდის შეტევა
 	Amp Decay	ამპლიტუდის ჩაქრობა
-	Amp Release	ამპლიტუდის გაშვება
+	Amp Release	ამპლიტუდის მიყუჩება
 	Amp Sustain	ამპლიტუდის შენარჩუნება
 	An open-source digital audio workstation from the ArtCraft team.	ღია კოდის ციფრული აუდიოსამუშაო სადგური ArtCraft-ის გუნდისგან.
 @msg	an output named `{name}` exists	გამოსასვლელი სახელით `{name}` უკვე არსებობს
@@ -512,7 +512,7 @@
 	Comp Attack	კომპრესორის შეტევა
 	Comp Makeup	კომპრესორის კომპენსაციური გაძლიერება
 	Comp Ratio	კომპრესორის კოეფიციენტი
-	Comp Release	კომპრესორის გაშვება
+	Comp Release	კომპრესორის მიყუჩება
 	Comp Thresh	კომპრესორის ზღვარი
 	Company	კომპანია
 	Compensate Hardware Inputs	აპარატურული შესასვლელების კომპენსაცია
@@ -789,7 +789,7 @@
 	Filter Attack	ფილტრის შეტევა
 	Filter Decay	ფილტრის ჩაქრობა
 	Filter Env	ფილტრის ენველოპი
-	Filter Release	ფილტრის გაშვება
+	Filter Release	ფილტრის მიყუჩება
 	Filter Sustain	ფილტრის შენარჩუნება
 	Find Talent	შემსრულებლების ძებნა
 	Fine	ზუსტი
@@ -827,7 +827,7 @@
 	Gain Reduction Meter Type	გაძლიერების შემცირების ინდიკატორის ტიპი
 	Gate	გეიტი
 	Gate Range	გეიტის დიაპაზონი
-	Gate Release	გეიტის გაშვება
+	Gate Release	გეიტის მიყუჩება
 	Gate Thresh	გეიტის ზღვარი
 	General Color	ზოგადი ფერი
 	Georgian	ქართული
@@ -1563,7 +1563,7 @@
 	regions	რეგიონები
 	Regroup	ხელახლა დაჯგუფება
 	REL GRID	ფარდ. ბადე
-	Release	ჩაქრობა
+	Release	მიყუჩება
 	Remote Mode	დისტანციური რეჟიმი
 	Remove	წაშლა
 	Remove configuration	კონფიგურაციის წაშლა
