@@ -327,6 +327,8 @@ new workbook	Sheet
 	t-Test: Two-Sample Assuming Unequal Variances
 	Table (⌘T)
 	The output range already holds data. Replace it with the report?
+	There's a problem with this formula: “{formula}”. At character {position}, use “{separator}” between function arguments.
+	There's a problem with this formula: “{formula}”. Check the formula near character {position}.
 	This rule type isn't available yet.
 	This workbook
 	this workbook

@@ -425,6 +425,7 @@ Options	Editing	რედაქტირება
 	Evaluate Formula	ფორმულის ნაბიჯ-ნაბიჯ გამოთვლა
 	Every command run in this session (replayable)	ამ სესიაში შესრულებული ყველა ბრძანება (განმეორებადი)
 	Excel Workbook (*.xlsx)	Excel-ის სამუშაო წიგნი (*.xlsx)
+	Exit	გასვლა
 	Expand dialog	დიალოგის ჩამოშლა
 	Expand formula bar	ფორმულათა ზოლის გაშლა
 	Expected & or \\\\ or \\cr or \\end, got '{got}'	მოსალოდნელი იყო & ან \\\\ ან \\cr ან \\end, მიღებულია '{got}'
@@ -1219,6 +1220,8 @@ new workbook	Sheet	ფურცელი
 	Themes	თემები
 	Then by	შემდეგ:
 	There are no conditional formatting rules on this sheet.	ამ ფურცელზე პირობითი ფორმატირების წესები არ არის.
+	There's a problem with this formula: “{formula}”. At character {position}, use “{separator}” between function arguments.	ამ ფორმულაში შეცდომაა: „{formula}“. ფუნქციის არგუმენტებს შორის, სიმბოლოსთან №{position}, გამოიყენეთ „{separator}“.
+	There's a problem with this formula: “{formula}”. Check the formula near character {position}.	ამ ფორმულაში შეცდომაა: „{formula}“. შეამოწმეთ ფორმულა სიმბოლოსთან №{position}.
 	thick	სქელი
 	Thick Bottom Border	სქელი ქვედა ჩარჩო
 	Thick Outside Borders	სქელი გარე ჩარჩოები
