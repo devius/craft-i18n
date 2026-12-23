@@ -452,7 +452,7 @@
 	Click a take (or the selection) to promote it to the main playlist	დაწკაპეთ დუბლზე (ან მონიშნულზე), რომ ის მთავარ პლეილისტში გადაიტანოთ
 	Click keys to step-enter notes into the selected MIDI clip at the insertion point.	დაწკაპეთ კლავიშებზე, რომ ნოტები ნაბიჯ-ნაბიჯ შეიყვანოთ მონიშნულ MIDI კლიპში, ჩასმის წერტილიდან.
 	Click to add a MIDI clip to {name} at the insertion point.	დაწკაპეთ, რომ {name} ტრეკს ჩასმის წერტილში დაემატოს MIDI კლიპი.
-	Click to change or remove the send	დააწკაპეთ გაგზავნის შესაცვლელად ან მოსაშორებლად
+	Click to change or remove the send	დაწკაპეთ გაგზავნის შესაცვლელად ან მოსაშორებლად
 	Click/Countoff...	მეტრონომი/წინასწარი თვლა...
 	Click: open instrument · right-click: change	დაწკაპება: ინსტრუმენტის გახსნა · მარჯვენა დაწკაპება: შეცვლა
 	Clip	კლიპი
@@ -479,7 +479,7 @@
 @msg	clip not found	კლიპი ვერ მოიძებნა
 	Clip start pad ms	კლიპის დასაწყისის მარაგი, ms
 	clip_gain	კლიპის გაძლიერება
-	Clipped: click to clear the clip lights	გადატვირთვა: დააწკაპეთ გადატვირთვის ინდიკატორების გასაქრობად
+	Clipped: click to clear the clip lights	გადატვირთვა: დაწკაპეთ გადატვირთვის ინდიკატორების გასაქრობად
 	CLIPS	კლიპები
 	Clips	კლიპები
 	Clips retain all available audio before and after each edit.	კლიპები ყოველი ჭრის წინ და შემდეგ არსებულ მთელ აუდიოს ინარჩუნებს.
