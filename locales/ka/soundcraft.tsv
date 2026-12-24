@@ -175,7 +175,7 @@
 @msg	`{name}` is a hosted plugin; AudioSuite runs built-in plugins only (engine.plugins)	`{name}` გარე პლაგინია; AudioSuite მხოლოდ ჩაშენებულ პლაგინებს უშვებს (engine.plugins)
 @msg	`{name}` is not a built-in instrument	`{name}` არ არის ჩაშენებული ინსტრუმენტი
 @msg	`{name}` is not a Video track	`{name}` არ არის ვიდეო ტრეკი
-@msg	`{name}` is used by {n} clip on the timeline; pass `with_clips: true` to remove them too	`{name}` გამოიყენება დროის ხაზის {n} კლიპში; მათი წასაშლელადაც გადაეცით `with_clips: true`
+@msg	`{name}` is used by 1 clip on the timeline; pass `with_clips: true` to remove it too	`{name}` გამოიყენება დროის ხაზის 1 კლიპში; მის წასაშლელადაც გადაეცით `with_clips: true`
 @msg	`{name}` is used by {n} clips on the timeline; pass `with_clips: true` to remove them too	`{name}` გამოიყენება დროის ხაზის {n} კლიპში; მათი წასაშლელადაც გადაეცით `with_clips: true`
 @msg	`{path}` has no track named `{n}`	ფაილში `{path}` არ არის ტრეკი სახელით `{n}`
 @msg	`{plugin}` has no parameter `{k}`	`{plugin}`: პარამეტრი `{k}` არ არსებობს
@@ -277,6 +277,8 @@
 @msg	audio files go on audio tracks	აუდიო ფაილები აუდიო ტრეკებზე თავსდება
 @msg	audio has no channels for clip `{name}`	აუდიოს არ აქვს არხები (კლიპი `{name}`)
 	Audio input: {what} {then}	აუდიოშესასვლელი: {what} {then}
+	Audio load: not measured ({why})	აუდიოს დატვირთვა: არ გაზომილა ({why})
+	Audio load: {} of {:.1} ms	აუდიოს დატვირთვა: {} ({:.1} ms-დან)
 	audio on	აუდიო ჩართულია
 	Audio output: {cause} {then}	აუდიოგამოსასვლელი: {cause} {then}
 @msg	audio path escapes the group folder: {path}	აუდიოს გზა ჯგუფის საქაღალდის გარეთ გადის: {path}
@@ -431,6 +433,7 @@
 	Check the audio device, then use Reconnect audio device in Setup › Playback Engine.	შეამოწმეთ აუდიომოწყობილობა, შემდეგ მენიუში მომართვა › დაკვრის ძრავა გამოიყენეთ „აუდიომოწყობილობის ხელახლა მიერთება“.
 	Check the disk, then record again.	შეამოწმეთ დისკი, შემდეგ ხელახლა ჩაწერეთ.
 	Checks loaded media only, not files on disk, signal levels, plugins or routing.	ამოწმებს მხოლოდ ჩატვირთულ მედიას და არა დისკზე არსებულ ფაილებს, სიგნალის დონეებს, პლაგინებს ან მარშრუტიზაციას.
+	Choose the starting level for new sends in the Mix window.	აირჩიეთ ახალი გაგზავნების საწყისი დონე მიქსის ფანჯარაში.
 	Chord Symbols	აკორდების სიმბოლოები
 	Chords	აკორდები
 	Chorus	ქორუსი
@@ -451,6 +454,7 @@
 	Click	მეტრონომი
 	Click a take (or the selection) to promote it to the main playlist	დაწკაპეთ დუბლზე (ან მონიშნულზე), რომ ის მთავარ პლეილისტში გადაიტანოთ
 	Click keys to step-enter notes into the selected MIDI clip at the insertion point.	დაწკაპეთ კლავიშებზე, რომ ნოტები ნაბიჯ-ნაბიჯ შეიყვანოთ მონიშნულ MIDI კლიპში, ჩასმის წერტილიდან.
+	Click on the beat to set the tempo	ტემპის დასაყენებლად დაწკაპეთ თითოეულ წილზე
 	Click to add a MIDI clip to {name} at the insertion point.	დაწკაპეთ, რომ {name} ტრეკს ჩასმის წერტილში დაემატოს MIDI კლიპი.
 	Click to change or remove the send	დაწკაპეთ გაგზავნის შესაცვლელად ან მოსაშორებლად
 	Click/Countoff...	მეტრონომი/წინასწარი თვლა...
@@ -804,6 +808,7 @@
 	Fine	ზუსტი
 	Fine Tune	ზუსტი აწყობა
 	Finish or cancel the bounce first	ჯერ დაასრულეთ ან გააუქმეთ რენდერი
+	Finnish	ფინური
 	First	პირველი
 	First clip: {}	პირველი კლიპი: {}
 	First commit	პირველი კომიტი
@@ -865,6 +870,8 @@
 	Group for {}	ჯგუფი: {}
 	Group...	დაჯგუფება...
 	GROUPS	ჯგუფები
+	Groups resumed	ჯგუფები კვლავ აქტიურია
+	Groups suspended	ჯგუფები შეჩერებულია
 	Half-Speed Playback	ნახევარ სიჩქარეზე დაკვრა
 	Halve Edit	რედაქტირების მონიშნულის განახევრება
 	Handle Length	მარაგის ხანგრძლივობა
@@ -995,6 +1002,7 @@
 	Latch Fast Forward and Rewind	სწრაფი წინ და უკან გადახვევის ჩაჭერა
 	Latch Switch Controls in Touch Mode	გადამრთველების ჩაჭერა შეხების რეჟიმში
 	Latch Until Next Event	ჩაჭერა შემდეგ მოვლენამდე
+	Late callbacks (dropouts): {} · worst {}	დაგვიანებული გამოძახებები (წყვეტები): {} · ყველაზე ცუდი {}
 	Layered Editing	ფენოვანი რედაქტირება
 	LCR	LCR
 	LCRS	LCRS
@@ -1272,6 +1280,7 @@
 	New Workspace	ახალი სამუშაო სივრცე
 	New...	ახალი...
 	Next	შემდეგი
+	no audio device	აუდიომოწყობილობა არ არის
 	no audio engine	აუდიოძრავა არ არის
 @msg	no audio file with id {id}	აუდიო ფაილი id-ით {id} არ არსებობს
 	no audio input device	აუდიოშესასვლელი მოწყობილობა არ არის
@@ -1310,6 +1319,7 @@
 @msg	no output `{name}`	გამოსასვლელი `{name}` არ არსებობს
 	No parameters.	პარამეტრები არ არის.
 @msg	no path yet: pass `path` (Save As)	გზა ჯერ არ არის: გადაეცით `path` (შენახვა როგორც)
+	no playback engine running	დაკვრის ძრავა არ მუშაობს
 	no previous selection to restore	აღსადგენი წინა მონიშნული არ არის
 	No Recent Sessions	ბოლოდროინდელი სესიები არ არის
 	No sample	სემპლი არ არის
@@ -1345,6 +1355,7 @@
 @msg	not a take SoundCraft recorded	ეს არ არის SoundCraft-ის მიერ ჩაწერილი დუბლი
 	Not available yet.	ჯერ ხელმისაწვდომი არ არის.
 @msg	not in a folder SoundCraft records into	არ არის საქაღალდეში, სადაც SoundCraft ჩანაწერებს ინახავს
+	not measured in the browser	ბრაუზერში არ იზომება
 	not opened: the path is not valid	არ გაიხსნა: გზა არასწორია
 	Notation view of the MIDI clip; edit notes in the MIDI Editor or Event List.	MIDI კლიპის ნოტური ჩანაწერი; ნოტები დაარედაქტირეთ MIDI რედაქტორში ან მოვლენების სიაში.
 	Note	ნოტი
@@ -1442,6 +1453,7 @@
 	Peak / Clip	პიკი / გადატვირთვა
 	Peak dB	პიკი, dB
 	Peak Hold	პიკის დაკავება
+	peak {}	პიკი {}
 	Pencil	ფანქარი
 	Pencil Resolution for Controller Data	ფანქრის გარჩევადობა კონტროლერის მონაცემებისთვის
 	Peripherals...	პერიფერიული მოწყობილობები...
@@ -1716,8 +1728,8 @@
 @msg	select a MIDI or instrument track	მონიშნეთ MIDI ან ინსტრუმენტის ტრეკი
 @msg	select a range on the timeline	მონიშნეთ დიაპაზონი დროის ხაზზე
 @msg	select a range to analyse	მონიშნეთ გასაანალიზებელი დიაპაზონი
-@msg	select a VCA master	მონიშნეთ VCA მასტერი
 	Select All	ყველაფრის მონიშვნა
+@msg	select an active VCA master	მონიშნეთ აქტიური VCA მასტერი
 @msg	select an audio clip	მონიშნეთ აუდიო კლიპი
 	Select an audio clip.	მონიშნეთ აუდიო კლიპი.
 @msg	select an audio track to generate on	მონიშნეთ აუდიო ტრეკი, რომელზეც უნდა მოხდეს გენერირება
@@ -1790,6 +1802,7 @@
 	Session...	სესია...
 	Set Clip Effects	კლიპის ეფექტების დაყენება
 	Set Edit Selection	რედაქტირების მონიშნულის დაყენება
+	Set how many recent edits can be undone.	მიუთითეთ, რამდენი ბოლო ცვლილების დაბრუნება იქნება შესაძლებელი.
 	Set Instrument	ინსტრუმენტის დაყენება
 	Set Instrument Parameter	ინსტრუმენტის პარამეტრის დაყენება
 	Set Pan	პანორამის დაყენება
@@ -1827,6 +1840,7 @@
 	Show Target Playlists after Sending a Clip Selection	სამიზნე პლეილისტების ჩვენება მონიშნული კლიპების გაგზავნის შემდეგ
 	Show Track Gain Reduction Meter	ტრეკის გაძლიერების შემცირების ინდიკატორის ჩვენება
 	Show track names	ტრეკების სახელების ჩვენება
+	Show unavailable settings	მიუწვდომელი პარამეტრების ჩვენება
 	Show volume automation	ხმის დონის ავტომატიზაციის ჩვენება
 	SHUFFLE	ძვრა
 @msg	Shuffle is locked	ძვრა ჩაკეტილია
@@ -1931,6 +1945,7 @@
 	Suppress Automation Write-To Warnings	ავტომატიზაციის მონაკვეთზე ჩაწერის გაფრთხილებების ჩახშობა
 	Suppress Name Dialog when Creating New Playlists	სახელის დიალოგის ჩახშობა ახალი პლეილისტების შექმნისას
 	Surround pan: drag the puck · double-click: front centre · Alt-drag: divergence	სარაუნდ პანორამა: გადაათრიეთ წერტილი · ორმაგი დაწკაპუნება: წინა ცენტრი · Alt+გადათრევა: დივერგენცია
+	Suspend All Groups	ყველა ჯგუფის შეჩერება
 	Sustain	შენარჩუნება
 	Swing %	სვინგი %
 	Sync Point	სინქრონიზაციის წერტილი
@@ -1942,6 +1957,8 @@
 	Tab to Transient	Tab ტრანზიენტზე
 	Table	ცხრილი
 	Tagged Loop Files Only	მხოლოდ ტეგიანი ლუპის ფაილები
+	Tap	დაკაკუნება
+	Tap Tempo	ტემპის დაკაკუნება
 	Target Playlist	სამიზნე პლეილისტი
 	Task Manager	ამოცანების მენეჯერი
 	TCE Edit to Timeline Selection	TCE: რედაქტირების მონიშნულის დროის ხაზის მონიშნულზე მორგება
@@ -2203,6 +2220,7 @@
 	volume	ხმის დონე
 	VST3	VST3
 	VU	VU
+	waiting for the first device callback	მოწყობილობის პირველი გამოძახების მოლოდინი
 	Warnings & Dialogs	გაფრთხილებები და დიალოგები
 	Waveform	ტალღის ფორმა
 	waveform	ტალღის ფორმა
@@ -2254,6 +2272,7 @@
 	{names} and {n} more	{names} და კიდევ {n}
 	{name} (not connected)	{name} (მიერთებული არ არის)
 @msg	{name} (video): {why}	{name} (ვიდეო): {why}
+	{name} ({n})	{name} ({n})
 	{name} clip light	{name}: გადატვირთვის ინდიკატორი
 	{name} clip preview	{name}: კლიპების მინიატურა
 	{name} loaded into the sampler	{name} ჩაიტვირთა სემპლერში

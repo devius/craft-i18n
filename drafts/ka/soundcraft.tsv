@@ -160,7 +160,7 @@
 @msg	`{name}` is a hosted plugin; AudioSuite runs built-in plugins only (engine.plugins)
 @msg	`{name}` is not a built-in instrument
 @msg	`{name}` is not a Video track
-@msg	`{name}` is used by {n} clip on the timeline; pass `with_clips: true` to remove them too
+@msg	`{name}` is used by 1 clip on the timeline; pass `with_clips: true` to remove it too
 @msg	`{name}` is used by {n} clips on the timeline; pass `with_clips: true` to remove them too
 @msg	`{path}` has no track named `{n}`
 @msg	`{plugin}` has no parameter `{k}`
@@ -253,6 +253,8 @@
 @msg	audio files go on audio tracks
 @msg	audio has no channels for clip `{name}`
 	Audio input: {what} {then}
+	Audio load: not measured ({why})
+	Audio load: {} of {:.1} ms
 	audio on
 	Audio output: {cause} {then}
 @msg	audio path escapes the group folder: {path}
@@ -392,6 +394,7 @@
 	Check the audio device, then use Reconnect audio device in Setup › Playback Engine.
 	Check the disk, then record again.
 	Checks loaded media only, not files on disk, signal levels, plugins or routing.
+	Choose the starting level for new sends in the Mix window.
 	Chord Symbols
 	Chords
 	Chorus
@@ -410,6 +413,7 @@
 	Click
 	Click a take (or the selection) to promote it to the main playlist
 	Click keys to step-enter notes into the selected MIDI clip at the insertion point.
+	Click on the beat to set the tempo
 	Click to add a MIDI clip to {name} at the insertion point.
 	Click to change or remove the send
 	Click/Countoff...
@@ -725,6 +729,7 @@
 	Fine
 	Fine Tune
 	Finish or cancel the bounce first
+	Finnish
 	First clip: {}
 	First Invite Shares All Tracks
 	Fit To
@@ -774,6 +779,8 @@
 	Group for {}
 	Group...
 	GROUPS
+	Groups resumed
+	Groups suspended
 	Half-Speed Playback
 	Halve Edit
 	Hardware...
@@ -888,6 +895,7 @@
 	Latch Fast Forward and Rewind
 	Latch Switch Controls in Touch Mode
 	Latch Until Next Event
+	Late callbacks (dropouts): {} · worst {}
 	Layered Editing
 	LCR
 	LCRS
@@ -1134,6 +1142,7 @@
 	New Tracks…
 	New Tracks… ({})
 	New...
+	no audio device
 	no audio engine
 @msg	no audio file with id {id}
 	no audio input device
@@ -1170,6 +1179,7 @@
 @msg	no output `{name}`
 	No parameters.
 @msg	no path yet: pass `path` (Save As)
+	no playback engine running
 	no previous selection to restore
 	No Recent Sessions
 	No sample
@@ -1202,6 +1212,7 @@
 @msg	not a take SoundCraft recorded
 	Not available yet.
 @msg	not in a folder SoundCraft records into
+	not measured in the browser
 	not opened: the path is not valid
 	Notation view of the MIDI clip; edit notes in the MIDI Editor or Event List.
 	Note
@@ -1279,6 +1290,7 @@
 	Peak / Clip
 	Peak dB
 	Peak Hold
+	peak {}
 	Pencil Resolution for Controller Data
 	Peripherals...
 	Personalize the Experience
@@ -1517,7 +1529,7 @@
 @msg	select a MIDI or instrument track
 @msg	select a range on the timeline
 @msg	select a range to analyse
-@msg	select a VCA master
+@msg	select an active VCA master
 @msg	select an audio clip
 	Select an audio clip.
 @msg	select an audio track to generate on
@@ -1586,6 +1598,7 @@
 	Session...
 	Set Clip Effects
 	Set Edit Selection
+	Set how many recent edits can be undone.
 	Set Instrument
 	Set Instrument Parameter
 	Set Pan
@@ -1621,6 +1634,7 @@
 	Show Target Playlists after Sending a Clip Selection
 	Show Track Gain Reduction Meter
 	Show track names
+	Show unavailable settings
 	Show volume automation
 	SHUFFLE
 @msg	Shuffle is locked
@@ -1717,6 +1731,7 @@
 	Suppress Automation Write-To Warnings
 	Suppress Name Dialog when Creating New Playlists
 	Surround pan: drag the puck · double-click: front centre · Alt-drag: divergence
+	Suspend All Groups
 	Sustain
 	Swing %
 	Sync Point
@@ -1725,6 +1740,8 @@
 	Tab Respects Breakpoints in Automation Lanes
 	Tab to Transient
 	Tagged Loop Files Only
+	Tap
+	Tap Tempo
 	Target Playlist
 	Task Manager
 	TCE Edit to Timeline Selection
@@ -1964,6 +1981,7 @@
 	volume
 	VST3
 	VU
+	waiting for the first device callback
 	Warnings & Dialogs
 	Waveform
 	waveform
@@ -2005,6 +2023,7 @@
 	{names} and {n} more
 	{name} (not connected)
 @msg	{name} (video): {why}
+	{name} ({n})
 	{name} clip light
 	{name} clip preview
 	{name} loaded into the sampler
