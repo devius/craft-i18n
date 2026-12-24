@@ -2982,7 +2982,7 @@ certificate	Public key	საჯარო გასაღები
 	Reading options…	კითხვის პარამეტრები…
 	Reading page {page}…	იკითხება გვერდი {page}…
 	Reading Preferences	კითხვის პარამეტრები
-	Reading preferences…	პარამეტრების წაკითხვა…
+	Reading preferences…	კითხვის პარამეტრები…
 	Reading the printer's settings…	პრინტერის პარამეტრების წაკითხვა…
 	Reading the raw document…	იკითხება raw დოკუმენტი…
 	Reading theme	კითხვის თემა
@@ -4289,7 +4289,7 @@ calendar weekday	Th	ხუთ
 	This is the last PDF in its folder	ეს თავის საქაღალდეში ბოლო PDF-ია
 	This is the last try before the token's PIN locks. A wrong PIN here may lock it permanently.	ეს ბოლო ცდაა, სანამ ტოკენის PIN ჩაიკეტება. არასწორმა PIN-მა აქ შეიძლება ის სამუდამოდ ჩაკეტოს.
 	This key is used for “{what}” and can't be changed.	ეს კლავიში „{what}“-ისთვის გამოიყენება და მისი შეცვლა შეუძლებელია.
-	This key moves around the interface on its own. Add Ctrl to use it.	ეს კლავიში ინტერფეისში თავისთავად გადაადგილდება. გამოსაყენებლად დაამატეთ Ctrl.
+	This key moves around the interface on its own. Add Ctrl to use it.	ეს კლავიში თავისთავად ინტერფეისში გადასაადგილებლად გამოიყენება. გამოსაყენებლად დაამატეთ Ctrl.
 	This large file is being read from disk to save memory, so it can't be edited, filled in or signed yet.	ეს დიდი ფაილი მეხსიერების დასაზოგად დისკიდან იკითხება, ამიტომ მისი რედაქტირება, შევსება ან ხელმოწერა ჯერ შეუძლებელია.
 	This machine: {ram} GB RAM, {disk} GB free	ეს კომპიუტერი: {ram} GB RAM, {disk} GB თავისუფალი
 	This measurement needs at least {n} points.	ამ გაზომვას მინიმუმ {n} წერტილი სჭირდება.
@@ -5119,7 +5119,7 @@ document scrollbar width	Wide	ფართო
 	A run numbers at most {n} files.	ერთ ჯერზე მაქსიმუმ {n} ფაილი დაინომრება.
 	A string is longer than 32767 bytes	სტრიქონი (string) 32767 ბაიტზე გრძელია
 	An integer is outside the 32-bit range	მთელი რიცხვი 32-ბიტიანი დიაპაზონის გარეთაა
-	an older header and footer (replaced with all others on those pages)	უფრო ძველი კოლონტიტული (ანაცვლებს ამ გვერდების ყველა სხვას)
+	an older header and footer (replaced with all others on those pages)	უფრო ძველი კოლონტიტული (ჩანაცვლდება ამ გვერდების ყველა სხვა კოლონტიტულთან ერთად)
 	Edit attachment description	დანართის აღწერის რედაქტირება
 	locked field	ჩაკეტილი ველი
 	Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}	მეტამონაცემების ნაკადი {object} სახელთა სივრცეს {namespace} წერს პრეფიქსით {written} და არა {prefix}
