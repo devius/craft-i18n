@@ -97,6 +97,8 @@
 	Counting many smart albums is faster	მრავალი სმარტ-ალბომის დათვლა უფრო სწრაფია
 	Create a new library	ახალი ბიბლიოთეკის შექმნა
 	Create Library and Import	ბიბლიოთეკის შექმნა და იმპორტი
+	Crop Mask	ჩამოჭრის ნიღაბი
+	Crop Mask Opacity	ჩამოჭრის ნიღბის გაუმჭვირვალობა
 	Cull a shoot	გადაარჩიეთ გადაღებული კადრები
 	Date templates take the month by name: `%B` gives January, `%b` gives Jan. Import ▸ Folders ▸ Custom template…	თარიღის შაბლონები თვეს სახელით იღებს: `%B` იძლევა January-ს, `%b` — Jan-ს. იმპორტი → საქაღალდეები → მორგებული შაბლონი…
 	default	ნაგულისხმევი
@@ -116,6 +118,7 @@
 	Each photo moves and zooms slowly while it is up, on a path of its own. Exports show the photos still.	ეკრანზე ყოფნისას თითოეული ფოტო ნელა მოძრაობს და მასშტაბს იცვლის, თავისი ტრაექტორიით. ექსპორტში ფოტოები უძრავია.
 	Edit Capture Time leaves a capture time it can't read as it was	გადაღების დროის რედაქტირება წაუკითხავ გადაღების დროს ისე ტოვებს, როგორც იყო
 	Enable Filters	ფილტრების ჩართვა
+	Enter a positive pixel limit, or -1 for no limit.	შეიყვანეთ პიქსელების დადებითი ზღვარი, ან -1 ზღვრის მოსახსნელად.
 	Expand column	სვეტის გაშლა
 	Expand Panels	პანელების გაშლა
 	Export	ექსპორტირება
@@ -207,6 +210,7 @@
 	LightCraft window the labels and the Close button of General ended up off screen.	LightCraft-ის ფანჯარაში „ზოგადის“ წარწერები და დახურვის ღილაკი ეკრანს მიღმა რჩებოდა.
 	LightCraft window, where the page has too little room to scroll by itself, the tabs and the page scroll together), a	LightCraft-ის ფანჯარაში, სადაც გვერდს თავისით გადასახვევად ცოტა ადგილი აქვს, ჩანართები და გვერდი ერთად გადაიხვევა),
 	LightCraft {version} is currently the newest version available.	LightCraft {version} ამჟამად უახლესი ხელმისაწვდომი ვერსიაა.
+	Limits apply to whole-frame previews. Zoomed detail stays sharp; exports and 1:1 preview builds keep their own sizes.	ზღვრები ვრცელდება სრული კადრის წინასწარ ხედებზე. გადიდებული დეტალები მკვეთრი რჩება; ექსპორტი და 1:1 წინასწარი ხედების შექმნა საკუთარ ზომებს ინარჩუნებს.
 	List** does the same. Only the entry goes: the library and its photos stay where they are. Agents use	ამოშლა** კი იგივეს აკეთებს. მხოლოდ ჩანაწერი ქრება: ბიბლიოთეკა და მისი ფოტოები თავის ადგილზე რჩება. აგენტები იყენებენ
 	Lock Aspect Ratio	თანაფარდობის ჩაკეტვა
 	Look Up Lens Profiles Again	ობიექტივის პროფილების ხელახლა მოძიება
@@ -248,6 +252,7 @@
 	No named people yet. Name the faces below to start.	სახელიანი ადამიანები ჯერ არ არის. დასაწყებად ქვემოთ სახეებს სახელები მიეცით.
 	No people yet	ადამიანები ჯერ არ არის
 	No person by that name	ამ სახელით ადამიანი არ მოიძებნა
+	No pixel limit	პიქსელების ზღვრის გარეშე
 	No recent libraries. Open one from a folder, or make a new one.	ბოლოს გახსნილი ბიბლიოთეკები არ არის. გახსენით ერთ-ერთი საქაღალდიდან ან შექმენით ახალი.
 	No unnamed faces. Faces found in your photos appear here until you name them.	უსახელო სახეები არ არის. თქვენს ფოტოებზე ნაპოვნი სახეები აქ ჩანს, სანამ მათ სახელს არ მიცემთ.
 	Not answering yet: the drive may be asleep or offline	ჯერ არ პასუხობს: დისკი შეიძლება ძილის რეჟიმშია ან გათიშულია
@@ -279,6 +284,7 @@
 	Paint what should be blurred	გადაუსვით ფუნჯი იმას, რაც უნდა გაბუნდოვნდეს
 	Paint what should stay sharp	გადაუსვით ფუნჯი იმას, რაც მკვეთრი უნდა დარჩეს
 	Panel, and Compare Before and After is Before/After Side by Side, next to Split and Top/Bottom.	პანელი, „მანამდე და შემდეგ შედარება“ კი არის „მანამდე/შემდეგ გვერდიგვერდ“, „გაყოფილისა“ და „ზემოთ/ქვემოთ“-ის გვერდით.
+	Percentage of the photo's long edge. The smaller limit wins; -1 means no pixel limit. 0% keeps a minimum preview. Smaller previews are faster.	ფოტოს გრძელი გვერდის პროცენტი. გამოიყენება უფრო მცირე ზღვარი; -1 ნიშნავს პიქსელების ზღვრის გარეშე. 0%-ზე რჩება მინიმალური წინასწარი ხედი. მცირე წინასწარი ხედები უფრო სწრაფია.
 	photo after it: no photo is skipped.	მის შემდეგ ფოტოზე: არცერთი ფოტო არ გამოტოვდება.
 	Photo Grid and Square Grid now show the grid-cycle shortcut (G by default) in the View menu. The hints follow	ფოტოების ბადე და კვადრატული ბადე ახლა ხედის მენიუში ბადეების მონაცვლეობის მალსახმობს აჩვენებს (ნაგულისხმევად G). მინიშნებები მიჰყვება
 	Photo → Assisted Culling… groups look-alike shots into bursts. They show here to put right by hand.	ფოტო → დამხმარე გადარჩევა… მსგავს კადრებს სერიებად აჯგუფებს. ისინი აქ ჩანს, რომ ხელით გაასწოროთ.
@@ -288,6 +294,7 @@
 	Photos and folders dropped on the window now open the same import review as File ▸ Import, so you pick add, copy or	ფანჯარაში ჩაგდებული ფოტოები და საქაღალდეები ახლა იმავე იმპორტის გადახედვას ხსნის, რასაც ფაილი → იმპორტი, ასე რომ, ირჩევთ დამატებას, კოპირებას ან
 	Photos dropped on the window while the list (or the window of a library that couldn't open) is up wait for the	ფოტოები, რომლებიც ფანჯარაში ჩააგდეთ, სანამ სია (ან ბიბლიოთეკის ფანჯარა, რომელიც ვერ გაიხსნა) ჩანს, ელოდება
 	Photos whose capture time can't be read were left as they were	ფოტოები, რომელთა გადაღების დროის წაკითხვა ვერ მოხერხდა, ისე დარჩა, როგორც იყო
+	Pixel limit	პიქსელების ზღვარი
 	Prepare photos in the background	ფოტოების ფონურ რეჟიმში მომზადება
 	Preview cache	წინასწარი ხედების ქეში
 	preview that made Settings much wider on that tab. The preview stays above the page while it scrolls, so pointing	სვეტისა, რომელიც ამ ჩანართზე პარამეტრებს ბევრად აფართოებდა. გადახედვა გვერდის ზემოთ რჩება გადახვევისას, ამიტომ

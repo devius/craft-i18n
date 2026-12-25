@@ -78,6 +78,8 @@
 	Counting many smart albums is faster
 	Create a new library
 	Create Library and Import
+	Crop Mask
+	Crop Mask Opacity
 	Date templates take the month by name: `%B` gives January, `%b` gives Jan. Import ▸ Folders ▸ Custom template…
 	default
 	Delete Imported Camera Profile
@@ -96,6 +98,7 @@
 	Each photo moves and zooms slowly while it is up, on a path of its own. Exports show the photos still.
 	Edit Capture Time leaves a capture time it can't read as it was
 	Enable Filters
+	Enter a positive pixel limit, or -1 for no limit.
 	Expand column
 	Expand Panels
 	Export Effect Presets
@@ -181,6 +184,7 @@
 	LightCraft window the labels and the Close button of General ended up off screen.
 	LightCraft window, where the page has too little room to scroll by itself, the tabs and the page scroll together), a
 	LightCraft {version} is currently the newest version available.
+	Limits apply to whole-frame previews. Zoomed detail stays sharp; exports and 1:1 preview builds keep their own sizes.
 	List** does the same. Only the entry goes: the library and its photos stay where they are. Agents use
 	Lock Aspect Ratio
 	Look Up Lens Profiles Again
@@ -220,6 +224,7 @@
 	No named people yet. Name the faces below to start.
 	No people yet
 	No person by that name
+	No pixel limit
 	No recent libraries. Open one from a folder, or make a new one.
 	No unnamed faces. Faces found in your photos appear here until you name them.
 	Not answering yet: the drive may be asleep or offline
@@ -246,6 +251,7 @@
 	Paint what should be blurred
 	Paint what should stay sharp
 	Panel, and Compare Before and After is Before/After Side by Side, next to Split and Top/Bottom.
+	Percentage of the photo's long edge. The smaller limit wins; -1 means no pixel limit. 0% keeps a minimum preview. Smaller previews are faster.
 	photo after it: no photo is skipped.
 	Photo Grid and Square Grid now show the grid-cycle shortcut (G by default) in the View menu. The hints follow
 	Photo → Assisted Culling… groups look-alike shots into bursts. They show here to put right by hand.
@@ -255,6 +261,7 @@
 	Photos and folders dropped on the window now open the same import review as File ▸ Import, so you pick add, copy or
 	Photos dropped on the window while the list (or the window of a library that couldn't open) is up wait for the
 	Photos whose capture time can't be read were left as they were
+	Pixel limit
 	Prepare photos in the background
 	Preview cache
 	preview that made Settings much wider on that tab. The preview stays above the page while it scrolls, so pointing
