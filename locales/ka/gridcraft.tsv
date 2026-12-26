@@ -1063,7 +1063,7 @@ Options	Save	შენახვა
 	Scenario Manager…	სცენარების მართვა…
 	Scientific	სამეცნიერო
 	Scope	მოქმედების არე
-	Scope (Workbook or sheet name):	მოქმედების არე (სამუშაო წიგნი ან ფურცლის სახელი):
+	Scope (Workbook or sheet name):	მოქმედების არე (Workbook ან ფურცლის სახელი):
 	ScreenTip:	მინიშნება:
 	Search	ძიება
 	Search and run any command	ნებისმიერი ბრძანების ძიება და გაშვება
@@ -1071,7 +1071,7 @@ Options	Save	შენახვა
 	Search commands	ბრძანებების ძიება
 	Search commands (⌘⇧Space)	ბრძანებების ძიება (⌘⇧Space)
 	Search:	ძიება:
-	Seasonality (auto, 0 for none, or a season length):	სეზონურობა (ავტომატური, 0: გარეშე, ან სეზონის სიგრძე):
+	Seasonality (auto, 0 for none, or a season length):	სეზონურობა (auto, 0: გარეშე, ან სეზონის სიგრძე):
 	Select	მონიშვნა
 	Select a chart first.	ჯერ აირჩიეთ დიაგრამა.
 	Select a printer	აირჩიეთ პრინტერი
@@ -1274,7 +1274,7 @@ new workbook	Sheet	ფურცელი
 	Two-sided: short edge	ორმხრივი: მოკლე გვერდი
 	Type	ტიპი
 	Type (custom format code):	ტიპი (საკუთარი ფორმატის კოდი):
-	Type a command, e.g. freeze, chart, bold…	აკრიფეთ ბრძანება, მაგ. დაფიქსირება, დიაგრამა, მუქი…
+	Type a command, e.g. freeze, chart, bold…	აკრიფეთ ბრძანება, მაგ. freeze, chart, bold…
 	Type to filter…	აკრიფეთ გასაფილტრად…
 	Undefined control sequence: {name}	განუსაზღვრელი ბრძანება: {name}
 	Underline	ხაზგასმული
