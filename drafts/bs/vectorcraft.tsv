@@ -3,6 +3,7 @@
 	Add a source
 	Added. It downloads once downloads are allowed.
 	All categories
+	All Scripts
 	All sources
 	Allow downloads to update
 	Allow font downloads
@@ -37,10 +38,12 @@
 	From each font's source, only when you install or preview a font.
 	Handwriting
 	Index address
+	Install
 	Install for All Apps
 	Install for Craft Apps Only
 	Install {family}
 	Install {style}
+	Installed
 	Installed from {source}
 	Installed on this system
 	Installing
@@ -73,6 +76,7 @@
 	Remove…
 	Removing
 	Retry
+	Sample
 	Sample Text
 	Sans serif
 	Script

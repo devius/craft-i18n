@@ -266,7 +266,7 @@ swatch	[Registration]	[レジストレーション]
 	All	すべてを選択
 	All Artwork Above	前面のすべてのアートワーク
 	All categories	すべてのカテゴリー
-	All colours are within the CMYK gamut	すべてのカラーが CMYK の色域内です
+@msg	All colors are within the CMYK gamut	すべてのカラーが CMYK の色域内です
 	All in One Folder	すべて 1 つのフォルダーに
 	All on Active Artboard	作業アートボードのすべてを選択
 	All on Same Layers	同じレイヤー上のすべて
@@ -638,7 +638,7 @@ swatch	Chocolate	チョコレート
 @msg	closing needs three anchors	閉じるには 3 つのアンカーポイントが必要です
 	Clumped	集合
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK カラーは元の値のままプリントされます。オフにすると、カラー設定も経由します。
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK カラーは元の値のままプリントされます。オフにすると、カラー設定も経由します。
 swatch	Coffee	コーヒー
 	Collapse Panels to Icons	パネルをアイコンに折りたたむ
 	Collapse to Icons	アイコンに折りたたむ
@@ -702,7 +702,7 @@ swatch	Coffee	コーヒー
 	Compiled script: ask its author for the .jsx file	コンパイル済みスクリプト：作成者に .jsx ファイルを依頼してください
 	Complement	補色
 	Complexity:	複雑さ:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	コンポジットカラーはこのプロファイルに変換されます。CMYK プロファイルの場合は、分版にも使用されます。
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	コンポジットカラーはこのプロファイルに変換されます。CMYK プロファイルの場合は、分版にも使用されます。
 	Compound Path	複合パス
 @msg	compound paths can only contain paths	複合パスに含められるのはパスだけです
 	Compress (RLE)	圧縮 (RLE)
@@ -1384,12 +1384,17 @@ file-filter	Flattener presets	分割・統合プリセット
 	Font sources	フォントソース
 	Font store	フォントストア
 	Font Style:	フォントスタイル:
+@id	fontPicker.classScript	スクリプト
+@id	fontPicker.formatVariable	バリアブル
 	Fonts in Document	ドキュメント内のフォント
 	Fonts in Document: {count}	ドキュメントのフォント：{count}
 	fonts not copied: {fonts}	コピーされなかったフォント：{fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	インストールしていないフォントは、プレビューするとサンプルが表示されます。許可するまで何もダウンロードされません。
 	Fonts whose licence doesn't allow embedding are not copied.	埋め込みが許可されていないライセンスのフォントはコピーされません。
-	Fonts you install from Browse go here, for every Craft app.	「参照」からインストールしたフォントがここに表示され、すべての Craft アプリで使えます。
+	Fonts you install from Browse go here, for every Craft app.	「探す」からインストールしたフォントがここに表示され、すべての Craft アプリで使えます。
+@id	fontsBrowse.tabBrowse	探す
+@id	fontsBrowse.variable	バリアブル
+@id	fontsPanel.display	ディスプレイ
 	For Fractions:	端数の処理:
 	Force	強制
 	Forced Line Break	強制改行
@@ -1565,7 +1570,7 @@ effect	Horizontal	水平
 	Horizontal Plane	水平面
 	Horizontal Scale %	水平比率 %
 	Horizontal:	水平方向:
-	How colours outside the press's gamut are separated.	印刷機の色域外のカラーの分版方法です。
+	How colors outside the press's gamut are separated.	印刷機の色域外のカラーの分版方法です。
 	Hyphen Limit:	連続ハイフンの上限:
 	Hyphenate	ハイフネーション
 	Hyphenate Capitalized Words	大文字で始まる単語をハイフネーション
@@ -1648,10 +1653,12 @@ swatch	Indigo	インディゴ
 	Insert Special Character	特殊文字を挿入
 	Insert Whitespace Character	空白文字を挿入
 	Inspect Object	オブジェクトを調査
+	Install	インストール
 	Install for All Apps	すべてのアプリ用にインストール
 	Install for Craft Apps Only	Craft アプリ専用にインストール
 	Install {family}	{family} をインストール
 	Install {style}	{style} をインストール
+	Installed	インストール済み
 	Installed from {source}	{source} からインストール済み
 	Installed on this system	このシステムにインストール済み
 @msg	Installed plug-in {_1}	プラグイン {_1} をインストールしました
@@ -2987,6 +2994,7 @@ swatch	Rust	ラスト
 	Same file	同じファイル
 	Same item as a later row	後の行と同じ項目
 	Same size	同じサイズ
+	Sample	サンプル
 	Sample Color	カラーをサンプリング
 	Sample Color from Screen	画面からカラーをサンプル
 	Sample Text	サンプルテキスト

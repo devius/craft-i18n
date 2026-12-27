@@ -302,7 +302,7 @@
 	All Affected Objects	Tous les objets concernés
 	All Artwork Above	Toute l’illustration au-dessus
 	All categories	Toutes les catégories
-	All colours are within the CMYK gamut	Toutes les couleurs sont dans la gamme CMJN
+@msg	All colors are within the CMYK gamut	Toutes les couleurs sont dans la gamme CMJN
 	All in One Folder	Tout dans un dossier
 	All on Active Artboard	Tout sur le plan de travail actif
 	All on Same Layers	Tout sur les mêmes calques
@@ -691,7 +691,7 @@ axis	Both	Les deux
 @msg	closing needs three anchors	la fermeture nécessite trois points d’ancrage
 	Clumped	Agglutiné
 	CMYK	CMJN
-	CMYK colours print with their own values; off, they go through the colour settings too.	Les couleurs CMJN s’impriment avec leurs propres valeurs ; si l’option est désactivée, elles passent aussi par les paramètres de couleur.
+	CMYK colors print with their own values; off, they go through the color settings too.	Les couleurs CMJN s’impriment avec leurs propres valeurs ; si l’option est désactivée, elles passent aussi par les paramètres de couleur.
 	CMYK Equivalents	Équivalents CMJN
 	CMYK profile in effect	Profil CMJN en vigueur
 	Collapse Panels to Icons	Réduire les panneaux en icônes
@@ -761,7 +761,7 @@ axis	Both	Les deux
 	Complementary 2	Complémentaire 2
 	Complete	Complet
 	Complexity:	Complexité :
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Les couleurs composites sont converties vers ce profil ; les séparations l’utilisent lorsqu’il s’agit d’un profil CMJN.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Les couleurs composites sont converties vers ce profil ; les séparations l’utilisent lorsqu’il s’agit d’un profil CMJN.
 	Compound	Composée
 	Compound 2	Composée 2
 	Compound Path	Tracé transparent
@@ -1473,12 +1473,15 @@ file-filter	Flattener presets	Paramètres prédéfinis d’aplatissement
 	Font store	Magasin de polices
 	Font Style:	Style de police :
 	Font:	Police :
+@id	fontPicker.classScript	Scripte
 	Fonts in Document	Polices du document
 	Fonts in Document: {count}	Polices du document : {count}
 	fonts not copied: {fonts}	polices non copiées : {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Les polices qui ne sont pas installées affichent un exemple dès que vous en demandez l’aperçu. Rien n’est téléchargé tant que vous ne l’autorisez pas.
 	Fonts whose licence doesn't allow embedding are not copied.	Les polices dont la licence n’autorise pas l’incorporation ne sont pas copiées.
 	Fonts you install from Browse go here, for every Craft app.	Les polices que vous installez depuis Parcourir arrivent ici, pour toutes les apps Craft.
+@id	fontsBrowse.tabInstalled	Installées
+@id	fontsPanel.display	Titrage
 	For Fractions:	Pour les fractions :
 	Force	Forcer
 	Forced Line Break	Saut de ligne forcé
@@ -1680,7 +1683,7 @@ effect	Horizontal	Horizontal
 	Horizontal Plane	Plan horizontal
 	Horizontal Scale %	% de mise à l’échelle horizontale
 	Horizontal:	Horizontal :
-	How colours outside the press's gamut are separated.	Comment séparer les couleurs hors de la gamme de la presse.
+	How colors outside the press's gamut are separated.	Comment séparer les couleurs hors de la gamme de la presse.
 	HTML and Images	HTML et images
 	Hyphen Limit:	Limite de tirets :
 	Hyphenate	Césure
@@ -1768,10 +1771,12 @@ effect	Horizontal	Horizontal
 	Insert Whitespace Character	Insérer une espace
 	Inserting, deleting and rotating pages	Insertion, suppression et rotation de pages
 	Inspect Object	Inspecter l’objet
+	Install	Installer
 	Install for All Apps	Installer pour toutes les apps
 	Install for Craft Apps Only	Installer pour les apps Craft uniquement
 	Install {family}	Installer {family}
 	Install {style}	Installer {style}
+	Installed	Installée
 	Installed from {source}	Installée depuis {source}
 	Installed on this system	Installée sur ce système
 @msg	Installed plug-in {_1}	Module externe {_1} installé
@@ -3187,6 +3192,7 @@ diagnostics	render	rendu
 	Same file	Même fichier
 	Same item as a later row	Même élément qu’une ligne suivante
 	Same size	Même taille
+	Sample	Exemple
 	Sample Color	Prélever la couleur
 	Sample Color from Screen	Prélever une couleur à l’écran
 	Sample Text	Texte d’exemple

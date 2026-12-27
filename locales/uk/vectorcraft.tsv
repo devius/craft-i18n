@@ -262,7 +262,7 @@
 	Alignment Guides	Напрямні вирівнювання
 	All Artwork Above	Весь малюнок вище
 	All categories	Усі категорії
-	All colours are within the CMYK gamut	Усі кольори входять у колірне охоплення CMYK
+@msg	All colors are within the CMYK gamut	Усі кольори входять у колірне охоплення CMYK
 	All in One Folder	Усе в одну теку
 	All on Active Artboard	Все на активній монтажній області
 	All on Same Layers	Все на тих же шарах
@@ -624,7 +624,7 @@ axis	Both	Обидві
 @msg	closing needs three anchors	для замикання потрібні три опорні точки
 	Clumped	Грудки
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	Кольори CMYK друкуються зі своїми значеннями; якщо вимкнено, вони також проходять через налаштування кольору.
+	CMYK colors print with their own values; off, they go through the color settings too.	Кольори CMYK друкуються зі своїми значеннями; якщо вимкнено, вони також проходять через налаштування кольору.
 	Collapse Panels to Icons	Згорнути панелі до піктограм
 	Collapse to Icons	Згорнути до піктограм
 	Collect for Export	Зібрати для експорту
@@ -685,7 +685,7 @@ axis	Both	Обидві
 	Compiled script: ask its author for the .jsx file	Скомпільований сценарій: попросіть в автора файл .jsx
 	Complement	Додатковий
 	Complexity:	Складність:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Складові кольори перетворюються за цим профілем; кольороподіл також виконується за ним, якщо це профіль CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Складові кольори перетворюються за цим профілем; кольороподіл також виконується за ним, якщо це профіль CMYK.
 	Compound Path	Складений контур
 @msg	compound paths can only contain paths	складені контури можуть містити лише контури
 	Compress (RLE)	Стиснути (RLE)
@@ -1367,12 +1367,17 @@ file-filter	Flattener presets	Набори зведення
 	Font sources	Джерела шрифтів
 	Font store	Сховище шрифтів
 	Font Style:	Накреслення:
+@id	fontPicker.classScript	Каліграфічні
+@id	fontPicker.formatVariable	Варіативний
 	Fonts in Document	Шрифти у документі
 	Fonts in Document: {count}	Шрифти у документі: {count}
 	fonts not copied: {fonts}	шрифти не скопійовано: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Зразок невстановленого шрифту з’явиться, коли ви відкриєте його перегляд. Доки ви не дасте дозволу, нічого не завантажується.
 	Fonts whose licence doesn't allow embedding are not copied.	Шрифти, ліцензія яких не допускає використання, не копіюються.
 	Fonts you install from Browse go here, for every Craft app.	Тут з’являються шрифти, які ви встановлюєте на вкладці «Огляд», для всіх програм Craft.
+@id	fontsBrowse.tabInstalled	Встановлені
+@id	fontsBrowse.variable	Варіативний
+@id	fontsPanel.display	Акцидентні
 	For Fractions:	Для дробових частин:
 	Force	Примусово
 	Forced Line Break	Примусовий розрив рядка
@@ -1544,7 +1549,7 @@ axis	Horizontal	Горизонтальна
 	Horizontal Plane	Горизонтальна площина
 	Horizontal Scale %	Масштаб по горизонталі, %
 	Horizontal:	По горизонталі:
-	How colours outside the press's gamut are separated.	Як розділяються кольори поза кольорового охоплення друкарської машини.
+	How colors outside the press's gamut are separated.	Як розділяються кольори поза кольорового охоплення друкарської машини.
 	Hyphen Limit:	Межа переносів:
 	Hyphenate	Розставляти переноси
 	Hyphenate Capitalized Words	Переносити слова з великої літери
@@ -1627,10 +1632,12 @@ axis	Horizontal	Горизонтальна
 	Insert Special Character	Вставити спеціальний символ
 	Insert Whitespace Character	Вставити символ пропуску
 	Inspect Object	Перевірити об’єкт
+	Install	Встановити
 	Install for All Apps	Встановити для всіх програм
 	Install for Craft Apps Only	Встановити лише для програм Craft
 	Install {family}	Встановити {family}
 	Install {style}	Встановити {style}
+	Installed	Встановлено
 	Installed from {source}	Встановлено з джерела {source}
 	Installed on this system	Встановлено в цій системі
 @msg	Installed plug-in {_1}	Встановлено модуль {_1}
@@ -2974,6 +2981,7 @@ diagnostics	render	відмальовування
 	Same file	Той самий файл
 	Same item as a later row	Той самий елемент, що й у рядку нижче
 	Same size	Той самий розмір
+	Sample	Зразок
 	Sample Color	Взяти зразок кольору
 	Sample Color from Screen	Взяти колір з екрана
 	Sample Text	Зразок тексту

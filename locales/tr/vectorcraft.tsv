@@ -15,6 +15,7 @@
 	Add a source	Kaynak ekle
 	Added. It downloads once downloads are allowed.	Eklendi. İndirmelere izin verildiğinde indirilecek.
 	All categories	Tüm kategoriler
+	All Scripts	Tüm yazı sistemleri
 	All sources	Tüm kaynaklar
 	Allow downloads to update	Güncellemek için indirmelere izin verin
 	Allow font downloads	Yazı tipi indirmelerine izin ver
@@ -44,15 +45,19 @@
 	Font previews are unavailable	Yazı tipi önizlemeleri kullanılamıyor
 	Font sources	Yazı tipi kaynakları
 	Font store	Yazı tipi deposu
+@id	fontPicker.classScript	Kaligrafik
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Yüklü olmayan yazı tipleri, önizlediğinizde bir örnek gösterir. Siz izin verene kadar hiçbir şey indirilmez.
 	Fonts you install from Browse go here, for every Craft app.	Göz at sekmesinden yüklediğiniz yazı tipleri, tüm Craft uygulamalarında kullanılmak üzere buraya gelir.
+@id	fontsPanel.display	Başlık yazısı
 	From each font's source, only when you install or preview a font.	Her yazı tipinin kendi kaynağından ve yalnızca bir yazı tipini yüklediğinizde veya önizlediğinizde.
 	Handwriting	El yazısı
 	Index address	Dizin adresi
+	Install	Yükle
 	Install for All Apps	Tüm Uygulamalar İçin Yükle
 	Install for Craft Apps Only	Yalnızca Craft Uygulamaları İçin Yükle
 	Install {family}	{family} yazı tipini yükle
 	Install {style}	{style} stilini yükle
+	Installed	Yüklü
 	Installed from {source}	Yüklendiği kaynak: {source}
 	Installed on this system	Bu sistemde yüklü
 	Installing	Yükleniyor
@@ -85,6 +90,7 @@
 	Remove…	Kaldır…
 	Removing	Kaldırılıyor
 	Retry	Yeniden dene
+	Sample	Örnek
 	Sample Text	Örnek Metin
 	Sans serif	Tırnaksız
 	Script	Yazı sistemi

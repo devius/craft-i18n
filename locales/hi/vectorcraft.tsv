@@ -230,7 +230,7 @@
 	All Affected Objects	सभी प्रभावित ऑब्जेक्ट्स
 	All Artwork Above	ऊपर का सारा आर्टवर्क
 	All categories	सभी श्रेणियाँ
-	All colours are within the CMYK gamut	सभी रंग CMYK गैमट के भीतर हैं
+@msg	All colors are within the CMYK gamut	सभी रंग CMYK गैमट के भीतर हैं
 	All in One Folder	सब एक फ़ोल्डर में
 	All on Active Artboard	सक्रिय आर्टबोर्ड पर सब
 	All on Same Layers	समान लेयर्स पर सब
@@ -460,6 +460,7 @@ axis	Both	दोनों
 	Bristle Density:	ब्रिसल घनत्व:
 	Bristle Length:	ब्रिसल लंबाई:
 	Bristle Thickness:	ब्रिसल मोटाई:
+	Browse	ब्राउज़ करें
 	Browser	ब्राउज़र
 	Brush Affects:	ब्रश इन पर असर करता है:
 	Brush Definition	ब्रश परिभाषा
@@ -601,7 +602,7 @@ axis	Both	दोनों
 	Closing bracket with no opening one	बिना खुले कोष्ठक के बंद कोष्ठक
 @msg	closing needs three anchors	बंद करने के लिए तीन एंकर चाहिए
 	Clumped	गुच्छेदार
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK रंग अपने मानों से प्रिंट होते हैं; बंद होने पर, वे भी रंग सेटिंग्स से होकर जाते हैं।
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK रंग अपने मानों से प्रिंट होते हैं; बंद होने पर, वे भी रंग सेटिंग्स से होकर जाते हैं।
 	CMYK Equivalents	CMYK समकक्ष
 	CMYK profile in effect	प्रभावी CMYK प्रोफ़ाइल
 	Collapse Panels to Icons	पैनल्स को आइकन में समेटें
@@ -669,7 +670,7 @@ axis	Both	दोनों
 	Complementary 2	पूरक 2
 	Complete	संपूर्ण
 	Complexity:	जटिलता:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	कंपोज़िट रंग इसमें बदले जाते हैं; CMYK प्रोफ़ाइल होने पर सेपरेशंस इसी से अलग होते हैं।
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	कंपोज़िट रंग इसमें बदले जाते हैं; CMYK प्रोफ़ाइल होने पर सेपरेशंस इसी से अलग होते हैं।
 	Compound	संयुक्त
 	Compound 2	संयुक्त 2
 	Compound Path	कंपाउंड पाथ
@@ -1371,12 +1372,15 @@ file-filter	Flattener presets	फ़्लैटनर प्रीसेट्�
 	Font sources	फ़ॉन्ट स्रोत
 	Font store	फ़ॉन्ट भंडार
 	Font Style:	फ़ॉन्ट शैली:
+@id	fontPicker.classScript	स्क्रिप्ट
 	Fonts in Document	दस्तावेज़ में फ़ॉन्ट
 	Fonts in Document: {count}	दस्तावेज़ में फ़ॉन्ट: {count}
 	fonts not copied: {fonts}	कॉपी नहीं हुए फ़ॉन्ट: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	जो फ़ॉन्ट इंस्टॉल नहीं हैं, उनका नमूना प्रीव्यू करने के बाद दिखता है। जब तक आप अनुमति न दें, कुछ भी डाउनलोड नहीं होता।
 	Fonts whose licence doesn't allow embedding are not copied.	जिन फ़ॉन्ट का लाइसेंस एम्बेड करने की अनुमति नहीं देता वे कॉपी नहीं होते।
 	Fonts you install from Browse go here, for every Craft app.	जो फ़ॉन्ट आप “ब्राउज़ करें” से इंस्टॉल करते हैं, वे हर Craft ऐप के लिए यहाँ आते हैं।
+@id	fontsBrowse.tabInstalled	इंस्टॉल किए हुए
+@id	fontsPanel.display	शीर्षक के लिए
 	For Fractions:	भिन्नों के लिए:
 	Force	बलपूर्वक
 	Forced Line Break	अनिवार्य पंक्ति विराम
@@ -1570,7 +1574,7 @@ effect	Horizontal	क्षैतिज
 	Horizontal Plane	क्षैतिज प्लेन
 	Horizontal Scale %	क्षैतिज स्केल %
 	Horizontal:	क्षैतिज:
-	How colours outside the press's gamut are separated.	प्रेस के गैमट से बाहर के रंग कैसे अलग होते हैं।
+	How colors outside the press's gamut are separated.	प्रेस के गैमट से बाहर के रंग कैसे अलग होते हैं।
 	HTML and Images	HTML और इमेज
 	Hyphen Limit:	हाइफ़न सीमा:
 	Hyphenate	हाइफ़नेट करें
@@ -1658,10 +1662,12 @@ effect	Horizontal	क्षैतिज
 	Insert Whitespace Character	रिक्त स्थान वर्ण डालें
 	Inserting, deleting and rotating pages	पेज डालना, हटाना और घुमाना
 	Inspect Object	ऑब्जेक्ट जाँचें
+	Install	इंस्टॉल करें
 	Install for All Apps	सभी ऐप के लिए इंस्टॉल करें
 	Install for Craft Apps Only	केवल Craft ऐप के लिए इंस्टॉल करें
 	Install {family}	{family} इंस्टॉल करें
 	Install {style}	{style} इंस्टॉल करें
+	Installed	इंस्टॉल है
 	Installed from {source}	{source} से इंस्टॉल है
 	Installed on this system	इस सिस्टम पर इंस्टॉल है
 @msg	Installed plug-in {_1}	प्लग-इन {_1} इंस्टॉल हुआ
@@ -3045,6 +3051,7 @@ effect	Regular	सामान्य
 	Same file	समान फ़ाइल
 	Same item as a later row	बाद की पंक्ति वाला ही आइटम
 	Same size	समान आकार
+	Sample	नमूना
 	Sample Color	रंग का सैंपल लें
 	Sample Color from Screen	स्क्रीन से रंग का सैंपल लें
 	Sample Text	नमूना टेक्स्ट

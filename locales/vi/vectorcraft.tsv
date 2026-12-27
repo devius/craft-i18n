@@ -265,7 +265,7 @@
 	Alignment Guides	Đường căn chỉnh
 	All Artwork Above	Tất cả tác phẩm phía trên
 	All categories	Tất cả thể loại
-	All colours are within the CMYK gamut	Tất cả màu nằm trong gam CMYK
+@msg	All colors are within the CMYK gamut	Tất cả màu nằm trong gam CMYK
 	All in One Folder	Tất cả trong một thư mục
 	All on Active Artboard	Tất cả trên bảng vẽ hiện hoạt
 	All on Same Layers	Tất cả trên cùng lớp
@@ -622,7 +622,7 @@ axis	Both	Cả hai
 @msg	closing needs three anchors	đóng đường dẫn cần ba điểm neo
 	Clumped	Dạng cụm
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	Màu CMYK in theo giá trị riêng; khi tắt, chúng cũng đi qua cài đặt màu.
+	CMYK colors print with their own values; off, they go through the color settings too.	Màu CMYK in theo giá trị riêng; khi tắt, chúng cũng đi qua cài đặt màu.
 	CMYK Equivalents	Tương đương CMYK
 	CMYK profile in effect	Hồ sơ CMYK đang có hiệu lực
 	Collapse Panels to Icons	Thu gọn bảng thành biểu tượng
@@ -686,7 +686,7 @@ axis	Both	Cả hai
 	Compiled script: ask its author for the .jsx file	Script đã biên dịch: hãy xin tác giả tệp .jsx
 	Complement	Bù màu
 	Complexity:	Độ phức tạp:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Màu tổng hợp được chuyển sang đây; tách màu sẽ tách với nó khi là hồ sơ CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Màu tổng hợp được chuyển sang đây; tách màu sẽ tách với nó khi là hồ sơ CMYK.
 	Compound Path	Đường dẫn phức
 @msg	compound paths can only contain paths	đường dẫn phức chỉ có thể chứa đường dẫn
 	Compress (RLE)	Nén (RLE)
@@ -1357,12 +1357,16 @@ file-filter	Flattener presets	Thiết lập sẵn làm phẳng
 	Font store	Kho phông chữ
 	Font Style:	Kiểu phông chữ:
 	Font:	Phông:
+@id	fontPicker.classScript	Viết tay nghệ thuật
+@id	fontPicker.formatVariable	Biến thiên
 	Fonts in Document	Phông trong tài liệu
 	Fonts in Document: {count}	Phông trong tài liệu: {count}
 	fonts not copied: {fonts}	phông chữ chưa được sao chép: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Phông chữ chưa cài đặt sẽ hiện mẫu khi bạn xem trước. Không có gì được tải xuống cho đến khi bạn cho phép.
 	Fonts whose licence doesn't allow embedding are not copied.	Phông có giấy phép không cho phép nhúng sẽ không được sao chép.
 	Fonts you install from Browse go here, for every Craft app.	Phông chữ bạn cài đặt từ “Duyệt” nằm ở đây, dùng được trong mọi ứng dụng Craft.
+@id	fontsBrowse.variable	Biến thiên
+@id	fontsPanel.display	Phông tiêu đề
 	For Fractions:	Với phần lẻ:
 	Force	Buộc
 	Forced Line Break	Xuống dòng bắt buộc
@@ -1532,7 +1536,7 @@ axis	Horizontal	Ngang
 	Horizontal Plane	Mặt phẳng ngang
 	Horizontal Scale %	Tỷ lệ ngang %
 	Horizontal:	Ngang:
-	How colours outside the press's gamut are separated.	Cách tách màu ngoài dải màu của máy in.
+	How colors outside the press's gamut are separated.	Cách tách màu ngoài dải màu của máy in.
 	Hyphen Limit:	Giới hạn gạch nối:
 	Hyphenate	Gạch nối
 	Hyphenate Capitalized Words	Gạch nối từ viết hoa chữ đầu
@@ -1614,10 +1618,12 @@ axis	Horizontal	Ngang
 	Insert Special Character	Chèn ký tự đặc biệt
 	Insert Whitespace Character	Chèn ký tự khoảng trắng
 	Inspect Object	Kiểm tra đối tượng
+	Install	Cài đặt
 	Install for All Apps	Cài đặt cho mọi ứng dụng
 	Install for Craft Apps Only	Chỉ cài đặt cho ứng dụng Craft
 	Install {family}	Cài đặt {family}
 	Install {style}	Cài đặt {style}
+	Installed	Đã cài đặt
 	Installed from {source}	Đã cài đặt từ {source}
 	Installed on this system	Đã cài đặt trên hệ thống này
 @msg	Installed plug-in {_1}	Đã cài đặt plug-in {_1}
@@ -2951,6 +2957,7 @@ diagnostics	render	kết xuất
 	Same file	Cùng tệp
 	Same item as a later row	Cùng mục với một hàng phía sau
 	Same size	Cùng kích thước
+	Sample	Mẫu
 	Sample Color	Lấy mẫu màu
 	Sample Color from Screen	Lấy mẫu màu từ màn hình
 	Sample Text	Văn bản mẫu

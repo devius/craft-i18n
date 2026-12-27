@@ -2204,7 +2204,7 @@ liquify-tool	Bloat
 @msg	closing needs three anchors
 	Cluster Width
 	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.
+	CMYK colors print with their own values; off, they go through the color settings too.
 	CMYK Images
 @msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB
 @msg	CMYK JPEG XL images can't be read
@@ -2306,7 +2306,7 @@ liquify-tool	Bloat
 	Complement
 	Complexity:
 @msg	composer must be "singleLine", "everyLine", "standardSingleLine" or "standardEveryLine"
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.
 	Composite Font
 	Composite Fonts
 	Composite fonts
@@ -3819,7 +3819,7 @@ digits	Gurmukhi
 	Horizontal Scale
 	Horizontal:
 @msg	horizontalScale
-	How colours outside the press's gamut are separated.
+	How colors outside the press's gamut are separated.
 	HP-GL Options
 	HP-GL Options Dialog
 	HSB

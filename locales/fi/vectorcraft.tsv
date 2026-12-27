@@ -298,7 +298,7 @@
 	All Affected Objects	Kaikki muuttuvat objektit
 	All Artwork Above	Kaikki yllä oleva kuvitus
 	All categories	Kaikki luokat
-	All colours are within the CMYK gamut	Kaikki värit ovat CMYK-väriavaruuden sisällä
+@msg	All colors are within the CMYK gamut	Kaikki värit ovat CMYK-väriavaruuden sisällä
 	All in One Folder	Kaikki yhteen kansioon
 	All on Active Artboard	Kaikki aktiivisella piirtoalustalla
 	All on Same Layers	Kaikki samoilla tasoilla
@@ -530,6 +530,7 @@ axis	Both	Molemmat
 	Bristle Density:	Harjasten tiheys:
 	Bristle Length:	Harjasten pituus:
 	Bristle Thickness:	Harjasten paksuus:
+	Browse	Selaa
 	Browser	Selain
 	Brush Affects:	Sivellin vaikuttaa:
 	Brush Definition	Siveltimen määritys
@@ -578,6 +579,7 @@ axis	Both	Molemmat
 	Cap Height	Versaalikorkeus
 	Cap:	Pää:
 	Capture Data Set	Tallenna tietojoukko
+	Category	Luokka
 	Center Artwork	Keskitä kuvitus
 	Center on Artboard	Keskitä piirtoalustalle
 	Center-Justified Tab	Keskitetty sarkain
@@ -677,7 +679,7 @@ axis	Both	Molemmat
 @msg	closing needs three anchors	sulkeminen vaatii kolme ankkuria
 	Clumped	Kasautunut
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK-värit tulostetaan omilla arvoillaan; pois päältä ne kulkevat myös väriasetusten kautta.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK-värit tulostetaan omilla arvoillaan; pois päältä ne kulkevat myös väriasetusten kautta.
 	CMYK Equivalents	CMYK-vastineet
 	CMYK profile in effect	Käytössä oleva CMYK-profiili
 	Collapse Panels to Icons	Pienennä paneelit kuvakkeiksi
@@ -745,7 +747,7 @@ axis	Both	Molemmat
 	Complementary 2	Vastaväri 2
 	Complete	Kokonainen
 	Complexity:	Monimutkaisuus:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Yhdistelmävärit muunnetaan siihen; erottelut tehdään sen mukaan, kun se on CMYK-profiili.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Yhdistelmävärit muunnetaan siihen; erottelut tehdään sen mukaan, kun se on CMYK-profiili.
 	Compound	Yhdistelmä
 	Compound 2	Yhdistelmä 2
 	Compound Path	Yhdistelmäpolku
@@ -1447,12 +1449,17 @@ file-filter	Flattener presets	Litistyksen esiasetukset
 	Font sources	Fonttilähteet
 	Font store	Fonttivarasto
 	Font Style:	Fonttityyli:
+@id	fontPicker.classScript	Kaunokirjoitus
+@id	fontPicker.formatVariable	Muuttuva
 	Fonts in Document	Asiakirjan fontit
 	Fonts in Document: {count}	Asiakirjan fontit: {count}
 	fonts not copied: {fonts}	fontteja ei kopioitu: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Asentamattomista fonteista näytetään näyte, kun esikatselet niitä. Mitään ei ladata, ennen kuin sallit sen.
 	Fonts whose licence doesn't allow embedding are not copied.	Fontteja, joiden lisenssi ei salli upottamista, ei kopioida.
 	Fonts you install from Browse go here, for every Craft app.	Selaa-välilehdeltä asentamasi fontit tulevat tänne kaikkien Craft-sovellusten käyttöön.
+@id	fontsBrowse.tabInstalled	Asennetut
+@id	fontsBrowse.variable	Muuttuva
+@id	fontsPanel.display	Otsikkofontit
 	For Fractions:	Murto-osille:
 	Force	Pakota
 	Forced Line Break	Pakotettu rivinvaihto
@@ -1648,7 +1655,7 @@ effect	Horizontal	Vaaka
 	Horizontal Plane	Vaakataso
 	Horizontal Scale %	Vaakaskaalaus %
 	Horizontal:	Vaaka:
-	How colours outside the press's gamut are separated.	Miten painokoneen väriavaruuden ulkopuoliset värit erotellaan.
+	How colors outside the press's gamut are separated.	Miten painokoneen väriavaruuden ulkopuoliset värit erotellaan.
 	HTML and Images	HTML ja kuvat
 	Hyphen Limit:	Tavuviivaraja:
 	Hyphenate	Tavuta
@@ -1736,10 +1743,12 @@ effect	Horizontal	Vaaka
 	Insert Whitespace Character	Lisää välilyöntimerkki
 	Inserting, deleting and rotating pages	Sivujen lisääminen, poistaminen ja kiertäminen
 	Inspect Object	Tarkastele objektia
+	Install	Asenna
 	Install for All Apps	Asenna kaikille sovelluksille
 	Install for Craft Apps Only	Asenna vain Craft-sovelluksille
 	Install {family}	Asenna {family}
 	Install {style}	Asenna tyyli {style}
+	Installed	Asennettu
 	Installed from {source}	Asennettu lähteestä {source}
 	Installed on this system	Asennettu tähän järjestelmään
 @msg	Installed plug-in {_1}	Asennettiin laajennus {_1}
@@ -3136,6 +3145,7 @@ diagnostics	render	renderöinti
 	Same file	Sama tiedosto
 	Same item as a later row	Sama kohde kuin myöhemmällä rivillä
 	Same size	Sama koko
+	Sample	Näyte
 	Sample Color	Ota värinäyte
 	Sample Color from Screen	Poimi väri näytöltä
 	Sample Text	Näyteteksti
@@ -3573,6 +3583,7 @@ effect	Soft	Pehmeä
 	Sort by Popularity	Lajittele yleisyyden mukaan
 	Sort by Status	Lajittele tilan mukaan
 	Sort Swatches	Lajittele värimallit
+	Source	Lähde
 	Source Folder:	Lähdekansio:
 	Source Image	Lähdekuva
 	Source Sans 3	Source Sans 3

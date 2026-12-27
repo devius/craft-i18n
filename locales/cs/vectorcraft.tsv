@@ -297,7 +297,7 @@
 	All Affected Objects	Všechny dotčené objekty
 	All Artwork Above	Veškerou kresbu výše
 	All categories	Všechny kategorie
-	All colours are within the CMYK gamut	Všechny barvy jsou v gamutu CMYK
+@msg	All colors are within the CMYK gamut	Všechny barvy jsou v gamutu CMYK
 	All in One Folder	Vše v jedné složce
 	All on Active Artboard	Vše na aktivní pracovní ploše
 	All on Same Layers	Vše ve stejných vrstvách
@@ -681,7 +681,7 @@ axis	Both	Obě
 @msg	closing needs three anchors	uzavření vyžaduje tři kotevní body
 	Clumped	Shluky
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	Barvy CMYK se tisknou s vlastními hodnotami; při vypnutí projdou také nastavením barev.
+	CMYK colors print with their own values; off, they go through the color settings too.	Barvy CMYK se tisknou s vlastními hodnotami; při vypnutí projdou také nastavením barev.
 	CMYK Equivalents	Ekvivalenty CMYK
 	CMYK profile in effect	Platný profil CMYK
 	Collapse Panels to Icons	Sbalit panely na ikony
@@ -749,7 +749,7 @@ axis	Both	Obě
 	Complementary 2	Komplementární 2
 	Complete	Úplná
 	Complexity:	Složitost:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Kompozitní barvy se na něj převádějí; separace podle něj separují, pokud je to profil CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Kompozitní barvy se na něj převádějí; separace podle něj separují, pokud je to profil CMYK.
 	Compound	Složená
 	Compound 2	Složená 2
 	Compound Path	Složená cesta
@@ -1457,12 +1457,17 @@ file-filter	Flattener presets	Přednastavení sloučení průhlednosti
 	Font sources	Zdroje písem
 	Font store	Úložiště písem
 	Font Style:	Řez písma:
+@id	fontPicker.classScript	Psací
+@id	fontPicker.formatVariable	Variabilní
 	Fonts in Document	Písma v dokumentu
 	Fonts in Document: {count}	Písma v dokumentu: {count}
 	fonts not copied: {fonts}	nezkopírovaná písma: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	U písem, která nejsou nainstalovaná, se ukázka objeví, až si zobrazíte jejich náhled. Dokud stahování nepovolíte, nic se nestáhne.
 	Fonts whose licence doesn't allow embedding are not copied.	Písma, jejichž licence nepovoluje vkládání, se nekopírují.
 	Fonts you install from Browse go here, for every Craft app.	Sem se ukládají písma, která nainstalujete z karty Procházet, pro všechny aplikace Craft.
+@id	fontsBrowse.tabInstalled	Nainstalovaná
+@id	fontsBrowse.variable	Variabilní
+@id	fontsPanel.display	Akcidenční
 	For Fractions:	Pro zlomky:
 	Force	Vynutit
 	Forced Line Break	Vynucené zalomení řádku
@@ -1658,7 +1663,7 @@ effect	Horizontal	Vodorovný
 	Horizontal Plane	Vodorovná rovina
 	Horizontal Scale %	Vodorovná změna velikosti %
 	Horizontal:	Vodorovně:
-	How colours outside the press's gamut are separated.	Jak se separují barvy mimo gamut tiskového stroje.
+	How colors outside the press's gamut are separated.	Jak se separují barvy mimo gamut tiskového stroje.
 	HTML and Images	HTML a obrazy
 	Hyphen Limit:	Limit spojovníků:
 	Hyphenate	Dělit slova
@@ -1747,10 +1752,12 @@ effect	Horizontal	Vodorovný
 	Insert Whitespace Character	Vložit znak mezery
 	Inserting, deleting and rotating pages	Vkládání, mazání a otáčení stránek
 	Inspect Object	Prozkoumat objekt
+	Install	Nainstalovat
 	Install for All Apps	Nainstalovat pro všechny aplikace
 	Install for Craft Apps Only	Nainstalovat jen pro aplikace Craft
 	Install {family}	Nainstalovat {family}
 	Install {style}	Nainstalovat {style}
+	Installed	Nainstalováno
 	Installed from {source}	Nainstalováno ze zdroje {source}
 	Installed on this system	Nainstalováno v tomto systému
 @msg	Installed plug-in {_1}	Nainstalován zásuvný modul {_1}
@@ -3154,6 +3161,7 @@ diagnostics	render	vykreslení
 	Same file	Stejný soubor
 	Same item as a later row	Stejná položka jako v pozdějším řádku
 	Same size	Stejná velikost
+	Sample	Ukázka
 	Sample Color	Nabrat barvu
 	Sample Color from Screen	Nabrat barvu z obrazovky
 	Sample Text	Ukázkový text

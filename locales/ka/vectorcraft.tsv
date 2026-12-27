@@ -339,7 +339,7 @@
 	All Caps	მთავრული
 	All Categories	ყველა კატეგორია
 	All categories	ყველა კატეგორია
-	All colours are within the CMYK gamut	ყველა ფერი CMYK-ის გამის ფარგლებშია
+@msg	All colors are within the CMYK gamut	ყველა ფერი CMYK-ის გამის ფარგლებშია
 	All in One Folder	ყველა ერთ საქაღალდეში
 	All Layers	ყველა შრე
 	All on Active Artboard	ყველა აქტიურ სამუშაო დაფაზე
@@ -659,6 +659,7 @@ axis	Both	ორივე
 	Bristle Length:	ჯაგრის სიგრძე:
 	Bristle Thickness:	ჯაგრის სისქე:
 	Brown	ყავისფერი
+	Browse	არჩევა
 	Browser	ბრაუზერი
 	Brush Affects:	ფუნჯი მოქმედებს:
 	Brush Art	ფუნჯის ნახატი
@@ -720,6 +721,7 @@ axis	Both	ორივე
 	Capture Data Set	მონაცემთა ნაკრების ჩაწერა
 	Cascade	კასკადად
 	Categories	კატეგორიები
+	Category	კატეგორია
 	Cell Size	უჯრის ზომა
 	Center	ცენტრში
 	Center Artwork	ნახატის ცენტრირება
@@ -855,7 +857,7 @@ axis	Both	ორივე
 	Cmd	Cmd
 	CMYK	CMYK
 	CMYK Color	CMYK ფერი
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK ფერები იბეჭდება საკუთარი მნიშვნელობებით; გამორთვისას ისინიც ფერის პარამეტრებს გადიან.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK ფერები იბეჭდება საკუთარი მნიშვნელობებით; გამორთვისას ისინიც ფერის პარამეტრებს გადიან.
 	CMYK Equivalents	CMYK ეკვივალენტები
 	CMYK profile in effect	მოქმედი CMYK პროფილი
 	CMYK:	CMYK:
@@ -951,7 +953,7 @@ axis	Both	ორივე
 	Complete	სრული
 	Complexity:	სირთულე:
 	Composite	კომპოზიტი
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	შედგენილი ფერები მასში გარდაიქმნება; სეპარაცია მისით ხდება, როცა ის CMYK პროფილია.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	შედგენილი ფერები მასში გარდაიქმნება; სეპარაცია მისით ხდება, როცა ის CMYK პროფილია.
 	Compound	კომპლექსური
 	Compound 2	კომპლექსური 2
 	Compound Path	შედგენილი ტრაექტორია
@@ -1834,6 +1836,7 @@ file-filter	Flattener presets	გაბრტყელების პრეს�
 	Font store	შრიფტების საცავი
 	Font Style:	შრიფტის სტილი:
 	Font:	შრიფტი:
+@id	fontPicker.classScript	კალიგრაფიული
 	Fonts	შრიფტები
 	Fonts in Document	დოკუმენტის შრიფტები
 	Fonts in Document: {count}	დოკუმენტის შრიფტები: {count}
@@ -1841,6 +1844,8 @@ file-filter	Flattener presets	გაბრტყელების პრეს�
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	დაუინსტალირებელი შრიფტების ნიმუში გამოჩნდება, როცა მათ წინასწარ ნახავთ. სანამ არ დაუშვებთ, არაფერი ჩამოიტვირთება.
 	Fonts whose licence doesn't allow embedding are not copied.	შრიფტები, რომელთა ლიცენზია ჩაშენების უფლებას არ იძლევა, არ კოპირდება.
 	Fonts you install from Browse go here, for every Craft app.	„არჩევის“ ჩანართიდან დაინსტალირებული შრიფტები აქ თავსდება, ყველა Craft აპლიკაციისთვის.
+@id	fontsBrowse.tabInstalled	დაინსტალირებული
+@id	fontsPanel.display	სასათაურო
 	For Fractions:	წილადებისთვის:
 	Force	იძულებით
 	Forced Line Break	სტრიქონის იძულებითი წყვეტა
@@ -2104,7 +2109,7 @@ effect	Horizontal	ჰორიზონტალური
 	Horizontal Plane	ჰორიზონტალური სიბრტყე
 	Horizontal Scale %	ჰორიზონტალური მასშტაბი %
 	Horizontal:	ჰორიზონტალური:
-	How colours outside the press's gamut are separated.	როგორ სეპარირდება ფერები, რომლებიც საბეჭდი მანქანის გამის მიღმაა.
+	How colors outside the press's gamut are separated.	როგორ სეპარირდება ფერები, რომლებიც საბეჭდი მანქანის გამის მიღმაა.
 	HTML and Images	HTML და გამოსახულებები
 	Hue	ფერის ტონი
 	Hue Shift	ფერის ტონის წანაცვლება
@@ -2212,12 +2217,14 @@ effect	Horizontal	ჰორიზონტალური
 	Inside	შიგნით
 	Inspect Document	დოკუმენტის შემოწმება
 	Inspect Object	ობიექტის შემოწმება
+	Install	ინსტალაცია
 	Install for All Apps	ინსტალაცია ყველა აპლიკაციისთვის
 	Install for Craft Apps Only	ინსტალაცია მხოლოდ Craft აპლიკაციებისთვის
 	Install Plug-in	პლაგინის დაყენება
 	Install Plug-in…	პლაგინის დაყენება…
 	Install {family}	{family}-ის ინსტალაცია
 	Install {style}	{style} სტილის ინსტალაცია
+	Installed	დაინსტალირებულია
 	Installed from {source}	დაინსტალირებულია წყაროდან: {source}
 	Installed on this system	დაინსტალირებულია ამ სისტემაში
 @msg	Installed plug-in {_1}	დაინსტალირდა პლაგინი {_1}
@@ -3951,6 +3958,7 @@ diagnostics	render	რენდერი
 	Same file	იგივე ფაილი
 	Same item as a later row	იგივე ელემენტი, რაც ქვემოთა სტრიქონში
 	Same size	იგივე ზომა
+	Sample	ნიმუში
 	Sample Color	ფერის აღება
 	Sample Color from Screen	ფერის აღება ეკრანიდან
 	Sample Text	ნიმუშის ტექსტი
@@ -4482,6 +4490,7 @@ effect	Soft	რბილი
 	Sort by Popularity	პოპულარობით დახარისხება
 	Sort by Status	სტატუსის მიხედვით სორტირება
 	Sort Swatches	ფერის ნიმუშების დალაგება
+	Source	წყარო
 	Source code on GitHub	საწყისი კოდი GitHub-ზე
 	Source Folder:	წყარო საქაღალდე:
 	Source Image	საწყისი გამოსახულება

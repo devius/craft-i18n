@@ -2001,6 +2001,7 @@ swatch	Brown	棕色
 @msg	case must be upper|lower|title|sentence	case 必须是 upper|lower|title|sentence
 	Catalan	加泰罗尼亚语
 	Categories	类别
+	Category	类别
 @msg	category `{c}`: one of {_1}	类别 `{c}`：应为 {_1} 之一
 	Category Axis	类别轴
 @msg	CDR envelopes were not applied, and the shapes under them keep their outlines	未应用 CDR 封套，其中的形状保留原有轮廓
@@ -2213,7 +2214,7 @@ swatch	Chocolate	巧克力色
 @msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out	已略去 VectorCraft 尚不能读取的 CMX 文本、图像、矩形、椭圆、剪切路径和其他对象
 	CMYK	CMYK
 	CMYK and Gray percent fields show and take whole numbers, and a color the Color panel's CMYK sliders convert to CMYK (such as a spectrum pick or a hex value) stores whole percents. When off, they show up to two decimals.	CMYK 和灰度百分比字段会以整数显示并接受整数输入；由“颜色”面板的 CMYK 滑块转换为 CMYK 的颜色（如光谱选取值或十六进制值）也会以整数百分比存储。关闭后，最多显示两位小数。
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK 颜色以其本身的数值打印；关闭时，也会经过色彩设置处理。
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK 颜色以其本身的数值打印；关闭时，也会经过色彩设置处理。
 	CMYK Equivalents	CMYK 等效值
 	CMYK Images	CMYK 图像
 @msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB	采样无法按 CMYK 读取的 CMYK 图像已按 RGB 导入
@@ -2354,7 +2355,7 @@ swatch	Coffee	咖啡色
 	Complementary Teal	蓝绿，互补色
 	Complexity:	复杂度：
 @msg	composer must be "singleLine", "everyLine", "standardSingleLine" or "standardEveryLine"	composer 必须是 "singleLine"、"everyLine"、"standardSingleLine" 或 "standardEveryLine"
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	复合颜色会转换为此配置文件；其为 CMYK 配置文件时，分色也会使用它。
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	复合颜色会转换为此配置文件；其为 CMYK 配置文件时，分色也会使用它。
 	Composite Fonts	复合字体
 file-filter	Composite fonts	复合字体
 	Composite Fonts…	复合字体…
@@ -2455,6 +2456,7 @@ file-filter	Composite fonts	复合字体
 	Convert to Straight Lines	转换为直线
 	Convert to Text	转换为文本
 	Convert to Working Space	转换为工作空间
+@msg	Converting {name}	正在转换 {name}
 	Convert {name} to process	将 {name} 转换为印刷色
 	Convert:	转换：
 	Converts the artwork and artboards on the canvas to the display's color profile where the system does not already do so; off, the canvas is drawn in sRGB.	在系统尚未进行转换时，将画布上的图稿和画板转换为显示器的颜色配置文件；关闭此项后，画布以 sRGB 绘制。
@@ -3732,6 +3734,8 @@ file-filter	Flattener presets	拼合预设
 	Font store	字体存储区
 	Font Style:	字体样式：
 	Font Technology	字体技术
+@id	fontPicker.classScript	手写花体
+@id	fontPicker.formatVariable	可变
 	Fonts added in the last 30 days	最近 30 天内添加的字体
 	Fonts in Document	文档中的字体
 	Fonts in Document: {count}	文档中的字体：{count}
@@ -3743,6 +3747,9 @@ file-filter	Flattener presets	拼合预设
 	Fonts used in this document	此文档中使用的字体
 	Fonts whose licence doesn't allow embedding are not copied.	许可证不允许嵌入的字体不会被复制。
 	Fonts you install from Browse go here, for every Craft app.	从“浏览”安装的字体会显示在这里，供所有 Craft 应用使用。
+@id	fontsBrowse.filters	筛选条件
+@id	fontsBrowse.variable	可变
+@id	fontsPanel.display	展示
 	For Fractions:	对于小数部分：
 	For you	为你推荐
 	Force	强制
@@ -4228,7 +4235,7 @@ effect	Horizontal	水平
 	Horizontal Scale %	水平缩放 %
 	Horizontal Stripes	横条纹
 	Horizontal:	水平：
-	How colours outside the press's gamut are separated.	印刷机色域以外的颜色如何分色。
+	How colors outside the press's gamut are separated.	印刷机色域以外的颜色如何分色。
 	How far an arrow key moves the selection; with Shift, it moves ten times as far.	按一次箭头键移动所选对象的距离；按住 Shift 时移动十倍距离。
 	How far right and down Paste moves the copy when it is given no position, as from a script; Paste in the app centers it in the view.	未指定位置时（例如从脚本粘贴），粘贴将副本向右和向下移动的距离；在应用中粘贴会把副本放在视图中央。
 	How hold shortcuts work	按住快捷键的工作方式
@@ -6219,6 +6226,7 @@ digits	Odia	奥里亚数字
 	Open {app}	打开 {app}
 @msg	Opened {url}	已打开 {url}
 	Opening Files	打开文件
+@msg	Opening {name}	正在打开 {name}
 	Opening it left out what VectorCraft can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	打开时略去了 VectorCraft 尚无法读取的内容（{what}），替换该文件会永久丢失这些内容。要保留它们，请以其他名称存储。
 	Opens files in other apps	在其他应用中打开文件
 	Opens network connections	打开网络连接
@@ -6344,6 +6352,7 @@ imageTrace	Outline	轮廓
 @msg	page art is missing pattern {name}	页面图稿缺少图案 {name}
 @msg	page art is missing swatch {name}	页面图稿缺少色板 {name}
 	Page Cover 1640×624	主页封面 1640×624
+	Page {n} of {total}	页面 {n} / {total}
 	Page information	页面信息
 	Page Isolated Blending	页面隔离混合
 	Page Knockout Group	页面挖空组
@@ -6880,6 +6889,7 @@ swatch	Radial White, Black	径向 白色、黑色
 	Read Shortcut Set File	读取快捷键组文件
 	Read the objects it is given	读取交给它的对象
 	Read the objects it is given, and the document's settings, artboards, layers and swatches	读取交给它的对象，以及文档的设置、画板、图层和色板
+	Reading the file…	正在读取文件…
 @msg	read-only field '{field}' changed	只读字段 '{field}' 已更改
 	Reads or sets environment variables	读取或设置环境变量
 	Real World:	真实世界：
@@ -7369,6 +7379,7 @@ swatch	Rust	铁锈色
 	Same file	相同文件
 	Same item as a later row	与后面某一行的项目相同
 	Same size	相同大小
+	Sample	示例
 	Sample Color	采样颜色
 	Sample Color from Screen	从屏幕取样颜色
 	Sample Text	示例文本
@@ -8312,6 +8323,7 @@ effect	Soft	柔和
 	Sort Objects…	排序对象…
 	Sort Swatches	排序色板
 	Sort Variables	对变量排序
+	Source	来源
 	Source Folder:	源文件夹：
 	Source Image	源图像
 @msg	source must be the id of a Shaper Group's original shape	source 必须是 Shaper 组中原始形状的 ID
@@ -10521,6 +10533,7 @@ variable-list-two	{0}, {1}	{0}和{1}
 	{n} match	{n} 个匹配项
 	{n} matches	{n} 个匹配项
 @plural	{n} more export waiting|{n} more exports waiting	另有 {n} 个导出等待中
+@plural	{n} more file waiting|{n} more files waiting	另有 {n} 个文件等待中
 @plural	{n} more rule: Export writes it.|{n} more rules: Export writes every one.	另有 {n} 条规则：导出时会全部写出。
 @plural	{n} more save waiting|{n} more saves waiting	另有 {n} 个保存等待中
 @plural	{n} object highlighted|{n} objects highlighted	已标示 {n} 个对象

@@ -313,6 +313,7 @@
 	Restore Frame
 	Run Startup Scripts
 	Runs the scripts in the Startup Scripts folder when VectorCraft starts and before each script from File › Scripts; not in Safe Mode.
+	Sample
 	Save Changes to File Automatically
 	Save Every
 	Save Files Opened by the Host Page Back Under Their Name
@@ -647,6 +648,11 @@ swatch	[Registration]
 @msg	{var_key} must be at most {most}
 @msg	{why} (the {_1} role's swatch; addon.packaging.setRoleSwatch picks another)
 @msg	{w} × {h} pixels take {rgba} bytes as RGBA
+@msg	Converting {name}
+@msg	Opening {name}
+	Page {n} of {total}
+	Reading the file…
+@plural	{n} more file waiting|{n} more files waiting
 	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.
 	Add a source
 	Added. It downloads once downloads are allowed.

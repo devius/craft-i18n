@@ -15,6 +15,7 @@
 	Add a source	Afegeix un origen
 	Added. It downloads once downloads are allowed.	S’ha afegit l’origen. Es baixarà quan es permetin les baixades.
 	All categories	Totes les categories
+	All Scripts	Totes les escriptures
 	All sources	Tots els orígens
 	Allow downloads to update	Permet les baixades per actualitzar
 	Allow font downloads	Permet baixar tipus de lletra
@@ -22,7 +23,9 @@
 	Any language	Qualsevol llengua
 	Any script	Qualsevol escriptura
 	Available to all apps	Disponible per a totes les aplicacions
+	Browse	Explora
 	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	No es pot accedir al servidor de previsualitzacions {server}: {error}. Comprova l’adreça a Configuració → Avançat.
+	Category	Categoria
 	Changed since added	Ha canviat des que es va afegir
 	Clear Filters	Esborra els filtres
 	Clear Search	Esborra la cerca
@@ -44,15 +47,20 @@
 	Font previews are unavailable	Les previsualitzacions de tipus de lletra no estan disponibles
 	Font sources	Orígens de tipus de lletra
 	Font store	Magatzem de tipus de lletra
+@id	fontPicker.classScript	Cal·ligràfic
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Els tipus de lletra que no estan instal·lats mostren una mostra quan els previsualitzes. No es baixa res fins que ho permetis.
 	Fonts you install from Browse go here, for every Craft app.	Els tipus de lletra que instal·les des d’Explora apareixen aquí, per a totes les aplicacions de Craft.
+@id	fontsBrowse.tabInstalled	Instal·lats
+@id	fontsPanel.display	Per a títols
 	From each font's source, only when you install or preview a font.	Des de l’origen de cada tipus de lletra, només quan n’instal·les o en previsualitzes un.
 	Handwriting	Manuscrit
 	Index address	Adreça de l’índex
+	Install	Instal·la
 	Install for All Apps	Instal·la per a totes les aplicacions
 	Install for Craft Apps Only	Instal·la només per a les aplicacions de Craft
 	Install {family}	Instal·la {family}
 	Install {style}	Instal·la {style}
+	Installed	Instal·lat
 	Installed from {source}	Instal·lada des de {source}
 	Installed on this system	Instal·lat en aquest sistema
 	Installing	S’està instal·lant
@@ -85,6 +93,7 @@
 	Remove…	Elimina…
 	Removing	S’està eliminant
 	Retry	Torna-ho a provar
+	Sample	Mostra
 	Sample Text	Text de mostra
 	Sans serif	Sense serifa
 	Script	Escriptura
@@ -94,6 +103,7 @@
 	Sentence	Frase
 	Serif	Amb serifa
 	Show Details	Mostra els detalls
+	Source	Origen
 	System fonts are removed with your system's own font tools.	Els tipus de lletra del sistema s’eliminen amb les eines de tipus de lletra del mateix sistema.
 	The Craft apps only setting couldn't be applied: {error}	No s’ha pogut aplicar l’opció «només a les aplicacions de Craft»: {error}
 	The download setting couldn't be saved: {error}	No s’ha pogut desar la configuració de baixades: {error}

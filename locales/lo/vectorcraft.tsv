@@ -510,6 +510,7 @@ axis	Both	ທັງສອງດ້ານ
 	Bristle Density:	ຄວາມໜາແໜ້ນຂອງຂົນຂວາດ:
 	Bristle Length:	ຄວາມຍາວຂົນຂວາດ:
 	Bristle Thickness:	ຄວາມໜາຂອງຂົນຂວາດ:
+	Browse	ເລືອກເບິ່ງ
 	Browser	ບຣາວເຊີ
 	Brush Affects:	ແປງມີຜົນຕໍ່:
 	Brush Definition	ຄຳກຳນົດແປງ
@@ -553,6 +554,7 @@ axis	Both	ທັງສອງດ້ານ
 	Cap:	ຮູບແບບປາຍເສັ້ນ:
 	Capture Data Set	ຈັບພາບຊຸດຂໍ້ມູນ
 	Cascade	ຈັດຮຽງຊ້ອນຫຼັ່ນ
+	Category	ໝວດໝູ່
 	Cell Size	ຂະໜາດຊ່ອງ
 	Center	ເຄິ່ງກາງ
 	Center Artwork	ຈັດງານສິລະປະໄວ້ເຄິ່ງກາງ
@@ -660,7 +662,7 @@ axis	Both	ທັງສອງດ້ານ
 	Cmd	Cmd
 	CMYK	CMYK
 	CMYK Color	ສີ CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	ສີ CMYK ຈະພິມດ້ວຍຄ່າຂອງມັນເອງ; ຫາກປິດ, ສີຈະຜ່ານການຕັ້ງຄ່າສີເຊັ່ນກັນ.
+	CMYK colors print with their own values; off, they go through the color settings too.	ສີ CMYK ຈະພິມດ້ວຍຄ່າຂອງມັນເອງ; ຫາກປິດ, ສີຈະຜ່ານການຕັ້ງຄ່າສີເຊັ່ນກັນ.
 	CMYK:	CMYK:
 	Coarse Dots	ຈຸດໃຫຍ່ຫຍາບ
 	Collapse Panels to Icons	ຫຍໍ້ແຜງເປັນໄອຄອນ
@@ -737,7 +739,7 @@ axis	Both	ທັງສອງດ້ານ
 	Compiled script: ask its author for the .jsx file	ສະຄຣິບຖືກຄອມໄພລ໌: ໃຫ້ຂໍໄຟລ໌ .jsx ຈາກຜູ້ຂຽນ
 	Complement	ສີກົງກັນຂ້າມ
 	Complexity:	ຄວາມຊັບຊ້ອນ:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	ສີປະສົມຈະຖືກແປງໄປເປັນໂປຣໄຟລ໌ນີ້; ສ່ວນການແຍກສີຈະແຍກດ້ວຍໂປຣໄຟລ໌ນີ້ເມື່ອເປັນໂປຣໄຟລ໌ CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	ສີປະສົມຈະຖືກແປງໄປເປັນໂປຣໄຟລ໌ນີ້; ສ່ວນການແຍກສີຈະແຍກດ້ວຍໂປຣໄຟລ໌ນີ້ເມື່ອເປັນໂປຣໄຟລ໌ CMYK.
 	Composite fonts	ຟອນປະສົມ
 	Compound Path	ເສັ້ນພາທປະສົມ (Compound Path)
 @msg	compound paths can only contain paths	ເສັ້ນພາທປະສົມສາມາດບັນຈຸໄດ້ສະເພາະເສັ້ນພາທເທົ່ານັ້ນ
@@ -1381,6 +1383,7 @@ axis	Both	ທັງສອງດ້ານ
 	Fill: click for swatches, Shift-click for the color mixer	ສີຖົມ: ຄລິກເພື່ອເບິ່ງແຖບສີ, Shift-ຄລິກສຳລັບເຄື່ອງປະສົມສີ
 	Fills	ສີຕື່ມ
 	Film Grain…	ເກຣນຟິລ໌ມ…
+	Filters	ຕົວກັ່ນຕອງ
 	Find	ຊອກຫາ
 	Find and Replace…	ຊອກຫາ ແລະ ປ່ຽນແທນ…
 	Find Font	ຊອກຫາຟອນຕ໌
@@ -1450,6 +1453,7 @@ axis	Both	ທັງສອງດ້ານ
 	Folder	ໂຟນເດີ
 	Folder Name:	ຊື່ໂຟນເດີ:
 	Font	ຟອນ
+	Font Details	ລາຍລະອຽດຟອນ
 	Font Family	ຕະກູນຟອນ
 	Font Family & Style	ຕະກູນຟອນ ແລະ ຮູບແບບ
 	Font Family, Style & Size	ຕະກູນຟອນ, ຮູບແບບ ແລະ ຂະໜາດ
@@ -1460,13 +1464,17 @@ axis	Both	ທັງສອງດ້ານ
 	Font sources	ແຫຼ່ງຟອນ
 	Font store	ຄັງຟອນ
 	Font:	ຟອນຕ໌:
+@id	fontPicker.classScript	ຕົວຂຽນ
+@id	fontPicker.formatVariable	ປ່ຽນແປງໄດ້
 	Fonts	ຟອນຕ໌
 	Fonts in Document	ຟອນຕ໌ໃນເອກະສານ
 	Fonts in Document: {count}	ຟອນຕ໌ໃນເອກະສານ: {count}
 	fonts not copied: {fonts}	ຟອນທີ່ບໍ່ໄດ້ສຳເນົາ: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	ຟອນທີ່ຍັງບໍ່ໄດ້ຕິດຕັ້ງຈະສະແດງຕົວຢ່າງເມື່ອທ່ານເປີດເບິ່ງຕົວຢ່າງ. ຈະບໍ່ມີຫຍັງຖືກດາວໂຫຼດຈົນກວ່າທ່ານຈະອະນຸຍາດ.
 	Fonts whose licence doesn't allow embedding are not copied.	ຟອນຕ໌ທີ່ໃບອະນຸຍາດບໍ່ອະນຸຍາດໃຫ້ຝັງຈະບໍ່ຖືກສຳເນົາ.
-	Fonts you install from Browse go here, for every Craft app.	ຟອນທີ່ທ່ານຕິດຕັ້ງຈາກ “Browse” ຈະຢູ່ບ່ອນນີ້ ແລະ ໃຊ້ໄດ້ໃນທຸກແອັບ Craft.
+	Fonts you install from Browse go here, for every Craft app.	ຟອນທີ່ທ່ານຕິດຕັ້ງຈາກ “ເລືອກເບິ່ງ” ຈະຢູ່ບ່ອນນີ້ ແລະ ໃຊ້ໄດ້ໃນທຸກແອັບ Craft.
+@id	fontsBrowse.variable	ປ່ຽນແປງໄດ້
+@id	fontsPanel.display	ສຳລັບຫົວຂໍ້
 	Force	ບັງຄັບ
 	Forced Line Break	ບັງຄັບຂຶ້ນແຖວໃໝ່
 	Forget Import Matches	ລຶບການຈື່ຈຳການຈັບຄູ່ນຳເຂົ້າ
@@ -1677,7 +1685,7 @@ effect	Horizontal	ລວງນອນ
 	Horizontal Plane	ລະນາບແນວນອນ
 	Horizontal Scale %	ອັດຕາສ່ວນລວງນອນ %
 	Horizontal:	ລວງນອນ:
-	How colours outside the press's gamut are separated.	ວິທີແຍກສີທີ່ຢູ່ນອກຂອບເຂດສີຂອງເຄື່ອງພິມ.
+	How colors outside the press's gamut are separated.	ວິທີແຍກສີທີ່ຢູ່ນອກຂອບເຂດສີຂອງເຄື່ອງພິມ.
 	Hue	ໂທນສີ (Hue)
 	Hue Shift	ປ່ຽນໂທນສີ
 	Hue/Saturation…	ໂທນສີ/ຄວາມອີ່ມສີ…
@@ -1765,12 +1773,14 @@ effect	Horizontal	ລວງນອນ
 	Inside	ທາງໃນ
 	Inspect Document	ກວດກາເອກະສານ
 	Inspect Object	ກວດກາວັດຖຸ
+	Install	ຕິດຕັ້ງ
 	Install for All Apps	ຕິດຕັ້ງສຳລັບທຸກແອັບ
 	Install for Craft Apps Only	ຕິດຕັ້ງສຳລັບແອັບ Craft ເທົ່ານັ້ນ
 	Install Plug-in	ຕິດຕັ້ງປລັກອິນ
 	Install Plug-in…	ຕິດຕັ້ງປລັກອິນ…
 	Install {family}	ຕິດຕັ້ງ {family}
 	Install {style}	ຕິດຕັ້ງ {style}
+	Installed	ຕິດຕັ້ງແລ້ວ
 	Installed from {source}	ຕິດຕັ້ງຈາກ {source} ແລ້ວ
 	Installed on this system	ຕິດຕັ້ງຢູ່ໃນລະບົບນີ້ແລ້ວ
 @msg	Installed plug-in {_1}	ຕິດຕັ້ງປລັກອິນ {_1} ແລ້ວ
@@ -2481,6 +2491,7 @@ lighting	Light	ແຫຼ່ງກຳເນີດແສງ
 	Number of Recent URLs:	ຈຳນວນ URL ຫຼ້າສຸດ:
 	Number:	ຈຳນວນ:
 	Numbers Without Units Are Points	ຕົວເລກທີ່ບໍ່ມີຫົວໜ່ວຍຈະຖືເປັນພອຍຕ໌ (Points)
+	Numerals	ຕົວເລກ
 	Object	ວັດຖຸ
 @msg	object has no weighted stroke	ວັດຖຸບໍ່ມີເສັ້ນຂອບທີ່ມີຄວາມໜາຖືກຕ້ອງ
 	Object Highlighting	ການເນັ້ນວັດຖຸ
@@ -3212,6 +3223,7 @@ imageTrace	Outline	ເສັ້ນໂຄງຮ່າງ
 	Same file	ໄຟລ໌ດຽວກັນ
 	Same item as a later row	ລາຍການດຽວກັນກັບແຖວຕໍ່ໄປ
 	Same size	ຂະໜາດດຽວກັນ
+	Sample	ຕົວຢ່າງ
 	Sample Color	ດູດສີຕົວຢ່າງ
 	Sample Text	ຂໍ້ຄວາມຕົວຢ່າງ
 	Sandstone	ຫີນຊາຍ
@@ -3674,6 +3686,7 @@ effect	Soft	ນຸ່ມນວນ
 	Sort by Kind	ຈັດຮຽງຕາມປະເພດ
 	Sort by Name	ຈັດຮຽງຕາມຊື່
 	Sort by Status	ຮຽງຕາມສະຖານະ
+	Source	ແຫຼ່ງ
 	Source code on GitHub	ລະຫັດຕົ້ນສະບັບເທິງ GitHub
 	Source Image	ຮູບພາບຕົ້ນສະບັບ
 3d	Space	ໄລຍະຫ່າງ
@@ -3825,6 +3838,7 @@ effect	Soft	ນຸ່ມນວນ
 	Symbolism Tools Options	ຕົວເລືອກເຄື່ອງມືສັນຍະລັກ
 	Symbols	ສັນຍະລັກ
 	Syntax newer than ES3	ໄວຍາກອນໃໝ່ກວ່າ ES3
+	System	ລະບົບ
 	System fonts are removed with your system's own font tools.	ຟອນຂອງລະບົບຕ້ອງລຶບອອກດ້ວຍເຄື່ອງມືຟອນຂອງລະບົບເອງ.
 	System Layout	ໂຄງຮ່າງລະບົບ
 	System Title Bar	ແຖບຫົວຂໍ້ລະບົບ

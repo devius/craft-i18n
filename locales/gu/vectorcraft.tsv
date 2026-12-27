@@ -132,3 +132,10 @@ preflight-output	Screen	સ્ક્રીન
 	{what} {percent}	{what} {percent}
 	{what} {percent} %	{what} {percent}%
 	{what}…	{what}…
+	Filters	ફિલ્ટર
+@id	fontPicker.classScript	સ્ક્રિપ્ટ
+@id	fontsBrowse.tabInstalled	ઇન્સ્ટૉલ થયેલા
+@id	fontsPanel.display	શીર્ષક માટે
+	Install	ઇન્સ્ટૉલ કરો
+	Installed	ઇન્સ્ટૉલ થયેલું
+	Sample	નમૂનો

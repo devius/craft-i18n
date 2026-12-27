@@ -301,7 +301,7 @@ swatch	[Registration]	[Passning]
 	All Affected Objects	Alle berørte objekter
 	All Artwork Above	Al grafik ovenfor
 	All categories	Alle kategorier
-	All colours are within the CMYK gamut	Alle farver er inden for CMYK-farveomfanget
+@msg	All colors are within the CMYK gamut	Alle farver er inden for CMYK-farveomfanget
 	All in One Folder	Alt i én mappe
 	All on Active Artboard	Alt på aktiv tegneflade
 	All on Same Layers	Alt på samme lag
@@ -309,7 +309,7 @@ file-filter	All placeable files	Alle placerbare filer
 	All printer's marks	Alle trykmærker
 	All Rasterized Regions	Alle rastrerede områder
 file-filter	All readable files	Alle læsbare filer
-	All Scripts	Alle scripts
+	All Scripts	Alle skriftsystemer
 	All shortcuts reset to defaults.	Alle genveje er nulstillet til standard.
 	All sources	Alle kilder
 	All Text Objects	Alle tekstobjekter
@@ -549,6 +549,7 @@ swatch	Brights	Kraftige farver
 	Bristle Length:	Børstelængde:
 	Bristle Thickness:	Børstetykkelse:
 swatch	Brown	Brun
+	Browse	Gennemse
 	Browser	Browser
 	Brush Affects:	Penslen påvirker:
 	Brush Definition	Penseldefinition
@@ -596,6 +597,7 @@ swatch	Brown	Brun
 	Cap Height	Versalhøjde
 	Cap:	Afslutning:
 	Capture Data Set	Indfang datasæt
+	Category	Kategori
 	Center Artwork	Centrér grafik
 	Center on Artboard	Centrér på tegnebræt
 	Center-Justified Tab	Midterjusteret tabulator
@@ -696,7 +698,7 @@ swatch	Chocolate	Chokolade
 @msg	closing needs three anchors	lukning kræver tre ankerpunkter
 	Clumped	Klumpet
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK-farver udskrives med deres egne værdier; slået fra går de også gennem farveindstillingerne.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK-farver udskrives med deres egne værdier; slået fra går de også gennem farveindstillingerne.
 	CMYK Equivalents	CMYK-ækvivalenter
 	CMYK profile in effect	CMYK-profil i brug
 swatch	Coffee	Kaffe
@@ -765,7 +767,7 @@ swatch	Coffee	Kaffe
 	Complementary 2	Komplementær 2
 	Complete	Fuldstændig
 	Complexity:	Kompleksitet:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Kompositfarver konverteres til den; separationer separeres med den, når det er en CMYK-profil.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Kompositfarver konverteres til den; separationer separeres med den, når det er en CMYK-profil.
 	Compound	Sammensat
 	Compound 2	Sammensat 2
 	Compound Path	Sammensat kurve
@@ -1475,12 +1477,15 @@ file-filter	Flattener presets	Flattener-forudindstillinger
 	Font sources	Skrifttypekilder
 	Font store	Skrifttypelager
 	Font Style:	Skriftstil:
+@id	fontPicker.classScript	Skriveskrift
 	Fonts in Document	Skrifttyper i dokumentet
 	Fonts in Document: {count}	Skrifttyper i dokumentet: {count}
 	fonts not copied: {fonts}	skrifttyper ikke kopieret: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Skrifttyper, der ikke er installeret, viser en prøve, når du har forhåndsvist dem. Intet downloades, før du tillader det.
 	Fonts whose licence doesn't allow embedding are not copied.	Skrifttyper, hvis licens ikke tillader indlejring, kopieres ikke.
 	Fonts you install from Browse go here, for every Craft app.	Skrifttyper, du installerer fra »Gennemse«, vises her og kan bruges i alle Craft-apps.
+@id	fontsBrowse.tabInstalled	Installerede
+@id	fontsPanel.display	Displayskrift
 	For Fractions:	For brøkdele:
 	Force	Tving
 	Forced Line Break	Tvunget linjeskift
@@ -1677,7 +1682,7 @@ effect	Horizontal	Vandret
 	Horizontal Plane	Vandret plan
 	Horizontal Scale %	Vandret skalering %
 	Horizontal:	Vandret:
-	How colours outside the press's gamut are separated.	Hvordan farver uden for trykkeriets farveomfang separeres.
+	How colors outside the press's gamut are separated.	Hvordan farver uden for trykkeriets farveomfang separeres.
 	HTML and Images	HTML og billeder
 	Hyphen Limit:	Bindestregsgrænse:
 	Hyphenate	Orddeling
@@ -1766,10 +1771,12 @@ swatch	Indigo	Indigo
 	Insert Whitespace Character	Indsæt blanktegn
 	Inserting, deleting and rotating pages	Indsættelse, sletning og rotation af sider
 	Inspect Object	Inspicér objekt
+	Install	Installér
 	Install for All Apps	Installér til alle apps
 	Install for Craft Apps Only	Installér kun til Craft-apps
 	Install {family}	Installér {family}
 	Install {style}	Installér {style}
+	Installed	Installeret
 	Installed from {source}	Installeret fra {source}
 	Installed on this system	Installeret på dette system
 @msg	Installed plug-in {_1}	Installerede plug-in'en {_1}
@@ -3170,6 +3177,7 @@ swatch	Rust	Rust
 	Same file	Samme fil
 	Same item as a later row	Samme element som en senere række
 	Same size	Samme størrelse
+	Sample	Prøve
 	Sample Color	Tag farveprøve
 	Sample Color from Screen	Sample farve fra skærmen
 	Sample Text	Prøvetekst
@@ -3606,6 +3614,7 @@ effect	Soft	Blød
 	Sort by Popularity	Sortér efter hyppighed
 	Sort by Status	Sortér efter status
 	Sort Swatches	Sortér farveprøver
+	Source	Kilde
 	Source Folder:	Kildemappe:
 	Source Image	Kildebillede
 	Source Sans 3	Source Sans 3

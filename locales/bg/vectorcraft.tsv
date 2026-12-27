@@ -301,7 +301,7 @@
 	All Affected Objects	Всички засегнати обекти
 	All Artwork Above	Всички графични елементи отгоре
 	All categories	Всички категории
-	All colours are within the CMYK gamut	Всички цветове са в CMYK цветовата гама
+@msg	All colors are within the CMYK gamut	Всички цветове са в CMYK цветовата гама
 	All in One Folder	Всичко в една папка
 	All on Active Artboard	Всички на активната работна област
 	All on Same Layers	Всички на същите слоеве
@@ -309,7 +309,7 @@ file-filter	All placeable files	Всички файлове за поставя�
 	All printer's marks	Всички печатарски марки
 	All Rasterized Regions	Всички растеризирани области
 file-filter	All readable files	Всички четими файлове
-	All Scripts	Всички скриптове
+	All Scripts	Всички писмености
 	All shortcuts reset to defaults.	Всички бързи клавиши са възстановени по подразбиране.
 	All sources	Всички източници
 	All Text Objects	Всички текстови обекти
@@ -538,6 +538,7 @@ axis	Both	И двете
 	Bristle Density:	Плътност на косъмчетата:
 	Bristle Length:	Дължина на косъма:
 	Bristle Thickness:	Дебелина на косъмчетата:
+	Browse	Разглеждане
 	Browser	Браузър
 	Brush Affects:	Четката влияе върху:
 	Brush Definition	Дефиниция на четка
@@ -685,7 +686,7 @@ axis	Both	И двете
 @msg	closing needs three anchors	затварянето изисква три опорни точки
 	Clumped	На буци
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK цветовете се отпечатват със собствените си стойности; изключено, те минават и през цветовите настройки.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK цветовете се отпечатват със собствените си стойности; изключено, те минават и през цветовите настройки.
 	CMYK Equivalents	Еквиваленти за CMYK
 	CMYK profile in effect	CMYK профил в сила
 	Collapse Panels to Icons	Свиване на панелите до икони
@@ -755,7 +756,7 @@ axis	Both	И двете
 	Complementary 2	Схематичен 2
 	Complete	Пълен
 	Complexity:	Сложност:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Композитните цветове се конвертират в него; сепарациите се сепарират с него, когато е CMYK профил.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Композитните цветове се конвертират в него; сепарациите се сепарират с него, когато е CMYK профил.
 	Compound	Съставен
 	Compound 2	Съставен 2
 	Compound Path	Съставен път
@@ -1470,12 +1471,17 @@ file-filter	Flattener presets	Предварителни настройки за
 	Font sources	Източници на шрифтове
 	Font store	Хранилище за шрифтове
 	Font Style:	Стил на шрифта:
+@id	fontPicker.classScript	Калиграфски
+@id	fontPicker.formatVariable	Променлив
 	Fonts in Document	Шрифтове в документа
 	Fonts in Document: {count}	Шрифтове в документа: {count}
 	fonts not copied: {fonts}	некопирани шрифтове: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Шрифтовете, които не са инсталирани, показват мостра, след като отворите прегледа им. Нищо не се изтегля, докато не разрешите.
 	Fonts whose licence doesn't allow embedding are not copied.	Шрифтовете, чийто лиценз не позволява вграждане, не се копират.
 	Fonts you install from Browse go here, for every Craft app.	Тук се появяват шрифтовете, които инсталирате от раздела за разглеждане, за всички приложения Craft.
+@id	fontsBrowse.tabInstalled	Инсталирани
+@id	fontsBrowse.variable	Променлив
+@id	fontsPanel.display	За заглавия
 	For Fractions:	За дробни части:
 	Force	Принудително
 	Forced Line Break	Принудително пренасяне на нов ред
@@ -1671,7 +1677,7 @@ effect	Horizontal	Хоризонтално
 	Horizontal Plane	Хоризонтална равнина
 	Horizontal Scale %	Хоризонтален мащаб %
 	Horizontal:	Хоризонтално:
-	How colours outside the press's gamut are separated.	Как се разделят цветовете извън цветовия обхват на печатната машина.
+	How colors outside the press's gamut are separated.	Как се разделят цветовете извън цветовия обхват на печатната машина.
 	HTML and Images	HTML и изображения
 	Hyphen Limit:	Лимит на тиретата:
 	Hyphenate	Пренасяне на думи
@@ -1759,10 +1765,12 @@ effect	Horizontal	Хоризонтално
 	Insert Whitespace Character	Вмъкване на интервален знак
 	Inserting, deleting and rotating pages	Вмъкване, изтриване и завъртане на страници
 	Inspect Object	Инспектиране на обекта
+	Install	Инсталиране
 	Install for All Apps	Инсталиране за всички приложения
 	Install for Craft Apps Only	Инсталиране само за приложенията Craft
 	Install {family}	Инсталиране на {family}
 	Install {style}	Инсталиране на {style}
+	Installed	Инсталирано
 	Installed from {source}	Инсталирано от {source}
 	Installed on this system	Инсталиран в тази система
 @msg	Installed plug-in {_1}	Инсталирана добавка {_1}
@@ -3168,6 +3176,7 @@ diagnostics	render	рендриране
 	Same file	Същият файл
 	Same item as a later row	Същият елемент като по-късен ред
 	Same size	Същият размер
+	Sample	Мостра
 	Sample Color	Вземане на цвят
 	Sample Color from Screen	Взимане на цвят от екрана
 	Sample Text	Примерен текст

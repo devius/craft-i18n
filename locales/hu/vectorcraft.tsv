@@ -300,7 +300,7 @@
 	All Affected Objects	Az összes érintett objektum
 	All Artwork Above	Az összes fölötte lévő grafika
 	All categories	Összes kategória
-	All colours are within the CMYK gamut	Minden szín a CMYK-színtartományon belül van
+@msg	All colors are within the CMYK gamut	Minden szín a CMYK-színtartományon belül van
 	All in One Folder	Mind egy mappába
 	All on Active Artboard	Az összes az aktív rajztáblán
 	All on Same Layers	Az összes ugyanazokon a rétegeken
@@ -687,7 +687,7 @@ axis	Both	Mindkettő
 @msg	closing needs three anchors	a lezáráshoz három horgonypont kell
 	Clumped	Csomós
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	A CMYK-színek a saját értékükkel nyomtatódnak; kikapcsolva ezek is átmennek a színbeállításokon.
+	CMYK colors print with their own values; off, they go through the color settings too.	A CMYK-színek a saját értékükkel nyomtatódnak; kikapcsolva ezek is átmennek a színbeállításokon.
 	CMYK Equivalents	CMYK-megfelelők
 	CMYK profile in effect	Érvényes CMYK-profil
 	Collapse Panels to Icons	Panelek ikonná csukása
@@ -755,7 +755,7 @@ axis	Both	Mindkettő
 	Complementary 2	Kiegészítő 2
 	Complete	Teljes
 	Complexity:	Összetettség:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	A kompozit színek erre alakulnak át; ha CMYK-profil, a színkivonatok is ezzel készülnek.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	A kompozit színek erre alakulnak át; ha CMYK-profil, a színkivonatok is ezzel készülnek.
 	Compound	Összetett
 	Compound 2	Összetett 2
 	Compound Path	Összetett útvonal
@@ -1460,12 +1460,14 @@ file-filter	Flattener presets	Lapítási előbeállítások
 	Font sources	Betűtípusforrások
 	Font store	Betűtípustár
 	Font Style:	Betűstílus:
+@id	fontPicker.classScript	Írott
 	Fonts in Document	A dokumentum betűtípusai
 	Fonts in Document: {count}	A dokumentum betűtípusai: {count}
 	fonts not copied: {fonts}	nem másolt betűtípusok: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	A nem telepített betűtípusokhoz akkor jelenik meg minta, ha megnyitja az előnézetüket. Amíg nem engedélyezi, semmi sem töltődik le.
 	Fonts whose licence doesn't allow embedding are not copied.	Azokat a betűtípusokat, amelyek licence nem engedi a beágyazást, a program nem másolja.
 	Fonts you install from Browse go here, for every Craft app.	A Tallózás lapról telepített betűtípusok ide kerülnek, minden Craft-alkalmazás számára.
+@id	fontsPanel.display	Címbetű
 	For Fractions:	Törtrészeknél:
 	Force	Kényszerített
 	Forced Line Break	Kényszerített sortörés
@@ -1660,7 +1662,7 @@ effect	Horizontal	Vízszintes
 	Horizontal Plane	Vízszintes sík
 	Horizontal Scale %	Vízszintes méretezés %
 	Horizontal:	Vízszintes:
-	How colours outside the press's gamut are separated.	A nyomdagép színtartományán kívüli színek szétválasztásának módja.
+	How colors outside the press's gamut are separated.	A nyomdagép színtartományán kívüli színek szétválasztásának módja.
 	HTML and Images	HTML és képek
 	Hyphen Limit:	Kötőjelek korlátja:
 	Hyphenate	Elválasztás
@@ -1749,10 +1751,12 @@ effect	Horizontal	Vízszintes
 	Insert Whitespace Character	Térközkarakter beszúrása
 	Inserting, deleting and rotating pages	Oldalak beszúrása, törlése és elforgatása
 	Inspect Object	Objektum vizsgálata
+	Install	Telepítés
 	Install for All Apps	Telepítés minden alkalmazáshoz
 	Install for Craft Apps Only	Telepítés csak a Craft-alkalmazásokhoz
 	Install {family}	{family} telepítése
 	Install {style}	{style} telepítése
+	Installed	Telepítve
 	Installed from {source}	Telepítve innen: {source}
 	Installed on this system	Telepítve ezen a rendszeren
 @msg	Installed plug-in {_1}	Telepített bővítmény: {_1}
@@ -3158,6 +3162,7 @@ diagnostics	render	renderelés
 	Same file	Azonos fájl
 	Same item as a later row	Ugyanaz az elem, mint egy későbbi sorban
 	Same size	Azonos méret
+	Sample	Minta
 	Sample Color	Szín mintavétele
 	Sample Color from Screen	Szín mintavétele a képernyőről
 	Sample Text	Mintaszöveg

@@ -32,6 +32,7 @@ swatch	[Registration]
 	All Affected Objects
 	All categories
 	All Rasterized Regions
+	All Scripts
 	All sources
 	Allow downloads to update
 	Allow font downloads
@@ -147,10 +148,12 @@ swatch	Green
 	Index address
 swatch	Indigo
 	Inserting, deleting and rotating pages
+	Install
 	Install for All Apps
 	Install for Craft Apps Only
 	Install {family}
 	Install {style}
+	Installed
 	Installed from {source}
 	Installed on this system
 	Installing
@@ -243,6 +246,7 @@ swatch	Red
 swatch	Rose
 	Run Length
 swatch	Rust
+	Sample
 	Sample Text
 swatch	Sand
 	Sans serif

@@ -2269,7 +2269,7 @@ axis	Both	كلاهما
 @msg	closing needs three anchors	يحتاج closing إلى ثلاث نقاط إرساء
 	Cluster Width	عرض المجموعة العنقودية
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	تُطبع ألوان CMYK بقيمها الخاصة؛ وعند إيقاف هذا الخيار، تمر عبر إعدادات الألوان أيضًا.
+	CMYK colors print with their own values; off, they go through the color settings too.	تُطبع ألوان CMYK بقيمها الخاصة؛ وعند إيقاف هذا الخيار، تمر عبر إعدادات الألوان أيضًا.
 	CMYK Images	صور CMYK
 @msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB	استُوردت بنظام RGB صور CMYK التي تعذرت قراءة عيناتها بنظام CMYK
 @msg	CMYK JPEG XL images can't be read	تتعذر قراءة صور JPEG XL بنظام CMYK
@@ -2379,7 +2379,7 @@ axis	Both	كلاهما
 	Complete	إكمال
 	Complexity:	التعقيد:
 @msg	composer must be "singleLine", "everyLine", "standardSingleLine" or "standardEveryLine"	يجب أن تكون قيمة composer هي "singleLine" أو "everyLine" أو "standardSingleLine" أو "standardEveryLine"
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	تُحوَّل الألوان المركبة إليه؛ وتُفصل الفواصل اللونية به عندما يكون ملف تعريف CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	تُحوَّل الألوان المركبة إليه؛ وتُفصل الفواصل اللونية به عندما يكون ملف تعريف CMYK.
 	Composite Font	خط مركب
 	Composite Fonts	الخطوط المركبة
 	Composite fonts	الخطوط المركبة
@@ -3547,6 +3547,7 @@ file-filter	Flattener presets	الإعدادات المسبقة للمسطِّح
 	Font store	مخزن الخطوط
 	Font Style	نمط الخط
 	Font Style:	نمط الخط:
+@id	fontPicker.classScript	خط كتابي
 	Fonts added in the last 30 days	الخطوط المضافة خلال آخر 30 يومًا
 	Fonts in Document	الخطوط في المستند
 @msg	fonts must be a list of composite fonts	يجب أن تكون fonts قائمة بالخطوط المركبة
@@ -3556,6 +3557,8 @@ file-filter	Flattener presets	الإعدادات المسبقة للمسطِّح
 	Fonts used in this document	الخطوط المستخدمة في هذا المستند
 	Fonts whose licence doesn't allow embedding are not copied.	لا تُنسخ الخطوط التي لا يسمح ترخيصها بالتضمين.
 	Fonts you install from Browse go here, for every Craft app.	تظهر هنا الخطوط التي تثبّتها من «تصفح»، لكل تطبيقات Craft.
+@id	fontsBrowse.tabInstalled	المثبّتة
+@id	fontsPanel.display	خط العناوين
 	For Fractions	للكسور
 	For Fractions:	للكسور:
 	For you	لك
@@ -3984,7 +3987,7 @@ effect	Horizontal	أفقي
 	Horizontal Scale	المقياس الأفقي
 	Horizontal:	أفقي:
 @msg	horizontalScale	horizontalScale
-	How colours outside the press's gamut are separated.	كيفية فصل الألوان الواقعة خارج نطاق ألوان المطبعة.
+	How colors outside the press's gamut are separated.	كيفية فصل الألوان الواقعة خارج نطاق ألوان المطبعة.
 	HP-GL Options	خيارات HP-GL
 	HP-GL Options Dialog	مربع حوار خيارات HP-GL
 	HSB	HSB

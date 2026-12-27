@@ -260,7 +260,7 @@
 	All	Tutto
 	All Artwork Above	Tutta la grafica soprastante
 	All categories	Tutte le categorie
-	All colours are within the CMYK gamut	Tutti i colori rientrano nella gamma CMYK
+@msg	All colors are within the CMYK gamut	Tutti i colori rientrano nella gamma CMYK
 	All in One Folder	Tutto in una cartella
 	All on Active Artboard	Tutto nella tavola da disegno attiva
 	All on Same Layers	Tutto sugli stessi livelli
@@ -614,7 +614,7 @@ axis	Both	Entrambi
 @msg	closing needs three anchors	per chiudere servono tre punti di ancoraggio
 	Clumped	Raggruppato
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	I colori CMYK vengono stampati con i propri valori; se disattivato, passano anche per le impostazioni colore.
+	CMYK colors print with their own values; off, they go through the color settings too.	I colori CMYK vengono stampati con i propri valori; se disattivato, passano anche per le impostazioni colore.
 	Collapse Panels to Icons	Comprimi pannelli in icone
 	Collapse to Icons	Comprimi in icone
 	Collect for Export	Raccogli per l'esportazione
@@ -675,7 +675,7 @@ axis	Both	Entrambi
 	Compiled script: ask its author for the .jsx file	Script compilato: chiedi il file .jsx al suo autore
 	Complement	Complementare
 	Complexity:	Complessità:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	I colori compositi vengono convertiti in questo profilo; le separazioni lo usano quando è un profilo CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	I colori compositi vengono convertiti in questo profilo; le separazioni lo usano quando è un profilo CMYK.
 	Compound Path	Tracciato composto
 @msg	compound paths can only contain paths	i tracciati composti possono contenere solo tracciati
 	Compress (RLE)	Comprimi (RLE)
@@ -1351,6 +1351,7 @@ file-filter	Flattener presets	Preset di appiattimento
 	Font store	Archivio dei font
 	Font Style:	Stile font:
 	Font:	Font:
+@id	fontPicker.classScript	Corsivo calligrafico
 	Fonts	Font
 	Fonts in Document	Font nel documento
 	Fonts in Document: {count}	Font nel documento: {count}
@@ -1358,6 +1359,8 @@ file-filter	Flattener presets	Preset di appiattimento
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	I font non installati mostrano un campione dopo che ne apri l’anteprima. Non viene scaricato nulla finché non lo consenti.
 	Fonts whose licence doesn't allow embedding are not copied.	I font la cui licenza non consente l'incorporamento non vengono copiati.
 	Fonts you install from Browse go here, for every Craft app.	I font che installi da Sfoglia compaiono qui, per tutte le app Craft.
+@id	fontsBrowse.tabInstalled	Installati
+@id	fontsPanel.display	Per titoli
 	For Fractions:	Per le frazioni:
 	Force	Forza
 	Forced Line Break	Interruzione di riga forzata
@@ -1530,7 +1533,7 @@ axis	Horizontal	Orizzontale
 	Horizontal Plane	Piano orizzontale
 	Horizontal Scale %	% scala orizzontale
 	Horizontal:	Orizzontale:
-	How colours outside the press's gamut are separated.	Modalità di separazione dei colori fuori dalla gamma della macchina da stampa.
+	How colors outside the press's gamut are separated.	Modalità di separazione dei colori fuori dalla gamma della macchina da stampa.
 	Hyphen Limit:	Limite trattini:
 	Hyphenate	Sillaba
 	Hyphenate Capitalized Words	Sillaba parole con iniziale maiuscola
@@ -1614,10 +1617,12 @@ axis	Horizontal	Orizzontale
 	Insert Whitespace Character	Inserisci carattere spazio
 	Inside	Interno
 	Inspect Object	Ispeziona oggetto
+	Install	Installa
 	Install for All Apps	Installa per tutte le app
 	Install for Craft Apps Only	Installa solo per le app Craft
 	Install {family}	Installa {family}
 	Install {style}	Installa {style}
+	Installed	Installato
 	Installed from {source}	Installata da {source}
 	Installed on this system	Installato in questo sistema
 @msg	Installed plug-in {_1}	Plug-in installato: {_1}
@@ -2952,6 +2957,7 @@ diagnostics	render	rendering
 	Same file	Stesso file
 	Same item as a later row	Stessa voce di una riga successiva
 	Same size	Stesse dimensioni
+	Sample	Campione
 	Sample Color	Campiona colore
 	Sample Color from Screen	Campiona colore dallo schermo
 	Sample Text	Testo di esempio

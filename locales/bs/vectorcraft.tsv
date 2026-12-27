@@ -331,7 +331,7 @@ swatch	[Registration]	[Registracija]
 	All Affected Objects	Svi zahvaćeni objekti
 	All Artwork Above	Sav crtež iznad
 	All categories	Sve kategorije
-	All colours are within the CMYK gamut	Sve boje su unutar CMYK gamuta
+@msg	All colors are within the CMYK gamut	Sve boje su unutar CMYK gamuta
 	All in One Folder	Sve u jednom folderu
 	All on Active Artboard	Sve na aktivnoj radnoj ploči
 	All on Same Layers	Sve na istim slojevima
@@ -339,7 +339,7 @@ file-filter	All placeable files	Sve datoteke koje se mogu postaviti
 	All printer's marks	Sve štamparske oznake
 	All Rasterized Regions	Sva rasterizirana područja
 file-filter	All readable files	Sve datoteke koje se mogu pročitati
-	All Scripts	Sve skripte
+	All Scripts	Sva pisma
 	All shortcuts reset to defaults.	Sve prečice su vraćene na zadane.
 	All sources	Svi izvori
 	All Text Objects	Svi tekstualni objekti
@@ -761,7 +761,7 @@ swatch	Chocolate	Čokoladna
 @msg	closing needs three anchors	zatvaranje zahtijeva tri sidra
 	Clumped	Nakupljeno
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK boje se štampaju vlastitim vrijednostima; kad je isključeno, prolaze i kroz postavke boja.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK boje se štampaju vlastitim vrijednostima; kad je isključeno, prolaze i kroz postavke boja.
 	CMYK Equivalents	CMYK ekvivalenti
 	CMYK profile in effect	Važeći CMYK profil
 swatch	Coffee	Kafa
@@ -835,7 +835,7 @@ swatch	Coffee	Kafa
 	Complementary 2	Komplementarne 2
 	Complete	Dovršeno
 	Complexity:	Složenost:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Kompozitne boje se pretvaraju u njega; separacije se razdvajaju njime kad je CMYK profil.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Kompozitne boje se pretvaraju u njega; separacije se razdvajaju njime kad je CMYK profil.
 	Compound	Složeno
 	Compound 2	Složeno 2
 	Compound Path	Složena putanja
@@ -1575,12 +1575,17 @@ file-filter	Flattener presets	Predlošci spljoštavanja
 	Font sources	Izvori fontova
 	Font store	Skladište fontova
 	Font Style:	Stil fonta:
+@id	fontPicker.classScript	Pisani
+@id	fontPicker.formatVariable	Varijabilni
 	Fonts in Document	Fontovi u dokumentu
 	Fonts in Document: {count}	Fontovi u dokumentu: {count}
 	fonts not copied: {fonts}	fontovi nisu kopirani: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Fontovi koji nisu instalirani prikazuju uzorak tek kada otvorite njihov pregled. Ništa se ne preuzima dok to ne dozvolite.
 	Fonts whose licence doesn't allow embedding are not copied.	Fontovi čija licenca ne dozvoljava ugrađivanje ne kopiraju se.
 	Fonts you install from Browse go here, for every Craft app.	Ovdje se nalaze fontovi koje instalirate s kartice Pregledaj, za svaku aplikaciju Craft.
+@id	fontsBrowse.tabInstalled	Instalirani
+@id	fontsBrowse.variable	Varijabilni
+@id	fontsPanel.display	Za naslove
 	For Fractions:	Za razlomke:
 	Force	Prisili
 	Forced Line Break	Prisilni prelom reda
@@ -1787,7 +1792,7 @@ effect	Horizontal	Vodoravno
 	Horizontal Plane	Vodoravna ravan
 	Horizontal Scale %	Vodoravna skala %
 	Horizontal:	Vodoravno:
-	How colours outside the press's gamut are separated.	Kako se razdvajaju boje izvan gamuta štamparije.
+	How colors outside the press's gamut are separated.	Kako se razdvajaju boje izvan gamuta štamparije.
 	HTML and Images	HTML i slike
 	Hyphen Limit:	Ograničenje crtica:
 	Hyphenate	Rastavljaj riječi
@@ -1882,10 +1887,12 @@ swatch	Indigo	Indigo
 	Insert Whitespace Character	Umetni znak razmaka
 	Inserting, deleting and rotating pages	Umetanje, brisanje i rotiranje stranica
 	Inspect Object	Pregledaj objekat
+	Install	Instaliraj
 	Install for All Apps	Instaliraj za sve aplikacije
 	Install for Craft Apps Only	Instaliraj samo za aplikacije Craft
 	Install {family}	Instaliraj {family}
 	Install {style}	Instaliraj {style}
+	Installed	Instalirano
 	Installed from {source}	Instalirano iz izvora {source}
 	Installed on this system	Instalirano na ovom sistemu
 @msg	Installed plug-in {_1}	Instaliran dodatak {_1}
@@ -3360,6 +3367,7 @@ swatch	Rust	Hrđa
 	Same file	Ista datoteka
 	Same item as a later row	Ista stavka kao kasniji red
 	Same size	Ista veličina
+	Sample	Uzorak
 	Sample Color	Uzmi uzorak boje
 	Sample Color from Screen	Uzmi uzorak boje s ekrana
 	Sample Text	Uzorak teksta

@@ -302,7 +302,7 @@ swatch	[Registration]	[Registrasi]
 	All Affected Objects	Semua objek yang terpengaruh
 	All Artwork Above	Semua karya seni di atas
 	All categories	Semua kategori
-	All colours are within the CMYK gamut	Semua warna berada dalam gamut CMYK
+@msg	All colors are within the CMYK gamut	Semua warna berada dalam gamut CMYK
 	All in One Folder	Semua dalam satu folder
 	All on Active Artboard	Semua di artboard aktif
 	All on Same Layers	Semua di lapisan yang sama
@@ -310,7 +310,7 @@ file-filter	All placeable files	Semua berkas yang dapat ditempatkan
 	All printer's marks	Semua marka cetak
 	All Rasterized Regions	Semua area yang dirasterisasi
 file-filter	All readable files	Semua berkas yang dapat dibaca
-	All Scripts	Semua skrip
+	All Scripts	Semua aksara
 	All shortcuts reset to defaults.	Semua pintasan diatur ulang ke default.
 	All sources	Semua sumber
 	All Text Objects	Semua objek teks
@@ -705,7 +705,7 @@ swatch	Chocolate	Cokelat pekat
 @msg	closing needs three anchors	penutupan memerlukan tiga jangkar
 	Clumped	Bergerombol
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	Warna CMYK dicetak dengan nilainya sendiri; bila nonaktif, warna tetap melalui pengaturan warna.
+	CMYK colors print with their own values; off, they go through the color settings too.	Warna CMYK dicetak dengan nilainya sendiri; bila nonaktif, warna tetap melalui pengaturan warna.
 	CMYK Equivalents	Padanan CMYK
 	CMYK profile in effect	Profil CMYK yang berlaku
 swatch	Coffee	Kopi
@@ -776,7 +776,7 @@ swatch	Coffee	Kopi
 	Complementary 2	Komplementer 2
 	Complete	Lengkap
 	Complexity:	Kompleksitas:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Warna komposit dikonversi ke profil ini; separasi memisah dengannya bila merupakan profil CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Warna komposit dikonversi ke profil ini; separasi memisah dengannya bila merupakan profil CMYK.
 	Compound	Campuran
 	Compound 2	Campuran 2
 	Compound Path	Jalur majemuk
@@ -1494,12 +1494,14 @@ file-filter	Flattener presets	Preset perata
 	Font sources	Sumber font
 	Font store	Penyimpanan font
 	Font Style:	Gaya font:
+@id	fontPicker.classScript	Kaligrafis
 	Fonts in Document	Font dalam dokumen
 	Fonts in Document: {count}	Font dalam dokumen: {count}
 	fonts not copied: {fonts}	font tidak disalin: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Font yang belum terpasang menampilkan contoh setelah Anda melihat pratinjaunya. Tidak ada yang diunduh sampai Anda mengizinkannya.
 	Fonts whose licence doesn't allow embedding are not copied.	Font yang lisensinya tidak mengizinkan penyematan tidak disalin.
 	Fonts you install from Browse go here, for every Craft app.	Font yang Anda pasang dari Telusuri muncul di sini, untuk semua aplikasi Craft.
+@id	fontsPanel.display	Untuk judul
 	For Fractions:	Untuk pecahan:
 	Force	Paksa
 	Forced Line Break	Putus baris paksa
@@ -1698,7 +1700,7 @@ effect	Horizontal	Horizontal
 	Horizontal Plane	Bidang horizontal
 	Horizontal Scale %	Skala horizontal %
 	Horizontal:	Horizontal:
-	How colours outside the press's gamut are separated.	Cara warna di luar gamut mesin cetak dipisahkan.
+	How colors outside the press's gamut are separated.	Cara warna di luar gamut mesin cetak dipisahkan.
 	HTML and Images	HTML dan gambar
 	Hue	Rona
 	Hyphen Limit:	Batas tanda hubung:
@@ -1789,10 +1791,12 @@ swatch	Indigo	Indigo
 	Inserting, deleting and rotating pages	Menyisipkan, menghapus, dan memutar halaman
 	Inside	Di dalam
 	Inspect Object	Periksa objek
+	Install	Pasang
 	Install for All Apps	Pasang untuk Semua Aplikasi
 	Install for Craft Apps Only	Pasang Hanya untuk Aplikasi Craft
 	Install {family}	Pasang {family}
 	Install {style}	Pasang {style}
+	Installed	Terpasang
 	Installed from {source}	Terpasang dari {source}
 	Installed on this system	Terpasang di sistem ini
 @msg	Installed plug-in {_1}	Berhasil memasang plug-in {_1}
@@ -3208,6 +3212,7 @@ swatch	Rust	Karat
 	Same file	File yang sama
 	Same item as a later row	Item yang sama dengan baris selanjutnya
 	Same size	Ukuran yang sama
+	Sample	Contoh
 	Sample Color	Sampel warna
 	Sample Color from Screen	Ambil warna dari layar
 	Sample Text	Teks Contoh

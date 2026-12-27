@@ -15,6 +15,7 @@
 	Add a source	Legg til en kilde
 	Added. It downloads once downloads are allowed.	Lagt til. Kilden lastes ned når nedlastinger er tillatt.
 	All categories	Alle kategorier
+	All Scripts	Alle skriftsystemer
 	All sources	Alle kilder
 	Allow downloads to update	Tillat nedlastinger for å oppdatere
 	Allow font downloads	Tillat nedlasting av skrifter
@@ -41,18 +42,24 @@
 	Downloads stay allowed until you turn them off.	Nedlastinger er tillatt til du slår dem av.
 	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	Alle Craft-apper bruker skriftene i skriftlageret. Systemskrifter legges til og fjernes med systemets egne skriftverktøy.
 	Families	Skriftfamilier
+	Font Details	Skriftdetaljer
 	Font previews are unavailable	Forhåndsvisning av skrifter er ikke tilgjengelig
 	Font sources	Skriftkilder
 	Font store	Skriftlager
+@id	fontPicker.classScript	Skriveskrift
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Skrifter som ikke er installert, viser en prøve når du har forhåndsvist dem. Ingenting lastes ned før du tillater det.
 	Fonts you install from Browse go here, for every Craft app.	Skrifter du installerer fra «Bla gjennom», havner her, for alle Craft-apper.
+@id	fontsBrowse.tabInstalled	Installerte
+@id	fontsPanel.display	Displayskrift
 	From each font's source, only when you install or preview a font.	Fra kilden til hver skrift, og bare når du installerer eller forhåndsviser en skrift.
 	Handwriting	Håndskrift
 	Index address	Indeksadresse
+	Install	Installer
 	Install for All Apps	Installer for alle apper
 	Install for Craft Apps Only	Installer bare for Craft-apper
 	Install {family}	Installer {family}
 	Install {style}	Installer {style}
+	Installed	Installert
 	Installed from {source}	Installert fra {source}
 	Installed on this system	Installert på dette systemet
 	Installing	Installerer
@@ -85,6 +92,7 @@
 	Remove…	Fjern…
 	Removing	Fjerner
 	Retry	Prøv igjen
+	Sample	Prøve
 	Sample Text	Prøvetekst
 	Sans serif	Seriffløs
 	Script	Skriftsystem

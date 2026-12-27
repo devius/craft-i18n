@@ -307,7 +307,7 @@ swatch	[Registration]	[Passers]
 	All Affected Objects	Alle beïnvloede objecten
 	All Artwork Above	Alle artwork erboven
 	All categories	Alle categorieën
-	All colours are within the CMYK gamut	Alle kleuren vallen binnen het CMYK-gamut
+@msg	All colors are within the CMYK gamut	Alle kleuren vallen binnen het CMYK-gamut
 	All in One Folder	Alles in één map
 	All on Active Artboard	Alles op actieve tekengebied
 	All on Same Layers	Alles op dezelfde lagen
@@ -315,7 +315,7 @@ file-filter	All placeable files	Alle plaatsbare bestanden
 	All printer's marks	Alle drukkerstekens
 	All Rasterized Regions	Alle gerasterde gebieden
 file-filter	All readable files	Alle leesbare bestanden
-	All Scripts	Alle scripts
+	All Scripts	Alle schriften
 	All shortcuts reset to defaults.	Alle sneltoetsen zijn teruggezet op de standaardwaarden.
 	All sources	Alle bronnen
 	All Text Objects	Alle tekstobjecten
@@ -703,7 +703,7 @@ swatch	Chocolate	Chocoladebruin
 @msg	closing needs three anchors	voor sluiten zijn drie ankers nodig
 	Clumped	Klonterig
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK-kleuren drukken af met hun eigen waarden; uitgeschakeld gaan ze ook door de kleurinstellingen.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK-kleuren drukken af met hun eigen waarden; uitgeschakeld gaan ze ook door de kleurinstellingen.
 	CMYK Equivalents	CMYK-equivalenten
 	CMYK profile in effect	Toegepast CMYK-profiel
 swatch	Coffee	Koffie
@@ -772,7 +772,7 @@ swatch	Coffee	Koffie
 	Complementary 2	Complementair 2
 	Complete	Compleet
 	Complexity:	Complexiteit:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Composietkleuren worden ernaar geconverteerd; separaties worden ermee gescheiden als het een CMYK-profiel is.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Composietkleuren worden ernaar geconverteerd; separaties worden ermee gescheiden als het een CMYK-profiel is.
 	Compound	Samengesteld
 	Compound 2	Samengesteld 2
 	Compound Path	Samengesteld pad
@@ -1483,12 +1483,16 @@ file-filter	Flattener presets	Afvlakvoorinstellingen
 	Font sources	Lettertypebronnen
 	Font store	Lettertypeopslag
 	Font Style:	Letterstijl:
+@id	fontPicker.classScript	Schrijfletter
+@id	fontPicker.formatVariable	Variabel
 	Fonts in Document	Lettertypen in document
 	Fonts in Document: {count}	Lettertypen in document: {count}
 	fonts not copied: {fonts}	niet gekopieerde lettertypen: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Lettertypen die niet geïnstalleerd zijn, tonen een voorbeeldtekst zodra je er een voorbeeld van bekijkt. Er wordt niets gedownload totdat je dat toestaat.
 	Fonts whose licence doesn't allow embedding are not copied.	Lettertypen waarvan de licentie insluiten niet toestaat, worden niet gekopieerd.
 	Fonts you install from Browse go here, for every Craft app.	Lettertypen die je via „Bladeren” installeert, komen hier te staan, voor elke Craft-app.
+@id	fontsBrowse.variable	Variabel
+@id	fontsPanel.display	Voor koppen
 	For Fractions:	Voor breuken:
 	Force	Forceren
 	Forced Line Break	Gedwongen regeleinde
@@ -1686,7 +1690,7 @@ effect	Horizontal	Horizontaal
 	Horizontal Plane	Horizontaal vlak
 	Horizontal Scale %	Horizontale schaal %
 	Horizontal:	Horizontaal:
-	How colours outside the press's gamut are separated.	Hoe kleuren buiten het gamut van de drukpers worden gescheiden.
+	How colors outside the press's gamut are separated.	Hoe kleuren buiten het gamut van de drukpers worden gescheiden.
 	HTML and Images	HTML en afbeeldingen
 	Hyphen Limit:	Afbreeklimiet:
 	Hyphenate	Afbreken
@@ -1776,10 +1780,12 @@ swatch	Indigo	Indigo
 	Insert Whitespace Character	Witruimteteken invoegen
 	Inserting, deleting and rotating pages	Pagina's invoegen, verwijderen en roteren
 	Inspect Object	Object inspecteren
+	Install	Installeren
 	Install for All Apps	Installeren voor alle apps
 	Install for Craft Apps Only	Alleen voor Craft-apps installeren
 	Install {family}	{family} installeren
 	Install {style}	{style} installeren
+	Installed	Geïnstalleerd
 	Installed from {source}	Geïnstalleerd uit {source}
 	Installed on this system	Op dit systeem geïnstalleerd
 @msg	Installed plug-in {_1}	Plug-in {_1} geïnstalleerd
@@ -3189,6 +3195,7 @@ swatch	Rust	Roest
 	Same file	Zelfde bestand
 	Same item as a later row	Zelfde item als een latere rij
 	Same size	Zelfde grootte
+	Sample	Voorbeeldtekst
 	Sample Color	Kleur bemonsteren
 	Sample Color from Screen	Kleur van het scherm opnemen
 	Sample Text	Voorbeeldtekst
