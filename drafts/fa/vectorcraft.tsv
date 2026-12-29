@@ -1916,6 +1916,7 @@ swatch	Aqua
 	Arrowheads:
 @msg	arrowScale must be [start, end]
 	Art
+page-box	Art
 	Art & Illustration
 	Art and Bright Colors
 	Art box
@@ -2198,6 +2199,7 @@ swatch	Black
 	Blade Offset (mm):
 	BLANK DOCUMENT PRESETS
 	Bleed
+page-box	Bleed
 @msg	bleed must be 0–{MAX_BLEED} pt: a number, [top, bottom, left, right] or {{top, bottom, left, right}}
 	Bleed:
 	Bleeds
@@ -2248,6 +2250,7 @@ axis	Both
 	Bottom-Justified Tab
 	Bottom-to-Bottom Leading
 	Bounding Box
+page-box	Bounding Box
 	Bounds
 	Bounds (Fill Proportionally)
 	Bounds (Fit Proportionally)
@@ -2722,7 +2725,7 @@ swatch	Chocolate
 @msg	CMX pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard
 @msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out
 	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.
+	CMYK colors print with their own values; off, they go through the color settings too.
 	CMYK Equivalents
 	CMYK Images
 @msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB
@@ -2879,7 +2882,7 @@ swatch	Coffee
 	Complexity:
 @msg	composer must be "singleLine" or "everyLine"
 @msg	composer must be "singleLine", "everyLine", "standardSingleLine" or "standardEveryLine"
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.
 	Composite Font
 	Composite Fonts
 	Composite fonts
@@ -3165,6 +3168,7 @@ swatch	Copper
 	Crisp
 	CRLF (Windows)
 	Croatian
+page-box	Crop
 @msg	crop `{_1}`: only PDF pages have art, trim, bleed and media boxes; use "crop" or "bounding"
 	Crop Box
 	Crop Image
@@ -5008,7 +5012,7 @@ effect	Horizontal
 	Horizontal Stripes
 	Horizontal:
 @msg	horizontalScale
-	How colours outside the press's gamut are separated.
+	How colors outside the press's gamut are separated.
 	How far an arrow key moves the selection; with Shift, it moves ten times as far.
 	How far right and down Paste moves the copy when it is given no position, as from a script; Paste in the app centers it in the view.
 	How hold shortcuts work
@@ -5976,6 +5980,7 @@ digits	Malayalam
 	Measurement Labels
 	Measures objects with their strokes and shape-changing effects for size, position and alignment; shadows, glows and blurs are not measured.
 	Media
+page-box	Media
 	Media Controls
 	Media Length (mm):
 	Media Width (mm):
@@ -11449,6 +11454,7 @@ file-filter	Tracing presets
 	Triangle to Bar
 	Triangles
 	Trim
+page-box	Trim
 	Trim at Crossings
 	Trim at Crossings Tool
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.

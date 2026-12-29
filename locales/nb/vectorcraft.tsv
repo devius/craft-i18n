@@ -15,13 +15,17 @@
 	Add a source	Legg til en kilde
 	Added. It downloads once downloads are allowed.	Lagt til. Kilden lastes ned når nedlastinger er tillatt.
 	All categories	Alle kategorier
+	All Scripts	Alle skriftsystemer
 	All sources	Alle kilder
 	Allow downloads to update	Tillat nedlastinger for å oppdatere
 	Allow font downloads	Tillat nedlasting av skrifter
 	Alphabet	Alfabet
 	Any language	Alle språk
 	Any script	Alle skriftsystemer
+page-box	Art	Grafikk
 	Available to all apps	Tilgjengelig for alle apper
+page-box	Bleed	Utfall
+page-box	Bounding Box	Avgrensningsboks
 	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	Får ikke kontakt med forhåndsvisningsserveren {server}: {error}. Kontroller adressen i Innstillinger → Avansert.
 	Changed since added	Endret siden den ble lagt til
 	Clear Filters	Fjern filtre
@@ -33,6 +37,7 @@
 	Couldn't update system fonts	Kunne ikke oppdatere systemskrifter
 	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager laster ned {family} ({size}) fra {host}, serveren til {source}, en kilde du har lagt til, og kontrollerer hver fil før den brukes.
 	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager laster ned {family} ({size}) fra {source} og kontrollerer hver fil før den brukes.
+page-box	Crop	Beskjæring
 	Designed by {designer}	Utformet av {designer}
 	Download from {source}?	Vil du laste ned fra {source}?
 	Downloading	Laster ned
@@ -41,18 +46,24 @@
 	Downloads stay allowed until you turn them off.	Nedlastinger er tillatt til du slår dem av.
 	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	Alle Craft-apper bruker skriftene i skriftlageret. Systemskrifter legges til og fjernes med systemets egne skriftverktøy.
 	Families	Skriftfamilier
+	Font Details	Skriftdetaljer
 	Font previews are unavailable	Forhåndsvisning av skrifter er ikke tilgjengelig
 	Font sources	Skriftkilder
 	Font store	Skriftlager
+@id	fontPicker.classScript	Skriveskrift
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Skrifter som ikke er installert, viser en prøve når du har forhåndsvist dem. Ingenting lastes ned før du tillater det.
 	Fonts you install from Browse go here, for every Craft app.	Skrifter du installerer fra «Bla gjennom», havner her, for alle Craft-apper.
+@id	fontsBrowse.tabInstalled	Installerte
+@id	fontsPanel.display	Displayskrift
 	From each font's source, only when you install or preview a font.	Fra kilden til hver skrift, og bare når du installerer eller forhåndsviser en skrift.
 	Handwriting	Håndskrift
 	Index address	Indeksadresse
+	Install	Installer
 	Install for All Apps	Installer for alle apper
 	Install for Craft Apps Only	Installer bare for Craft-apper
 	Install {family}	Installer {family}
 	Install {style}	Installer {style}
+	Installed	Installert
 	Installed from {source}	Installert fra {source}
 	Installed on this system	Installert på dette systemet
 	Installing	Installerer
@@ -65,6 +76,7 @@
 	Loading…	Laster…
 	Looking for installed fonts…	Ser etter installerte skrifter…
 	Make available to all apps	Gjør tilgjengelig for alle apper
+page-box	Media	Medium
 	Monospace	Fast bredde
 	No fonts match	Ingen skrifter samsvarer
 	No installed fonts match	Ingen installerte skrifter samsvarer
@@ -85,6 +97,7 @@
 	Remove…	Fjern…
 	Removing	Fjerner
 	Retry	Prøv igjen
+	Sample	Prøve
 	Sample Text	Prøvetekst
 	Sans serif	Seriffløs
 	Script	Skriftsystem
@@ -102,6 +115,7 @@
 	The source couldn't be added: {error}	Kunne ikke legge til kilden: {error}
 	The source couldn't be removed: {error}	Kunne ikke fjerne kilden: {error}
 	This family comes from a source you added. Craft doesn't review it.	Denne familien kommer fra en kilde du har lagt til. Craft gjennomgår den ikke.
+page-box	Trim	Ferdig format
 	Try Again	Prøv igjen
 	Try another name.	Prøv et annet navn.
 	Unavailable	Ikke tilgjengelig

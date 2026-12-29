@@ -290,7 +290,7 @@ swatch	[Registration]	[맞춰찍기]
 	All Affected Objects	영향받는 모든 개체
 	All Artwork Above	위의 모든 아트워크
 	All categories	모든 범주
-	All colours are within the CMYK gamut	모든 색상이 CMYK 색상 범위 안에 있습니다
+@msg	All colors are within the CMYK gamut	모든 색상이 CMYK 색상 범위 안에 있습니다
 	All in One Folder	모두 폴더 하나에
 	All on Active Artboard	활성 아트보드의 모두
 	All on Same Layers	같은 레이어의 모두
@@ -298,7 +298,7 @@ file-filter	All placeable files	가져올 수 있는 모든 파일
 	All printer's marks	모든 인쇄 표시
 	All Rasterized Regions	모든 래스터화 영역
 file-filter	All readable files	읽을 수 있는 모든 파일
-	All Scripts	모든 스크립트
+	All Scripts	모든 문자 체계
 	All sources	모든 소스
 	All Text Objects	모든 문자 개체
 	All the art	모든 아트워크
@@ -384,6 +384,7 @@ swatch	Aqua	아쿠아
 	Arrow	Arrow
 	Arrowheads:	화살촉:
 	Art	아트워크
+page-box	Art	아트워크
 	Art & Illustration	아트 및 일러스트레이션
 	Art Brush Options	아트 브러시 옵션
 	Art using a deleted global swatch keeps its colour.	삭제된 글로벌 견본을 사용한 아트워크는 색상을 유지합니다.
@@ -474,6 +475,7 @@ swatch	Black	검정
 	Black Outline	검은 윤곽선
 	BLANK DOCUMENT PRESETS	빈 문서 프리셋
 	Bleed	도련
+page-box	Bleed	도련
 	Bleed:	도련:
 	Bleeds	도련
 	Blend	블렌드
@@ -501,6 +503,7 @@ axis	Both	양쪽
 	Bottom-to-Bottom Leading	아래쪽 기준 행간
 	Bottom:	아래:
 	Bounding Box	경계 상자
+page-box	Bounding Box	경계 상자
 	Bounds	경계
 	Bounds (Fill Proportionally)	경계(비율 유지하여 채우기)
 	Bounds (Fit Proportionally)	경계(비율 유지하여 맞추기)
@@ -675,7 +678,7 @@ swatch	Chocolate	초콜릿색
 @msg	closing needs three anchors	닫으려면 앵커가 세 개 필요합니다
 	Clumped	뭉침
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK 색상은 자체 값으로 인쇄되며, 끄면 색상 설정도 거칩니다.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK 색상은 자체 값으로 인쇄되며, 끄면 색상 설정도 거칩니다.
 	CMYK Equivalents	CMYK 대응 색상
 	CMYK profile in effect	적용 중인 CMYK 프로파일
 swatch	Coffee	커피색
@@ -745,7 +748,7 @@ swatch	Coffee	커피색
 	Complementary 2	보색 2
 	Complete	전체
 	Complexity:	복잡도:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	합성 색상은 이 프로필로 변환되며, CMYK 프로필이면 분판에도 사용됩니다.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	합성 색상은 이 프로필로 변환되며, CMYK 프로필이면 분판에도 사용됩니다.
 	Compound	복합
 	Compound 2	복합 2
 	Compound Path	컴파운드 패스
@@ -885,6 +888,7 @@ swatch	Copper	구리색
 	Created	만든 날짜
 	Created:	만든 날짜:
 	CRLF (Windows)	CRLF (Windows)
+page-box	Crop	자르기
 	Crop Image	이미지 자르기
 	Crop Marks	자르기 표시
 	Crop To	자르기 대상
@@ -1447,12 +1451,16 @@ file-filter	Flattener presets	병합 프리셋
 	Font sources	글꼴 소스
 	Font store	글꼴 저장소
 	Font Style:	글꼴 스타일:
+@id	fontPicker.classScript	필기체
+@id	fontPicker.formatVariable	가변
 	Fonts in Document	문서의 글꼴
 	Fonts in Document: {count}	문서의 글꼴: {count}
 	fonts not copied: {fonts}	복사되지 않은 글꼴: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	설치되지 않은 글꼴은 미리 보기를 하면 견본이 표시됩니다. 허용하기 전에는 아무것도 다운로드하지 않습니다.
 	Fonts whose licence doesn't allow embedding are not copied.	라이선스상 포함이 허용되지 않는 글꼴은 복사되지 않습니다.
 	Fonts you install from Browse go here, for every Craft app.	‘찾아보기’에서 설치한 글꼴이 여기에 표시되며 모든 Craft 앱에서 사용할 수 있습니다.
+@id	fontsBrowse.variable	가변
+@id	fontsPanel.display	제목용
 	For Fractions:	나머지 처리:
 	Force	강제
 	Forced Line Break	강제 줄 바꿈
@@ -1643,7 +1651,7 @@ effect	Horizontal	가로
 	Horizontal Plane	수평면
 	Horizontal Scale %	가로 비율 %
 	Horizontal:	가로:
-	How colours outside the press's gamut are separated.	프레스의 색상 영역을 벗어난 색상을 분리하는 방식입니다.
+	How colors outside the press's gamut are separated.	프레스의 색상 영역을 벗어난 색상을 분리하는 방식입니다.
 	HTML and Images	HTML 및 이미지
 	Hyphen Limit:	연속 하이픈 제한:
 	Hyphenate	하이픈 넣기
@@ -1733,10 +1741,12 @@ swatch	Indigo	남색
 	Insert Whitespace Character	공백 문자 삽입
 	Inserting, deleting and rotating pages	페이지 삽입, 삭제 및 회전
 	Inspect Object	개체 검사
+	Install	설치
 	Install for All Apps	모든 앱용으로 설치
 	Install for Craft Apps Only	Craft 앱 전용으로 설치
 	Install {family}	{family} 설치
 	Install {style}	{style} 설치
+	Installed	설치됨
 	Installed from {source}	{source}에서 설치됨
 	Installed on this system	이 시스템에 설치됨
 @msg	Installed plug-in {_1}	플러그인 {_1}을(를) 설치했습니다
@@ -2050,6 +2060,7 @@ swatch	Magenta	마젠타
 @msg	Measured segment no longer exists	측정한 세그먼트가 더 이상 없습니다
 	Measurement Labels	측정 레이블
 	Media	미디어
+page-box	Media	미디어
 	Medium	중간
 	Medium (150 ppi)	보통 (150 ppi)
 	Medium Dark	약간 어둡게
@@ -3123,6 +3134,7 @@ swatch	Rust	녹슨 갈색
 	Same file	동일 파일
 	Same item as a later row	뒤의 행과 같은 항목
 	Same size	동일 크기
+	Sample	견본
 	Sample Color	색상 샘플링
 	Sample Color from Screen	화면에서 색상 추출
 	Sample Text	견본 텍스트
@@ -3964,6 +3976,7 @@ file-filter	Templates	템플릿
 	Triad 2	3색 조화 2
 	Triad 3	3색 조화 3
 	Trim	트림
+page-box	Trim	재단
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	모양새 확장 시 가려진 지오메트리를 잘라냅니다. 라이브 미리 보기는 전체 표면을 유지합니다. 투명한 페인트와 가시성 한도를 넘는 표면은 모든 면을 유지합니다.
 	Trim mark weight:	재단선 두께:
 	Trim marks	재단 표시

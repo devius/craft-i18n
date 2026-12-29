@@ -15,13 +15,17 @@
 	Add a source	Kaynak ekle
 	Added. It downloads once downloads are allowed.	Eklendi. İndirmelere izin verildiğinde indirilecek.
 	All categories	Tüm kategoriler
+	All Scripts	Tüm yazı sistemleri
 	All sources	Tüm kaynaklar
 	Allow downloads to update	Güncellemek için indirmelere izin verin
 	Allow font downloads	Yazı tipi indirmelerine izin ver
 	Alphabet	Alfabe
 	Any language	Herhangi bir dil
 	Any script	Herhangi bir yazı sistemi
+page-box	Art	Çizim
 	Available to all apps	Tüm uygulamalarda kullanılabilir
+page-box	Bleed	Taşma payı
+page-box	Bounding Box	Sınırlayıcı kutu
 	Can't reach the preview server {server}: {error}. Check the address in Settings → Advanced.	{server} önizleme sunucusuna ulaşılamıyor: {error}. Ayarlar → Gelişmiş bölümündeki adresi denetleyin.
 	Changed since added	Eklendikten sonra değişti
 	Clear Filters	Filtreleri Temizle
@@ -33,6 +37,7 @@
 	Couldn't update system fonts	Sistem yazı tipleri güncellenemedi
 	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager, {family} yazı tipini ({size}) eklediğiniz {source} kaynağının sunucusu olan {host} üzerinden indirir ve her dosyayı kullanmadan önce denetler.
 	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager, {family} yazı tipini ({size}) {source} kaynağından indirir ve her dosyayı kullanmadan önce denetler.
+page-box	Crop	Kırpma
 	Designed by {designer}	Tasarım: {designer}
 	Download from {source}?	{source} kaynağından indirilsin mi?
 	Downloading	İndiriliyor
@@ -44,15 +49,19 @@
 	Font previews are unavailable	Yazı tipi önizlemeleri kullanılamıyor
 	Font sources	Yazı tipi kaynakları
 	Font store	Yazı tipi deposu
+@id	fontPicker.classScript	Kaligrafik
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Yüklü olmayan yazı tipleri, önizlediğinizde bir örnek gösterir. Siz izin verene kadar hiçbir şey indirilmez.
 	Fonts you install from Browse go here, for every Craft app.	Göz at sekmesinden yüklediğiniz yazı tipleri, tüm Craft uygulamalarında kullanılmak üzere buraya gelir.
+@id	fontsPanel.display	Başlık yazısı
 	From each font's source, only when you install or preview a font.	Her yazı tipinin kendi kaynağından ve yalnızca bir yazı tipini yüklediğinizde veya önizlediğinizde.
 	Handwriting	El yazısı
 	Index address	Dizin adresi
+	Install	Yükle
 	Install for All Apps	Tüm Uygulamalar İçin Yükle
 	Install for Craft Apps Only	Yalnızca Craft Uygulamaları İçin Yükle
 	Install {family}	{family} yazı tipini yükle
 	Install {style}	{style} stilini yükle
+	Installed	Yüklü
 	Installed from {source}	Yüklendiği kaynak: {source}
 	Installed on this system	Bu sistemde yüklü
 	Installing	Yükleniyor
@@ -65,6 +74,7 @@
 	Loading…	Yükleniyor…
 	Looking for installed fonts…	Yüklü yazı tipleri aranıyor…
 	Make available to all apps	Tüm uygulamalarda kullanılabilir yap
+page-box	Media	Ortam
 	Monospace	Eş aralıklı
 	No fonts match	Eşleşen yazı tipi yok
 	No installed fonts match	Eşleşen yüklü yazı tipi yok
@@ -85,6 +95,7 @@
 	Remove…	Kaldır…
 	Removing	Kaldırılıyor
 	Retry	Yeniden dene
+	Sample	Örnek
 	Sample Text	Örnek Metin
 	Sans serif	Tırnaksız
 	Script	Yazı sistemi
@@ -102,6 +113,7 @@
 	The source couldn't be added: {error}	Kaynak eklenemedi: {error}
 	The source couldn't be removed: {error}	Kaynak kaldırılamadı: {error}
 	This family comes from a source you added. Craft doesn't review it.	Bu aile, eklediğiniz bir kaynaktan geliyor. Craft bu aileyi incelemez.
+page-box	Trim	Kesim
 	Try Again	Yeniden Dene
 	Try another name.	Başka bir ad deneyin.
 	Unavailable	Kullanılamıyor

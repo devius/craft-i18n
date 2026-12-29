@@ -265,7 +265,7 @@
 	Alignment Guides	Ausrichtungshilfslinien
 	All Artwork Above	Gesamte Grafik darüber
 	All categories	Alle Kategorien
-	All colours are within the CMYK gamut	Alle Farben liegen im CMYK-Farbumfang
+@msg	All colors are within the CMYK gamut	Alle Farben liegen im CMYK-Farbumfang
 	All in One Folder	Alles in einem Ordner
 	All on Active Artboard	Alles auf der aktiven Zeichenfläche
 	All on Same Layers	Alles auf denselben Ebenen
@@ -352,6 +352,7 @@ file-filter	All readable files	Alle lesbaren Dateien
 	Arrow	Arrow
 	Arrowheads:	Pfeilspitzen:
 	Art	Bild
+page-box	Art	Grafik
 	Art Brush Options	Optionen für Bildpinsel
 	Art using a deleted global swatch keeps its colour.	Grafiken, die ein gelöschtes globales Farbfeld verwenden, behalten ihre Farbe.
 	Artboard Options	Zeichenflächenoptionen
@@ -437,6 +438,7 @@ file-filter	All readable files	Alle lesbaren Dateien
 	Black and White Logo	Schwarzweißlogo
 	BLANK DOCUMENT PRESETS	VORGABEN FÜR LEERE DOKUMENTE
 	Bleed	Anschnitt
+page-box	Bleed	Anschnitt
 	Bleed:	Anschnitt:
 	Bleeds	Anschnitt
 	Blend	Angleichen
@@ -461,6 +463,7 @@ axis	Both	Beide
 	Bottom Right:	Unten rechts:
 	Bottom to Top	Von unten nach oben
 	Bottom-to-Bottom Leading	Zeilenabstand von Unterkante zu Unterkante
+page-box	Bounding Box	Begrenzungsrahmen
 	Bounds	Begrenzung
 	Bounds (Fill Proportionally)	Begrenzung (proportional füllen)
 	Bounds (Fit Proportionally)	Begrenzung (proportional einpassen)
@@ -481,6 +484,7 @@ axis	Both	Beide
 	Bristle Density:	Borstendichte:
 	Bristle Length:	Borstenlänge:
 	Bristle Thickness:	Borstenstärke:
+	Browse	Durchsuchen
 	Browser	Browser
 	Brush Affects:	Pinsel wirkt auf:
 	Brush Definition	Pinseldefinition
@@ -526,6 +530,7 @@ axis	Both	Beide
 3d	Cap	Deckflächen
 	Cap:	Abschluss:
 	Capture Data Set	Datensatz erfassen
+	Category	Kategorie
 	Center Artwork	Grafik zentrieren
 	Center on Artboard	Auf Zeichenfläche zentrieren
 	Center-Justified Tab	Zentrierter Tabulator
@@ -619,7 +624,7 @@ axis	Both	Beide
 	Closing bracket with no opening one	Schließende Klammer ohne öffnende
 @msg	closing needs three anchors	zum Schließen sind drei Ankerpunkte nötig
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK-Farben werden mit ihren eigenen Werten gedruckt; ist die Option aus, durchlaufen auch sie die Farbeinstellungen.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK-Farben werden mit ihren eigenen Werten gedruckt; ist die Option aus, durchlaufen auch sie die Farbeinstellungen.
 	CMYK Equivalents	CMYK-Entsprechungen
 	CMYK profile in effect	Geltendes CMYK-Profil
 	Collapse Panels to Icons	Bedienfelder auf Symbole minimieren
@@ -681,7 +686,7 @@ axis	Both	Beide
 	Compiled script: ask its author for the .jsx file	Kompiliertes Skript: Bitten Sie den Autor um die .jsx-Datei
 	Complement	Komplementär
 	Complexity:	Komplexität:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Composite-Farben werden in dieses Profil konvertiert; Separationen werden damit erzeugt, wenn es ein CMYK-Profil ist.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Composite-Farben werden in dieses Profil konvertiert; Separationen werden damit erzeugt, wenn es ein CMYK-Profil ist.
 	Compound Path	Zusammengesetzter Pfad
 @msg	compound paths can only contain paths	zusammengesetzte Pfade können nur Pfade enthalten
 	Compress (RLE)	Komprimieren (RLE)
@@ -810,6 +815,7 @@ axis	Both	Beide
 	Create:	Erstellen:
 	Created	Erstellt
 	Created:	Erstellt:
+page-box	Crop	Zuschnitt
 	Crop Image	Bild beschneiden
 	Crop Marks	Schnittmarken
 	Crop To	Beschneiden auf
@@ -1350,12 +1356,16 @@ file-filter	Flattener presets	Reduzierungsvorgaben
 	Font sources	Schriftquellen
 	Font store	Schriftenspeicher
 	Font Style:	Schriftschnitt:
+@id	fontPicker.classScript	Schreibschrift
+@id	fontPicker.formatVariable	Variabel
 	Fonts in Document	Schriften im Dokument
 	Fonts in Document: {count}	Schriften im Dokument: {count}
 	fonts not copied: {fonts}	nicht kopierte Schriften: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Nicht installierte Schriften zeigen ein Muster, sobald Sie ihre Vorschau aufrufen. Ohne Ihre Erlaubnis wird nichts heruntergeladen.
 	Fonts whose licence doesn't allow embedding are not copied.	Schriften, deren Lizenz das Einbetten nicht erlaubt, werden nicht kopiert.
 	Fonts you install from Browse go here, for every Craft app.	Schriften, die Sie über „Durchsuchen“ installieren, erscheinen hier, für jede Craft-App.
+@id	fontsBrowse.variable	Variabel
+@id	fontsPanel.display	Display
 	For Fractions:	Für Bruchteile:
 	Force	Erzwingen
 	Forced Line Break	Erzwungener Zeilenumbruch
@@ -1525,7 +1535,7 @@ axis	Horizontal	Horizontal
 	Horizontal Plane	Horizontale Ebene
 	Horizontal Scale %	Horizontale Skalierung %
 	Horizontal:	Horizontal:
-	How colours outside the press's gamut are separated.	Wie Farben außerhalb des Farbumfangs der Druckmaschine separiert werden.
+	How colors outside the press's gamut are separated.	Wie Farben außerhalb des Farbumfangs der Druckmaschine separiert werden.
 	Hyphen Limit:	Trennstrichgrenze:
 	Hyphenate	Silbentrennung
 	Hyphenate Capitalized Words	Großgeschriebene Wörter trennen
@@ -1606,10 +1616,12 @@ axis	Horizontal	Horizontal
 	Insert Special Character	Sonderzeichen einfügen
 	Insert Whitespace Character	Leerraumzeichen einfügen
 	Inspect Object	Objekt untersuchen
+	Install	Installieren
 	Install for All Apps	Für alle Apps installieren
 	Install for Craft Apps Only	Nur für Craft-Apps installieren
 	Install {family}	{family} installieren
 	Install {style}	{style} installieren
+	Installed	Installiert
 	Installed from {source}	Aus {source} installiert
 	Installed on this system	Auf diesem System installiert
 @msg	Installed plug-in {_1}	Plug-in {_1} installiert
@@ -1906,6 +1918,7 @@ lighting	Light	Licht
 @msg	Measured segment no longer exists	Das gemessene Segment existiert nicht mehr
 	Measurement Labels	Messbeschriftungen
 	Media	Medien
+page-box	Media	Medien
 	Medium (150 ppi)	Mittel (150 ppi)
 	Medium Dark	Mitteldunkel
 	Medium Gaps	Mittlere Lücken
@@ -2939,6 +2952,7 @@ diagnostics	render	Rendern
 	Same file	Gleiche Datei
 	Same item as a later row	Gleiches Element wie eine spätere Zeile
 	Same size	Gleiche Größe
+	Sample	Muster
 	Sample Color	Farbe aufnehmen
 	Sample Color from Screen	Farbe vom Bildschirm aufnehmen
 	Sample Text	Mustertext
@@ -3727,6 +3741,7 @@ file-filter	Templates	Vorlagen
 	Transpose	Transponieren
 	Transverse (the page a quarter turn on the paper)	Quer (die Seite um eine Vierteldrehung auf dem Papier)
 	Trim	Überlappungsbereich entfernen
+page-box	Trim	Endformat
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	Entfernt bei „Aussehen umwandeln“ verdeckte Geometrie. Die Live-Vorschau behält die ganze Oberfläche. Transparente Farben und Oberflächen jenseits der Sichtbarkeitsgrenzen behalten alle Flächen.
 	Trim mark weight:	Stärke der Schnittmarken:
 	Trim marks	Schnittmarken

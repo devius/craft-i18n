@@ -300,7 +300,7 @@
 	All Affected Objects	Όλα τα επηρεαζόμενα αντικείμενα
 	All Artwork Above	Όλα τα γραφικά στοιχεία παραπάνω
 	All categories	Όλες οι κατηγορίες
-	All colours are within the CMYK gamut	Όλα τα χρώματα βρίσκονται εντός της χρωματικής γκάμας CMYK
+@msg	All colors are within the CMYK gamut	Όλα τα χρώματα βρίσκονται εντός της χρωματικής γκάμας CMYK
 	All in One Folder	Όλα σε έναν φάκελο
 	All on Active Artboard	Όλα στον ενεργό πίνακα σχεδίασης
 	All on Same Layers	Όλα στα ίδια επίπεδα
@@ -394,6 +394,7 @@ file-filter	All readable files	Όλα τα αναγνώσιμα αρχεία
 	Arrow (open)	Βέλος (ανοιχτό)
 	Arrowheads:	Αιχμές βελών:
 	Art	Γραφικό
+page-box	Art	Γραφικό
 	Art & Illustration	Τέχνη και εικονογράφηση
 	Art and Bright Colors	Σχέδια και φωτεινά χρώματα
 	Art Brush Options	Επιλογές πινέλου σχεδίου
@@ -487,6 +488,7 @@ file-filter	All readable files	Όλα τα αναγνώσιμα αρχεία
 	Black Outline	Μαύρο περίγραμμα
 	BLANK DOCUMENT PRESETS	ΠΡΟΕΠΙΛΟΓΕΣ ΚΕΝΟΥ ΕΓΓΡΑΦΟΥ
 	Bleed	Ξάκρισμα
+page-box	Bleed	Ξάκρισμα
 	Bleed:	Ξάκρισμα:
 	Bleeds	Ξακρίσματα
 	Blend	Ανάμειξη
@@ -511,6 +513,7 @@ axis	Both	Και τα δύο
 	Bottom to Top	Από κάτω προς τα επάνω
 	Bottom-to-Bottom Leading	Διάστιχο βάσης προς βάση
 	Bounding Box	Πλαίσιο οριοθέτησης
+page-box	Bounding Box	Πλαίσιο οριοθέτησης
 	Bounds	Όρια
 	Bounds (Fill Proportionally)	Όρια (αναλογικό γέμισμα)
 	Bounds (Fit Proportionally)	Όρια (αναλογική προσαρμογή)
@@ -680,7 +683,7 @@ axis	Both	Και τα δύο
 @msg	closing needs three anchors	το κλείσιμο απαιτεί τρία σημεία αγκύρωσης
 	Clumped	Συσσωματωμένο
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	Τα χρώματα CMYK εκτυπώνονται με τις τιμές τους· όταν απενεργοποιηθεί, περνούν και αυτά από τις ρυθμίσεις χρώματος.
+	CMYK colors print with their own values; off, they go through the color settings too.	Τα χρώματα CMYK εκτυπώνονται με τις τιμές τους· όταν απενεργοποιηθεί, περνούν και αυτά από τις ρυθμίσεις χρώματος.
 	CMYK Equivalents	Ισοδύναμα CMYK
 	CMYK profile in effect	Ενεργό προφίλ CMYK
 	Collapse Panels to Icons	Σύμπτυξη πινάκων σε εικονίδια
@@ -749,7 +752,7 @@ axis	Both	Και τα δύο
 	Complementary 2	Συμπληρωματικά χρώματα 2
 	Complete	Ολοκληρωμένο
 	Complexity:	Πολυπλοκότητα:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Τα σύνθετα χρώματα μετατρέπονται σε αυτό· οι διαχωρισμοί χρωμάτων το χρησιμοποιούν όταν πρόκειται για προφίλ CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Τα σύνθετα χρώματα μετατρέπονται σε αυτό· οι διαχωρισμοί χρωμάτων το χρησιμοποιούν όταν πρόκειται για προφίλ CMYK.
 	Compound	Σύνθετο
 	Compound 2	Σύνθετο 2
 	Compound Path	Σύνθετη διαδρομή
@@ -890,6 +893,7 @@ axis	Both	Και τα δύο
 	Created	Δημιουργήθηκε
 	Created:	Δημιουργήθηκε:
 	CRLF (Windows)	CRLF (Windows)
+page-box	Crop	Περικοπή
 	Crop Image	Περικοπή εικόνας
 	Crop Marks	Σημάδια ξακρίσματος
 	Crop To	Περικοπή ως προς
@@ -1455,12 +1459,15 @@ file-filter	Flattener presets	Προεπιλογές ισοπέδωσης
 	Font sources	Πηγές γραμματοσειρών
 	Font store	Αποθήκη γραμματοσειρών
 	Font Style:	Στυλ γραμματοσειράς:
+@id	fontPicker.classScript	Καλλιγραφικές
 	Fonts in Document	Γραμματοσειρές στο έγγραφο
 	Fonts in Document: {count}	Γραμματοσειρές στο έγγραφο: {count}
 	fonts not copied: {fonts}	γραμματοσειρές που δεν αντιγράφηκαν: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Οι γραμματοσειρές που δεν είναι εγκατεστημένες εμφανίζουν δείγμα αφού δείτε την προεπισκόπησή τους. Δεν γίνεται καμία λήψη μέχρι να την επιτρέψετε.
 	Fonts whose licence doesn't allow embedding are not copied.	Δεν αντιγράφονται γραμματοσειρές των οποίων η άδεια δεν επιτρέπει ενσωμάτωση.
 	Fonts you install from Browse go here, for every Craft app.	Οι γραμματοσειρές που εγκαθιστάτε από την Περιήγηση εμφανίζονται εδώ, για όλες τις εφαρμογές Craft.
+@id	fontsBrowse.tabInstalled	Εγκατεστημένες
+@id	fontsPanel.display	Για τίτλους
 	For Fractions:	Για κλάσματα:
 	Force	Επιβολή
 	Forced Line Break	Υποχρεωτική αλλαγή γραμμής
@@ -1657,7 +1664,7 @@ effect	Horizontal	Οριζόντιο
 	Horizontal Plane	Οριζόντιο επίπεδο
 	Horizontal Scale %	Οριζόντια κλίμακα %
 	Horizontal:	Οριζόντια:
-	How colours outside the press's gamut are separated.	Πώς διαχωρίζονται τα χρώματα εκτός της χρωματικής γκάμας του τυπογραφικού πιεστηρίου.
+	How colors outside the press's gamut are separated.	Πώς διαχωρίζονται τα χρώματα εκτός της χρωματικής γκάμας του τυπογραφικού πιεστηρίου.
 	HTML and Images	HTML και εικόνες
 	Hyphen Limit:	Όριο ενωτικών:
 	Hyphenate	Συλλαβισμός
@@ -1745,10 +1752,12 @@ effect	Horizontal	Οριζόντιο
 	Insert Whitespace Character	Εισαγωγή χαρακτήρα κενού
 	Inserting, deleting and rotating pages	Εισαγωγή, διαγραφή και περιστροφή σελίδων
 	Inspect Object	Επιθεώρηση αντικειμένου
+	Install	Εγκατάσταση
 	Install for All Apps	Εγκατάσταση για όλες τις εφαρμογές
 	Install for Craft Apps Only	Εγκατάσταση μόνο για εφαρμογές Craft
 	Install {family}	Εγκατάσταση της {family}
 	Install {style}	Εγκατάσταση του στυλ {style}
+	Installed	Εγκατεστημένη
 	Installed from {source}	Εγκατεστημένη από {source}
 	Installed on this system	Εγκατεστημένη σε αυτό το σύστημα
 @msg	Installed plug-in {_1}	Εγκαταστάθηκε η επέκταση {_1}
@@ -2063,6 +2072,7 @@ lighting	Light	Φως
 @msg	Measured segment no longer exists	Το μετρημένο τμήμα δεν υπάρχει πλέον
 	Measurement Labels	Ετικέτες μετρήσεων
 	Media	Μέσα
+page-box	Media	Μέσα
 	Medium	Μεσαίο
 	Medium (150 ppi)	Μεσαία (150 ppi)
 	Medium Dark	Μεσαίο σκούρο
@@ -3152,6 +3162,7 @@ diagnostics	render	απόδοση
 	Same file	Ίδιο αρχείο
 	Same item as a later row	Ίδιο στοιχείο με επόμενη γραμμή
 	Same size	Ίδιο μέγεθος
+	Sample	Δείγμα
 	Sample Color	Δειγματοληψία χρώματος
 	Sample Color from Screen	Δειγματοληψία χρώματος από την οθόνη
 	Sample Text	Δείγμα κειμένου
@@ -3589,6 +3600,7 @@ effect	Soft	Απαλό
 	Sort by Popularity	Ταξινόμηση κατά δημοτικότητα
 	Sort by Status	Ταξινόμηση κατά κατάσταση
 	Sort Swatches	Ταξινόμηση δειγμάτων χρωμάτων
+	Source	Πηγή
 	Source Folder:	Φάκελος προέλευσης:
 	Source Image	Εικόνα πηγής
 	Source Sans 3	Source Sans 3
@@ -4006,6 +4018,7 @@ file-filter	Templates	Πρότυπα
 	Triangle (open)	Τρίγωνο (ανοιχτό)
 	Triangle to Bar	Τρίγωνο προς ράβδο
 	Trim	Περικοπή περιθωρίων
+page-box	Trim	Τελικό μέγεθος
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	Αποκοπή καλυμμένης γεωμετρίας κατά την Ανάπτυξη εμφάνισης. Η ζωντανή προεπισκόπηση διατηρεί ολόκληρη την επιφάνεια. Διαφανή γεμίσματα και επιφάνειες που υπερβαίνουν τα όρια ορατότητας διατηρούν όλες τις έδρες.
 	Trim mark weight:	Πάχος σημαδιών περικοπής:
 	Trim marks	Σημάδια περικοπής
