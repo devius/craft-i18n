@@ -1499,6 +1499,7 @@ swatch	Aqua	水綠色
 	Arrows	箭頭筆刷
 @msg	arrowScale must be [start, end]	arrowScale 必須是 [start, end]
 	Art	圖稿
+page-box	Art	圖稿
 	Art & Illustration	藝術與插畫
 	Art Brush	藝術筆刷
 	Art Brush Options	藝術筆刷選項
@@ -1737,6 +1738,7 @@ swatch	Black	黑色
 	Black Overprint	黑色疊印
 	BLANK DOCUMENT PRESETS	空白文件預設集
 	Bleed	出血
+page-box	Bleed	出血
 @msg	bleed must be 0–{MAX_BLEED} pt: a number, [top, bottom, left, right] or {{top, bottom, left, right}}	bleed 必須是 0–{MAX_BLEED} pt：一個數字、[top, bottom, left, right] 或 {{top, bottom, left, right}}
 	Bleed:	出血：
 	Bleeds	出血
@@ -1783,6 +1785,7 @@ axis	Both	兩者
 	Bottom to Top	由下而上
 	Bottom-Justified Tab	靠下定位點
 	Bottom-to-Bottom Leading	基線至基線行距
+page-box	Bounding Box	邊界框
 	Bounds	邊界
 	Bounds (Fill Proportionally)	邊界 (按比例填滿)
 	Bounds (Fit Proportionally)	邊界 (按比例符合)
@@ -1831,6 +1834,7 @@ swatch	Brights	亮色
 	Broken Hatching	斷續排線
 	Bronze	青銅
 swatch	Brown	棕色
+	Browse	瀏覽
 	Browser	瀏覽器
 	Browser storage	瀏覽器儲存空間
 	Brush Affects:	筆刷影響：
@@ -1967,6 +1971,7 @@ swatch	Brown	棕色
 	Case Sensitive	區分大小寫
 	Catalan	加泰隆尼亞文
 	Categories	類別
+	Category	類別
 @msg	category `{c}`: one of {_1}	類別 `{c}`：應為 {_1} 其中之一
 	Category Axis	類別軸
 @msg	CDR envelopes were not applied, and the shapes under them keep their outlines	未套用 CDR 封套，其中的形狀保留原有外框
@@ -2178,7 +2183,7 @@ swatch	Chocolate	巧克力色
 @msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out	已略過 VectorCraft 尚無法讀取的 CMX 文字、影像、矩形、橢圓、剪裁路徑和其他物件
 	CMYK	CMYK
 	CMYK and Gray percent fields show and take whole numbers, and a color the Color panel's CMYK sliders convert to CMYK (such as a spectrum pick or a hex value) stores whole percents. When off, they show up to two decimals.	CMYK 和灰階百分比欄位會以整數顯示並接受整數輸入；由「顏色」面板的 CMYK 滑桿轉換為 CMYK 的顏色（如光譜選取值或十六進位值）也會以整數百分比儲存。關閉後，最多顯示兩位小數。
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK 顏色以其本身的數值列印；關閉時，也會經過色彩設定處理。
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK 顏色以其本身的數值列印；關閉時，也會經過色彩設定處理。
 	CMYK Images	CMYK 影像
 @msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB	無法以 CMYK 讀取取樣的 CMYK 影像已以 RGB 匯入
 @msg	CMYK JPEG XL images can't be read	無法讀取 CMYK 模式的 JPEG XL 影像
@@ -2313,7 +2318,7 @@ swatch	Coffee	咖啡色
 	Complementary Teal	藍綠，互補色
 	Complexity:	複雜度：
 @msg	composer must be "singleLine", "everyLine", "standardSingleLine" or "standardEveryLine"	composer 必須是 "singleLine"、"everyLine"、"standardSingleLine" 或 "standardEveryLine"
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	複合顏色會轉換為此描述檔；其為 CMYK 描述檔時，分色也會使用它。
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	複合顏色會轉換為此描述檔；其為 CMYK 描述檔時，分色也會使用它。
 	Composite Fonts	複合字體
 file-filter	Composite fonts	複合字體
 	Composite Fonts…	複合字體…
@@ -2410,6 +2415,7 @@ file-filter	Composite fonts	複合字體
 	Convert to Straight Lines	轉換為直線
 	Convert to Text	轉換為文字
 	Convert to Working Space	轉換為工作空間
+@msg	Converting {name}	正在轉換 {name}
 	Convert {name} to process	將 {name} 轉換為印刷色
 	Convert:	轉換：
 	Converts the artwork and artboards on the canvas to the display's color profile where the system does not already do so; off, the canvas is drawn in sRGB.	在系統尚未進行轉換時，將畫布上的圖稿和工作區域轉換為顯示器的色彩描述檔；關閉此選項時，畫布以 sRGB 繪製。
@@ -2565,6 +2571,7 @@ swatch	Copper	銅色
 	Creates, selects and resizes artboards.	建立、選取工作區域並調整其大小。
 	Crisp	清晰
 	Croatian	克羅埃西亞文
+page-box	Crop	裁切
 @msg	crop `{_1}`: only PDF pages have art, trim, bleed and media boxes; use "crop" or "bounding"	crop `{_1}`：只有 PDF 頁面有 art、trim、bleed 和 media 方框；請使用 "crop" 或 "bounding"
 	Crop Image	裁切影像
 	Crop Marks	裁切標記
@@ -3671,6 +3678,8 @@ file-filter	Flattener presets	平面化預設集
 	Font Style:	字體樣式：
 	Font Technology	字體技術
 	Font:	字體：
+@id	fontPicker.classScript	手寫花體
+@id	fontPicker.formatVariable	可變
 	Fonts	字體
 	Fonts added in the last 30 days	最近 30 天內新增的字體
 	Fonts in Document	文件中的字體
@@ -3683,6 +3692,9 @@ file-filter	Flattener presets	平面化預設集
 	Fonts used in this document	此文件中使用的字體
 	Fonts whose licence doesn't allow embedding are not copied.	授權不允許嵌入的字體不會複製。
 	Fonts you install from Browse go here, for every Craft app.	從「瀏覽」安裝的字型會顯示在這裡，供每個 Craft 應用程式使用。
+@id	fontsBrowse.filters	篩選條件
+@id	fontsBrowse.variable	可變
+@id	fontsPanel.display	展示
 	For Fractions:	小數部分：
 	For you	為你推薦
 	Force	強制
@@ -4156,7 +4168,7 @@ axis	Horizontal	水平
 	Horizontal Scale %	水平縮放 %
 	Horizontal Stripes	橫條紋
 	Horizontal:	水平：
-	How colours outside the press's gamut are separated.	印刷機色域以外的顏色如何分色。
+	How colors outside the press's gamut are separated.	印刷機色域以外的顏色如何分色。
 	How far an arrow key moves the selection; with Shift, it moves ten times as far.	按一次方向鍵移動選取範圍的距離；按住 Shift 時移動十倍距離。
 	How far right and down Paste moves the copy when it is given no position, as from a script; Paste in the app centers it in the view.	未指定位置時（例如從指令碼貼上），貼上將拷貝向右和向下移動的距離；在應用程式中貼上會把拷貝放在檢視中央。
 	How hold shortcuts work	按住快速鍵的運作方式
@@ -5003,6 +5015,7 @@ digits	Malayalam	馬來亞拉姆數字
 	Measurement Labels	測量標籤
 	Measures objects with their strokes and shape-changing effects for size, position and alignment; shadows, glows and blurs are not measured.	在尺寸、位置和對齊中依物件的筆畫和改變形狀的效果測量物件；陰影、光暈和模糊不計入測量。
 	Media	媒體
+page-box	Media	媒體框
 	Media Controls	媒體控制
 	Medium	中
 	Medium (150 ppi)	中 (150 ppi)
@@ -6129,6 +6142,7 @@ digits	Odia	歐利亞數字
 	Open {app}	開啟 {app}
 @msg	Opened {url}	已開啟 {url}
 	Opening Files	開啟檔案
+@msg	Opening {name}	正在開啟 {name}
 	Opening it left out what VectorCraft can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	開啟時略過了 VectorCraft 尚無法讀取的內容（{what}），取代該檔案會永久遺失這些內容。若要保留，請以其他名稱儲存。
 	Opens files in other apps	在其他應用程式中開啟檔案
 	Opens network connections	開啟網路連線
@@ -6248,6 +6262,7 @@ imageTrace	Outline	輪廓
 @msg	page art is missing image data for {key}	頁面圖稿沒有 {key} 的影像資料
 @msg	page art is missing pattern {name}	頁面圖稿沒有圖樣 {name}
 @msg	page art is missing swatch {name}	頁面圖稿沒有色票 {name}
+	Page {n} of {total}	頁面 {n} / {total}
 	Page information	頁面資訊
 	Page Isolated Blending	頁面隔離混合
 	Page Knockout Group	頁面挖空群組
@@ -6774,6 +6789,7 @@ swatch	Radial White, Black	放射狀 白色、黑色
 	Read Shortcut Set File	讀取快速鍵組檔案
 	Read the objects it is given	讀取交給它的物件
 	Read the objects it is given, and the document's settings, artboards, layers and swatches	讀取交給它的物件，以及文件的設定、工作區域、圖層和色票
+	Reading the file…	正在讀取檔案…
 @msg	read-only field '{field}' changed	唯讀欄位 '{field}' 已變更
 	Reads or sets environment variables	讀取或設定環境變數
 	Real World:	真實世界：
@@ -7250,6 +7266,7 @@ swatch	Rust	鐵鏽色
 	Same file	相同檔案
 	Same item as a later row	與後面某一列的項目相同
 	Same size	相同大小
+	Sample	範例
 	Sample Color	取樣顏色
 	Sample Color from Screen	從螢幕取樣顏色
 	Sample Text	範例文字
@@ -9426,6 +9443,7 @@ file-filter	Tracing presets	描圖預設集
 	Triangle to Bar	三角至長條
 	Triangles	三角形
 	Trim	剪裁
+page-box	Trim	成品尺寸
 	Trim at Crossings	在交叉處修剪
 	Trim at Crossings Tool	在交叉處修剪工具
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	展開外觀時裁剪被遮擋的幾何區域。即時預覽保留完整表面。透明繪製或超出可見性處理限制的表面保留所有面。
@@ -10346,6 +10364,7 @@ variable-list-two	{0}, {1}	{0}和{1}
 	{n} match	{n} 個相符項目
 	{n} matches	{n} 個相符項目
 @plural	{n} more export waiting|{n} more exports waiting	另有 {n} 個匯出等待中
+@plural	{n} more file waiting|{n} more files waiting	另有 {n} 個檔案等待中
 @plural	{n} more rule: Export writes it.|{n} more rules: Export writes every one.	另有 {n} 條規則：匯出時會全部寫出。
 @plural	{n} more save waiting|{n} more saves waiting	另有 {n} 個儲存等待中
 @plural	{n} object highlighted|{n} objects highlighted	已標示 {n} 個物件

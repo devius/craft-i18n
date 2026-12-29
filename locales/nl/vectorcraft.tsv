@@ -307,7 +307,7 @@ swatch	[Registration]	[Passers]
 	All Affected Objects	Alle beïnvloede objecten
 	All Artwork Above	Alle artwork erboven
 	All categories	Alle categorieën
-	All colours are within the CMYK gamut	Alle kleuren vallen binnen het CMYK-gamut
+@msg	All colors are within the CMYK gamut	Alle kleuren vallen binnen het CMYK-gamut
 	All in One Folder	Alles in één map
 	All on Active Artboard	Alles op actieve tekengebied
 	All on Same Layers	Alles op dezelfde lagen
@@ -315,7 +315,7 @@ file-filter	All placeable files	Alle plaatsbare bestanden
 	All printer's marks	Alle drukkerstekens
 	All Rasterized Regions	Alle gerasterde gebieden
 file-filter	All readable files	Alle leesbare bestanden
-	All Scripts	Alle scripts
+	All Scripts	Alle schriften
 	All shortcuts reset to defaults.	Alle sneltoetsen zijn teruggezet op de standaardwaarden.
 	All sources	Alle bronnen
 	All Text Objects	Alle tekstobjecten
@@ -403,6 +403,7 @@ swatch	Aqua	Aqua
 	Arrow (open)	Pijl (open)
 	Arrowheads:	Pijlpunten:
 	Art	Illustratie
+page-box	Art	Illustratie
 	Art & Illustration	Kunst & illustratie
 	Art and Bright Colors	Illustraties en heldere kleuren
 	Art Brush Options	Opties voor artpenseel
@@ -499,9 +500,10 @@ swatch	Black	Zwart
 	Black and White Logo	Zwart-witlogo
 	Black Outline	Zwarte omlijning
 	BLANK DOCUMENT PRESETS	LEGE DOCUMENTVOORINSTELLINGEN
-	Bleed	Afrulling
-	Bleed:	Afrulling:
-	Bleeds	Afrullingen
+	Bleed	Afloop
+page-box	Bleed	Afloop
+	Bleed:	Afloop:
+	Bleeds	Afloop
 	Blend	Vermengen
 @msg	Blend colors: select at least three objects with filled colours	Kleuren mengen: selecteer minimaal drie objecten met een vulling
 	Blend Front to Back	Van voor naar achter mengen
@@ -526,6 +528,7 @@ axis	Both	Beide
 	Bottom to Top	Onder naar boven
 	Bottom-to-Bottom Leading	Regelafstand van onder naar onder
 	Bounding Box	Begrenzingskader
+page-box	Bounding Box	Begrenzingskader
 	Bounds	Grenzen
 	Bounds (Fill Proportionally)	Begrenzing (proportioneel vullen)
 	Bounds (Fit Proportionally)	Begrenzing (proportioneel passend maken)
@@ -703,7 +706,7 @@ swatch	Chocolate	Chocoladebruin
 @msg	closing needs three anchors	voor sluiten zijn drie ankers nodig
 	Clumped	Klonterig
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK-kleuren drukken af met hun eigen waarden; uitgeschakeld gaan ze ook door de kleurinstellingen.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK-kleuren drukken af met hun eigen waarden; uitgeschakeld gaan ze ook door de kleurinstellingen.
 	CMYK Equivalents	CMYK-equivalenten
 	CMYK profile in effect	Toegepast CMYK-profiel
 swatch	Coffee	Koffie
@@ -772,7 +775,7 @@ swatch	Coffee	Koffie
 	Complementary 2	Complementair 2
 	Complete	Compleet
 	Complexity:	Complexiteit:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Composietkleuren worden ernaar geconverteerd; separaties worden ermee gescheiden als het een CMYK-profiel is.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Composietkleuren worden ernaar geconverteerd; separaties worden ermee gescheiden als het een CMYK-profiel is.
 	Compound	Samengesteld
 	Compound 2	Samengesteld 2
 	Compound Path	Samengesteld pad
@@ -914,6 +917,7 @@ swatch	Copper	Koper
 	Created	Gemaakt
 	Created:	Aangemaakt:
 	CRLF (Windows)	CRLF (Windows)
+page-box	Crop	Uitsnede
 	Crop Image	Afbeelding bijsnijden
 	Crop Marks	Snijtekens
 	Crop To	Bijsnijden tot
@@ -1483,12 +1487,16 @@ file-filter	Flattener presets	Afvlakvoorinstellingen
 	Font sources	Lettertypebronnen
 	Font store	Lettertypeopslag
 	Font Style:	Letterstijl:
+@id	fontPicker.classScript	Schrijfletter
+@id	fontPicker.formatVariable	Variabel
 	Fonts in Document	Lettertypen in document
 	Fonts in Document: {count}	Lettertypen in document: {count}
 	fonts not copied: {fonts}	niet gekopieerde lettertypen: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Lettertypen die niet geïnstalleerd zijn, tonen een voorbeeldtekst zodra je er een voorbeeld van bekijkt. Er wordt niets gedownload totdat je dat toestaat.
 	Fonts whose licence doesn't allow embedding are not copied.	Lettertypen waarvan de licentie insluiten niet toestaat, worden niet gekopieerd.
 	Fonts you install from Browse go here, for every Craft app.	Lettertypen die je via „Bladeren” installeert, komen hier te staan, voor elke Craft-app.
+@id	fontsBrowse.variable	Variabel
+@id	fontsPanel.display	Voor koppen
 	For Fractions:	Voor breuken:
 	Force	Forceren
 	Forced Line Break	Gedwongen regeleinde
@@ -1686,7 +1694,7 @@ effect	Horizontal	Horizontaal
 	Horizontal Plane	Horizontaal vlak
 	Horizontal Scale %	Horizontale schaal %
 	Horizontal:	Horizontaal:
-	How colours outside the press's gamut are separated.	Hoe kleuren buiten het gamut van de drukpers worden gescheiden.
+	How colors outside the press's gamut are separated.	Hoe kleuren buiten het gamut van de drukpers worden gescheiden.
 	HTML and Images	HTML en afbeeldingen
 	Hyphen Limit:	Afbreeklimiet:
 	Hyphenate	Afbreken
@@ -1742,7 +1750,7 @@ effect	Horizontal	Horizontaal
 	Include all profiles	Alle profielen opnemen
 	Include All Subdirectories	Alle submappen opnemen
 	Include Blacks with CMY:	Zwart bij CMY opnemen:
-	Include Bleed	Afrulling opnemen
+	Include Bleed	Afloop opnemen
 	Include Cmy Blacks	CMY-zwart opnemen
 	Include CMYK PostScript in RGB Files	CMYK PostScript opnemen in RGB-bestanden
 	Include destination profile	Bestemmingsprofiel opnemen
@@ -1776,10 +1784,12 @@ swatch	Indigo	Indigo
 	Insert Whitespace Character	Witruimteteken invoegen
 	Inserting, deleting and rotating pages	Pagina's invoegen, verwijderen en roteren
 	Inspect Object	Object inspecteren
+	Install	Installeren
 	Install for All Apps	Installeren voor alle apps
 	Install for Craft Apps Only	Alleen voor Craft-apps installeren
 	Install {family}	{family} installeren
 	Install {style}	{style} installeren
+	Installed	Geïnstalleerd
 	Installed from {source}	Geïnstalleerd uit {source}
 	Installed on this system	Op dit systeem geïnstalleerd
 @msg	Installed plug-in {_1}	Plug-in {_1} geïnstalleerd
@@ -2039,7 +2049,7 @@ swatch	Magenta	Magenta
 	Maintain Envelope Shape	Omhullingsvorm behouden
 	Make	Maken
 	Make a theme on Create and save it.	Maak een thema op Create en sla het op.
-	Make all bleed settings the same	Alle afrullingsinstellingen gelijk maken
+	Make all bleed settings the same	Alle afloopinstellingen gelijk maken
 	Make and Expand	Maken en uitbreiden
 	Make available to all apps	Beschikbaar maken voor alle apps
 	Make Blend	Vermenging maken
@@ -2062,7 +2072,7 @@ swatch	Magenta	Magenta
 	Make Slice	Slice maken
 	Make Text Dynamic	Tekst dynamisch maken
 	Make Text Wrap	Tekstomloop maken
-	Make the bleed values differ	De afrullingswaarden laten verschillen
+	Make the bleed values differ	De afloopwaarden laten verschillen
 	Make Visibility Dynamic	Zichtbaarheid dynamisch maken
 	Make Visible	Zichtbaar maken
 	Make with Mesh…	Maken met mesh…
@@ -2076,8 +2086,8 @@ swatch	Magenta	Magenta
 	Mark Older Files as [Converted] When Opened	Oudere bestanden bij het openen markeren als [geconverteerd]
 	Marker…	Markering…
 	Marks	Markeringen
-	Marks and Bleed	Drukkerstekens en afrulling
-	Marks and Bleeds	Steker en afloop
+	Marks and Bleed	Drukkerstekens en afloop
+	Marks and Bleeds	Drukkerstekens en afloop
 @msg	mask art ends outside a mask dictionary	maskerillustratie eindigt buiten een maskerwoordenboek
 	Match User Interface Brightness	Aanpassen aan helderheid van gebruikersinterface
 	Materials…	Materialen…
@@ -2090,6 +2100,7 @@ swatch	Magenta	Magenta
 @msg	Measured segment no longer exists	Gemeten segment bestaat niet meer
 	Measurement Labels	Maatlabels
 	Media	Media
+page-box	Media	Media
 	Medium (150 ppi)	Gemiddeld (150 ppi)
 	Medium Dark	Gemiddeld donker
 	Medium Gaps	Middelgrote openingen
@@ -3189,6 +3200,7 @@ swatch	Rust	Roest
 	Same file	Zelfde bestand
 	Same item as a later row	Zelfde item als een latere rij
 	Same size	Zelfde grootte
+	Sample	Voorbeeldtekst
 	Sample Color	Kleur bemonsteren
 	Sample Color from Screen	Kleur van het scherm opnemen
 	Sample Text	Voorbeeldtekst
@@ -4050,6 +4062,7 @@ file-filter	Templates	Sjablonen
 	Triangle (open)	Driehoek (open)
 	Triangle to Bar	Driehoek naar balk
 	Trim	Afsnijden
+page-box	Trim	Snijformaat
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	Bedekte geometrie wordt weggesneden bij Uiterlijk uitbreiden. Het livevoorbeeld houdt het volledige oppervlak. Transparante verven en oppervlakken die de zichtbaarheidsgrenzen overschrijden behouden alle vlakken.
 	Trim mark weight:	Bijsnijstekerdikte:
 	Trim marks	Bijsnijstekers

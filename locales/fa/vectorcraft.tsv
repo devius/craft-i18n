@@ -1668,7 +1668,7 @@ file-filter	All placeable files	همهٔ فایل‌های قابل قرار د�
 	All printer's marks	همهٔ نشانه‌های چاپگر
 	All Rasterized Regions	همهٔ نواحی شطرنجی‌شده
 file-filter	All readable files	همهٔ فایل‌های خواندنی
-	All Scripts	همهٔ اسکریپت‌ها
+	All Scripts	همهٔ خط‌های نوشتاری
 	All shortcuts reset to defaults.	همهٔ میان‌برها به پیش‌فرض بازنشانی شدند.
 	All sources	همهٔ منابع
 	All Text Objects	همهٔ اشیای متنی
@@ -1928,6 +1928,7 @@ swatch	Aqua	آکوا
 	Arrowheads:	سرفلش‌ها:
 @msg	arrowScale must be [start, end]	arrowScale باید [start, end] باشد
 	Art	طرح
+page-box	Art	طرح
 	Art & Illustration	طرح و تصویرسازی
 	Art and Bright Colors	هنر و رنگ‌های روشن
 	Art box	کادر طرح
@@ -2210,6 +2211,7 @@ swatch	Black	سیاه
 	Blade Offset (mm):	افست تیغه (میلی‌متر):
 	BLANK DOCUMENT PRESETS	پیش‌تنظیم‌های سند خالی
 	Bleed	حاشیهٔ اضافی
+page-box	Bleed	حاشیهٔ اضافی
 @msg	bleed must be 0–{MAX_BLEED} pt: a number, [top, bottom, left, right] or {{top, bottom, left, right}}	bleed باید ۰ تا {MAX_BLEED} pt باشد: یک عدد، [top, bottom, left, right] یا {{top, bottom, left, right}}
 	Bleed:	حاشیهٔ اضافی:
 	Bleeds	حاشیه‌های اضافی
@@ -2260,6 +2262,7 @@ axis	Both	هر دو
 	Bottom-Justified Tab	توقف جدول‌بندی تراز پایین
 	Bottom-to-Bottom Leading	فاصلهٔ خط پایین به پایین
 	Bounding Box	کادر محیطی
+page-box	Bounding Box	کادر محیطی
 	Bounds	کران‌ها
 	Bounds (Fill Proportionally)	کران‌ها (پر کردن متناسب)
 	Bounds (Fit Proportionally)	کران‌ها (جای‌دادن متناسب)
@@ -2734,7 +2737,7 @@ swatch	Chocolate	شکلاتی
 @msg	CMX pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	صفحه‌های CMX بلندتر از ۱۶۳٬۸۳۰ pt با همین طول باز شدند و طرح نزدیک لبه‌هایشان بیرون از بوم هنری است
 @msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out	متن، تصاویر، مستطیل‌ها، بیضی‌ها، مسیرهای برشی و دیگر اشیای CMX که VectorCraft هنوز نمی‌خواند کنار گذاشته شدند
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	رنگ‌های CMYK با مقادیر خودشان چاپ می‌شوند؛ اگر خاموش باشد، از تنظیمات رنگ نیز می‌گذرند.
+	CMYK colors print with their own values; off, they go through the color settings too.	رنگ‌های CMYK با مقادیر خودشان چاپ می‌شوند؛ اگر خاموش باشد، از تنظیمات رنگ نیز می‌گذرند.
 	CMYK Equivalents	معادل‌های CMYK
 	CMYK Images	تصاویر CMYK
 @msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB	تصاویر CMYK که نمونه‌هایشان در CMYK خوانده نشد به‌صورت RGB درون‌ریزی شدند
@@ -2891,7 +2894,7 @@ swatch	Coffee	قهوه
 	Complexity:	پیچیدگی:
 @msg	composer must be "singleLine" or "everyLine"	composer باید "singleLine" یا "everyLine" باشد
 @msg	composer must be "singleLine", "everyLine", "standardSingleLine" or "standardEveryLine"	composer باید "singleLine"، "everyLine"، "standardSingleLine" یا "standardEveryLine" باشد
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	رنگ‌های ترکیبی به آن تبدیل می‌شوند؛ وقتی نمایهٔ CMYK باشد، تفکیک رنگ‌ها با آن انجام می‌شود.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	رنگ‌های ترکیبی به آن تبدیل می‌شوند؛ وقتی نمایهٔ CMYK باشد، تفکیک رنگ‌ها با آن انجام می‌شود.
 	Composite Font	قلم ترکیبی
 	Composite Fonts	قلم‌های ترکیبی
 	Composite fonts	قلم‌های ترکیبی
@@ -3177,6 +3180,7 @@ swatch	Copper	مسی
 	Crisp	واضح
 	CRLF (Windows)	CRLF (Windows)
 	Croatian	کروات
+page-box	Crop	برش
 @msg	crop `{_1}`: only PDF pages have art, trim, bleed and media boxes; use "crop" or "bounding"	crop `{_1}`: فقط صفحه‌های PDF کادرهای art، trim، bleed و media دارند؛ از "crop" یا "bounding" استفاده کنید
 	Crop Box	کادر برش
 	Crop Image	برش تصویر
@@ -4456,6 +4460,7 @@ file-filter	Flattener presets	پیش‌تنظیم‌های تخت‌ساز
 	Font Style	سبک قلم
 	Font Style:	سبک قلم:
 	Font Technology	فناوری قلم
+@id	fontPicker.classScript	تحریری
 	Fonts added in the last 30 days	قلم‌های افزوده‌شده در ۳۰ روز گذشته
 	Fonts in Document	قلم‌های سند
 	Fonts in Document: {count}	قلم‌های سند: {count}
@@ -4468,6 +4473,7 @@ file-filter	Flattener presets	پیش‌تنظیم‌های تخت‌ساز
 	Fonts used in this document	قلم‌های به‌کاررفته در این سند
 	Fonts whose licence doesn't allow embedding are not copied.	قلم‌هایی که مجوزشان اجازهٔ جاسازی نمی‌دهد رونوشت نمی‌شوند.
 	Fonts you install from Browse go here, for every Craft app.	قلم‌هایی که از «مرور» نصب می‌کنید، برای همهٔ برنامه‌های Craft اینجا قرار می‌گیرند.
+@id	fontsPanel.display	مخصوص تیتر
 	For Fractions	برای کسرها
 	For Fractions:	برای کسرها:
 	For you	برای شما
@@ -5020,7 +5026,7 @@ effect	Horizontal	افقی
 	Horizontal Stripes	راه‌راه افقی
 	Horizontal:	افقی:
 @msg	horizontalScale	horizontalScale
-	How colours outside the press's gamut are separated.	چگونگی تفکیک رنگ‌های بیرون از گسترهٔ رنگی دستگاه چاپ.
+	How colors outside the press's gamut are separated.	چگونگی تفکیک رنگ‌های بیرون از گسترهٔ رنگی دستگاه چاپ.
 	How far an arrow key moves the selection; with Shift, it moves ten times as far.	میزان جابه‌جایی انتخاب با هر کلید جهت‌نما؛ با Shift، ده برابر این مقدار جابه‌جا می‌شود.
 	How far right and down Paste moves the copy when it is given no position, as from a script; Paste in the app centers it in the view.	میزان جابه‌جایی رونوشت به راست و پایین با «چسباندن» وقتی موقعیتی داده نشود، مانند اجرا از یک اسکریپت؛ «چسباندن» در خود برنامه آن را در مرکز نما قرار می‌دهد.
 	How hold shortcuts work	میان‌برهای نگه‌داشتن چگونه کار می‌کنند
@@ -5988,6 +5994,7 @@ digits	Malayalam	مالایالم
 	Measurement Labels	برچسب‌های اندازه‌گیری
 	Measures objects with their strokes and shape-changing effects for size, position and alignment; shadows, glows and blurs are not measured.	شیء‌ها را همراه با ضربه‌ها و جلوه‌های تغییردهندهٔ شکلشان برای اندازه، موقعیت و ترازبندی اندازه می‌گیرد؛ سایه‌ها، درخشش‌ها و تاری‌ها اندازه‌گیری نمی‌شوند.
 	Media	رسانه
+page-box	Media	رسانه
 	Media Controls	کنترل‌های رسانه
 	Media Length (mm):	طول رسانه (میلی‌متر):
 	Media Width (mm):	عرض رسانه (میلی‌متر):
@@ -11464,6 +11471,7 @@ file-filter	Tracing presets	پیش‌تنظیم‌های ردیابی
 	Triangle to Bar	مثلث به میله
 	Triangles	مثلث‌ها
 	Trim	پیرایش
+page-box	Trim	اندازهٔ نهایی
 	Trim at Crossings	پیرایش در محل تقاطع‌ها
 	Trim at Crossings Tool	ابزار برش در محل تقاطع‌ها
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	برش هندسهٔ پوشیده‌شده هنگام گسترش ظاهر. پیش‌نمایش زنده کل سطح را نگه می‌دارد. رنگ‌آمیزی‌های شفاف و سطح‌هایی که از حدهای نمایانی فراتر می‌روند همهٔ وجه‌ها را نگه می‌دارند.

@@ -289,7 +289,7 @@
 	All Affected Objects	Todos los objetos afectados
 	All Artwork Above	Toda la ilustración superior
 	All categories	Todas las categorías
-	All colours are within the CMYK gamut	Todos los colores están dentro de la gama CMYK
+@msg	All colors are within the CMYK gamut	Todos los colores están dentro de la gama CMYK
 	All in One Folder	Todo en una carpeta
 	All on Active Artboard	Todo en la mesa de trabajo activa
 	All on Same Layers	Todo en las mismas capas
@@ -383,6 +383,7 @@ file-filter	All readable files	Todos los archivos legibles
 	Arrow (open)	Flecha (abierta)
 	Arrowheads:	Puntas de flecha:
 	Art	Ilustración
+page-box	Art	Ilustración
 	Art & Illustration	Arte e ilustración
 	Art Brush Options	Opciones de pincel de arte
 	Art Optimized	Optimizado para ilustración
@@ -477,6 +478,7 @@ file-filter	All readable files	Todos los archivos legibles
 	Black Outline	Contorno negro
 	BLANK DOCUMENT PRESETS	PREAJUSTES DE DOCUMENTO EN BLANCO
 	Bleed	Sangrado
+page-box	Bleed	Sangrado
 	Bleed:	Sangrado:
 	Bleeds	Sangrados
 	Blend	Fusión
@@ -503,6 +505,7 @@ axis	Both	Ambos
 	Bottom-to-Bottom Leading	Interlineado de inferior a inferior
 	Bottom:	Abajo:
 	Bounding Box	Cuadro delimitador
+page-box	Bounding Box	Cuadro delimitador
 	Bounds	Límites
 	Bounds (Fill Proportionally)	Límites (rellenar proporcionalmente)
 	Bounds (Fit Proportionally)	Límites (encajar proporcionalmente)
@@ -672,7 +675,7 @@ axis	Both	Ambos
 @msg	closing needs three anchors	cerrar necesita tres puntos de ancla
 	Clumped	Agrupado
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	Los colores CMYK se imprimen con sus propios valores; si se desactiva, también pasan por los ajustes de color.
+	CMYK colors print with their own values; off, they go through the color settings too.	Los colores CMYK se imprimen con sus propios valores; si se desactiva, también pasan por los ajustes de color.
 	CMYK Equivalents	Equivalentes CMYK
 	CMYK profile in effect	Perfil CMYK en vigor
 	Collapse Panels to Icons	Contraer paneles a iconos
@@ -739,7 +742,7 @@ axis	Both	Ambos
 	Complementary 2	Complementario 2
 	Complete	Completa
 	Complexity:	Complejidad:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Los colores compuestos se convierten a este perfil; las separaciones lo usan cuando es un perfil CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Los colores compuestos se convierten a este perfil; las separaciones lo usan cuando es un perfil CMYK.
 	Compound	Compuesto
 	Compound 2	Compuesto 2
 	Compound Path	Trazado compuesto
@@ -880,6 +883,7 @@ axis	Both	Ambos
 	Created	Creado
 	Created:	Creado:
 	CRLF (Windows)	CRLF (Windows)
+page-box	Crop	Recorte
 	Crop Image	Recortar imagen
 	Crop Marks	Marcas de corte
 	Crop To	Recortar a
@@ -1442,12 +1446,15 @@ file-filter	Flattener presets	Preajustes del acoplador
 	Font sources	Orígenes de fuentes
 	Font store	Almacén de fuentes
 	Font Style:	Estilo de fuente:
+@id	fontPicker.classScript	Caligráfica
 	Fonts in Document	Fuentes del documento
 	Fonts in Document: {count}	Fuentes del documento: {count}
 	fonts not copied: {fonts}	fuentes no copiadas: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Las fuentes que no están instaladas aparecen con una muestra una vez que abres su vista previa. No se descarga nada hasta que lo permitas.
 	Fonts whose licence doesn't allow embedding are not copied.	No se copian las fuentes cuya licencia no permite incrustarlas.
 	Fonts you install from Browse go here, for every Craft app.	Las fuentes que instalas desde Examinar aparecen aquí, para todas las aplicaciones de Craft.
+@id	fontsBrowse.tabInstalled	Instaladas
+@id	fontsPanel.display	Para títulos
 	For Fractions:	Para fracciones:
 	Force	Forzar
 	Forced Line Break	Salto de línea forzado
@@ -1641,7 +1648,7 @@ effect	Horizontal	Horizontal
 	Horizontal Plane	Plano horizontal
 	Horizontal Scale %	% de escala horizontal
 	Horizontal:	Horizontal:
-	How colours outside the press's gamut are separated.	Cómo se separan los colores que están fuera de la gama de la prensa.
+	How colors outside the press's gamut are separated.	Cómo se separan los colores que están fuera de la gama de la prensa.
 	HTML and Images	HTML e imágenes
 	Hyphen Limit:	Límite de guiones:
 	Hyphenate	Separar con guiones
@@ -1729,10 +1736,12 @@ effect	Horizontal	Horizontal
 	Insert Whitespace Character	Insertar carácter de espacio
 	Inserting, deleting and rotating pages	Insertar, eliminar y rotar páginas
 	Inspect Object	Inspeccionar objeto
+	Install	Instalar
 	Install for All Apps	Instalar para todas las aplicaciones
 	Install for Craft Apps Only	Instalar solo para las aplicaciones de Craft
 	Install {family}	Instalar {family}
 	Install {style}	Instalar {style}
+	Installed	Instalada
 	Installed from {source}	Instalada desde {source}
 	Installed on this system	Instalada en este sistema
 @msg	Installed plug-in {_1}	Se instaló el plugin {_1}
@@ -2050,6 +2059,7 @@ lighting	Light	Luz
 @msg	Measured segment no longer exists	El segmento medido ya no existe
 	Measurement Labels	Etiquetas de medición
 	Media	Soporte
+page-box	Media	Soporte
 	Medium (150 ppi)	Media (150 ppp)
 	Medium Dark	Oscuro medio
 	Medium Gaps	Huecos medianos
@@ -3124,6 +3134,7 @@ diagnostics	render	renderizado
 	Same file	Mismo archivo
 	Same item as a later row	Mismo elemento que una fila posterior
 	Same size	Mismo tamaño
+	Sample	Muestra
 	Sample Color	Muestrear color
 	Sample Color from Screen	Tomar color de la pantalla
 	Sample Text	Texto de muestra
@@ -3975,6 +3986,7 @@ file-filter	Templates	Plantillas
 	Triangle (open)	Triángulo (abierto)
 	Triangle to Bar	Triángulo a barra
 	Trim	Cortar
+page-box	Trim	Formato final
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	Recorta la geometría oculta al expandir la apariencia. La vista previa conserva toda la superficie. Las pinturas transparentes y las superficies que superan los límites de visibilidad conservan todas las caras.
 	Trim mark weight:	Grosor de marcas de recorte:
 	Trim marks	Marcas de recorte

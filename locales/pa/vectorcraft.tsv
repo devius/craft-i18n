@@ -500,7 +500,7 @@
 	CMYK	CMYK
 	CMYK Color	CMYK ਰੰਗ
 	CMYK Equivalents	CMYK ਦੇ ਬਰਾਬਰ ਮੁੱਲ
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK ਰੰਗ ਆਪਣੇ ਮੁੱਲਾਂ ਨਾਲ ਛਪਦੇ ਹਨ; ਬੰਦ ਹੋਣ 'ਤੇ ਉਹ ਵੀ ਰੰਗ ਸੈਟਿੰਗਾਂ ਰਾਹੀਂ ਲੰਘਦੇ ਹਨ.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK ਰੰਗ ਆਪਣੇ ਮੁੱਲਾਂ ਨਾਲ ਛਪਦੇ ਹਨ; ਬੰਦ ਹੋਣ 'ਤੇ ਉਹ ਵੀ ਰੰਗ ਸੈਟਿੰਗਾਂ ਰਾਹੀਂ ਲੰਘਦੇ ਹਨ.
 	CMYK profile in effect	ਲਾਗੂ CMYK ਪ੍ਰੋਫਾਈਲ
 	CMYK:	CMYK:
 	CRLF (Windows)	CRLF (Windows)
@@ -705,7 +705,7 @@
 	Complete	ਮੁਕੰਮਲ
 	Complexity:	ਗੁੰਝਲਤਾ:
 	Composite	ਸੰਯੁਕਤ
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	ਸੰਯੁਕਤ ਰੰਗ ਇਸ ਵਿੱਚ ਬਦਲੇ ਜਾਂਦੇ ਹਨ; ਜੇ ਇਹ CMYK ਪ੍ਰੋਫਾਈਲ ਹੋਵੇ ਤਾਂ ਰੰਗ ਵੱਖਰੇ ਕਰਨ ਲਈ ਵੀ ਇਹ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	ਸੰਯੁਕਤ ਰੰਗ ਇਸ ਵਿੱਚ ਬਦਲੇ ਜਾਂਦੇ ਹਨ; ਜੇ ਇਹ CMYK ਪ੍ਰੋਫਾਈਲ ਹੋਵੇ ਤਾਂ ਰੰਗ ਵੱਖਰੇ ਕਰਨ ਲਈ ਵੀ ਇਹ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ.
 	Compound	ਸੰਯੁਕਤ ਰੰਗ ਯੋਜਨਾ
 	Compound 2	ਸੰਯੁਕਤ ਰੰਗ ਯੋਜਨਾ 2
 	Compound Path	ਸੰਯੁਕਤ ਪਾਥ
@@ -1682,7 +1682,7 @@
 	Horizontal Plane	ਲੇਟਵਾਂ ਸਮਤਲ
 	Horizontal Scale	ਲੇਟਵਾਂ ਪੈਮਾਨਾ
 	Horizontal:	ਲੇਟਵਾਂ:
-	How colours outside the press's gamut are separated.	ਪ੍ਰੈੱਸ ਦੀ ਰੰਗ ਸੀਮਾ ਤੋਂ ਬਾਹਰਲੇ ਰੰਗ ਕਿਵੇਂ ਵੱਖਰੇ ਕੀਤੇ ਜਾਂਦੇ ਹਨ.
+	How colors outside the press's gamut are separated.	ਪ੍ਰੈੱਸ ਦੀ ਰੰਗ ਸੀਮਾ ਤੋਂ ਬਾਹਰਲੇ ਰੰਗ ਕਿਵੇਂ ਵੱਖਰੇ ਕੀਤੇ ਜਾਂਦੇ ਹਨ.
 	Hue	ਰੰਗਤ
 	Hue Shift	ਰੰਗਤ ਦਾ ਬਦਲਾਅ
 	Hue/Saturation…	ਰੰਗਤ/ਰੰਗੀਨਤਾ…

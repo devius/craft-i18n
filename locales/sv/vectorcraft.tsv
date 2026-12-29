@@ -1662,7 +1662,7 @@ file-filter	All placeable files	Alla filer som kan placeras
 	All printer's marks	Alla tryckmärken
 	All Rasterized Regions	Alla rastrerade områden
 file-filter	All readable files	Alla läsbara filer
-	All Scripts	Alla skript
+	All Scripts	Alla skriftsystem
 	All shortcuts reset to defaults.	Alla kortkommandon har återställts till standard.
 	All sources	Alla källor
 	All Text Objects	Alla textobjekt
@@ -1927,6 +1927,7 @@ swatch	Aqua	Akvamarin
 	Arrowheads:	Pilspetsar:
 @msg	arrowScale must be [start, end]	arrowScale måste vara [start, end]
 	Art	Konst
+page-box	Art	Grafik
 	Art & Illustration	Konst och illustration
 	Art and Bright Colors	Konst och ljusa färger
 	Art box	Grafikram
@@ -2213,6 +2214,7 @@ swatch	Black	Svart
 	Blade Offset (mm):	Knivförskjutning (mm):
 	BLANK DOCUMENT PRESETS	FÖRINSTÄLLNINGAR FÖR TOMMA DOKUMENT
 	Bleed	Utfall
+page-box	Bleed	Utfall
 @msg	bleed must be 0–{MAX_BLEED} pt: a number, [top, bottom, left, right] or {{top, bottom, left, right}}	bleed måste vara 0–{MAX_BLEED} pt: ett tal, [top, bottom, left, right] eller {{top, bottom, left, right}}
 	Bleed:	Utfall:
 	Bleeds	Utfall
@@ -2266,6 +2268,7 @@ axis	Both	Båda
 	Bottom-Justified Tab	Bottenjusterad tabb
 	Bottom-to-Bottom Leading	Radavstånd nederkant till nederkant
 	Bounding Box	Avgränsningsram
+page-box	Bounding Box	Avgränsningsram
 	Bounds	Gränser
 	Bounds (Fill Proportionally)	Gränser (fyll proportionellt)
 	Bounds (Fit Proportionally)	Gränser (anpassa proportionellt)
@@ -2315,6 +2318,7 @@ swatch	Brights	Ljusa toner
 	Broken Hatching	Bruten skraffering
 	Bronze	Brons
 swatch	Brown	Brun
+	Browse	Bläddra
 	Browser	Webbläsare
 	Brush Affects:	Penseln påverkar:
 	Brush Art	Penselgrafik
@@ -2749,7 +2753,7 @@ swatch	Chocolate	Choklad
 @msg	CMX pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	CMX-sidor längre än 163 830 pt öppnades med den längden, och grafik nära deras kanter ligger utanför ritytan
 @msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out	text, bilder, rektanglar, ellipser, urklippsbanor och andra CMX-objekt som VectorCraft ännu inte läser utelämnades
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK-färger skrivs ut med sina egna värden; om det är av går de också genom färginställningarna.
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK-färger skrivs ut med sina egna värden; om det är av går de också genom färginställningarna.
 	CMYK Equivalents	CMYK-motsvarigheter
 	CMYK Images	CMYK-bilder
 @msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB	CMYK-bilder vars sampel inte kunde läsas i CMYK importerades i RGB
@@ -2907,7 +2911,7 @@ swatch	Coffee	Kaffe
 	Complexity:	Komplexitet:
 @msg	composer must be "singleLine" or "everyLine"	composer måste vara "singleLine" eller "everyLine"
 @msg	composer must be "singleLine", "everyLine", "standardSingleLine" or "standardEveryLine"	composer måste vara "singleLine", "everyLine", "standardSingleLine" eller "standardEveryLine"
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Sammansatta färger konverteras till den; separationer separeras med den när den är en CMYK-profil.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Sammansatta färger konverteras till den; separationer separeras med den när den är en CMYK-profil.
 	Composite Font	Sammansatt typsnitt
 	Composite Fonts	Sammansatta typsnitt
 	Composite fonts	Sammansatta typsnitt
@@ -3194,6 +3198,7 @@ swatch	Copper	Koppar
 	Crisp	Klar
 	CRLF (Windows)	CRLF (Windows)
 	Croatian	Kroatiska
+page-box	Crop	Beskärning
 @msg	crop `{_1}`: only PDF pages have art, trim, bleed and media boxes; use "crop" or "bounding"	crop `{_1}`: endast PDF-sidor har konst-, trim-, utfalls- och mediarutor; använd "crop" eller "bounding"
 	Crop Box	Beskärningsram
 	Crop Image	Beskär bild
@@ -4491,6 +4496,9 @@ file-filter	Flattener presets	Förinställningar för plattning
 	Font Style	Typsnittsstil
 	Font Style:	Typsnittsstil:
 	Font Technology	Typsnittsteknik
+@id	fontPicker.classScript	Skrivstil
+@id	fontPicker.formatVariable	Variabelt
+@id	fontPicker.sample	Prov
 	Fonts added in the last 30 days	Typsnitt som lagts till de senaste 30 dagarna
 	Fonts in Document	Typsnitt i dokumentet
 	Fonts in Document: {count}	Typsnitt i dokumentet: {count}
@@ -4503,6 +4511,10 @@ file-filter	Flattener presets	Förinställningar för plattning
 	Fonts used in this document	Typsnitt som används i det här dokumentet
 	Fonts whose licence doesn't allow embedding are not copied.	Typsnitt vars licens inte tillåter inbäddning kopieras inte.
 	Fonts you install from Browse go here, for every Craft app.	Typsnitt som du installerar från ”Bläddra” hamnar här, för alla Craft-appar.
+@id	fontsBrowse.cardSample	Prov
+@id	fontsBrowse.tabInstalled	Installerade
+@id	fontsBrowse.variable	Variabelt
+@id	fontsPanel.display	Rubriktypsnitt
 	For Fractions	För bråk
 	For Fractions:	För bråkdelar:
 	For you	För dig
@@ -5059,7 +5071,7 @@ effect	Horizontal	Horisontell
 	Horizontal Stripes	Vågräta ränder
 	Horizontal:	Horisontellt:
 @msg	horizontalScale	horizontalScale
-	How colours outside the press's gamut are separated.	Hur färger utanför tryckpressens färgomfång separeras.
+	How colors outside the press's gamut are separated.	Hur färger utanför tryckpressens färgomfång separeras.
 	How far an arrow key moves the selection; with Shift, it moves ten times as far.	Hur långt en piltangent flyttar markeringen; med Skift flyttar den tio gånger så långt.
 	How far right and down Paste moves the copy when it is given no position, as from a script; Paste in the app centers it in the view.	Hur långt åt höger och nedåt Klistra in flyttar kopian när ingen position anges, som från ett skript; Klistra in i appen placerar den mitt i vyn.
 	How hold shortcuts work	Så fungerar hållkortkommandon
@@ -6041,6 +6053,7 @@ digits	Malayalam	Malayalam
 	Measurement Labels	Måttetiketter
 	Measures objects with their strokes and shape-changing effects for size, position and alignment; shadows, glows and blurs are not measured.	Mäter objekt med deras konturer och formändrande effekter för storlek, position och justering; skuggor, glöd och oskärpa mäts inte.
 	Media	Media
+page-box	Media	Media
 	Media Controls	Mediekontroller
 	Media Length (mm):	Materiallängd (mm):
 	Media Width (mm):	Materialbredd (mm):
@@ -8732,7 +8745,7 @@ swatch	Rust	Rost
 	Same file	Samma fil
 	Same item as a later row	Samma objekt som en senare rad
 	Same size	Samma storlek
-	Sample	Sampla
+	Sample	Prov
 	Sample Color	Ta färgprov
 	Sample Color from Screen	Hämta färg från skärmen
 	Sample Key Color from Brush Preview	Sampla nyckelfärg från förhandsgranskning av pensel
@@ -11548,6 +11561,7 @@ file-filter	Tracing presets	Förinställningar för vektorisering
 	Triangle to Bar	Triangel till lodstreck
 	Triangles	Trianglar
 	Trim	Trimma
+page-box	Trim	Renskuret format
 	Trim at Crossings	Trimma vid korsningar
 	Trim at Crossings Tool	Trimma vid korsningar-verktyget
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	Trimma dold geometri vid Expandera utseende. Live-förhandsgranskningen behåller hela ytan. Transparenta färger och ytor som överskrider synlighetsgränserna behåller alla sidoytor.

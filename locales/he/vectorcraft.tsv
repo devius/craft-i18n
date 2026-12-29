@@ -1666,7 +1666,7 @@ file-filter	All placeable files	כל הקבצים הניתנים למיקום
 	All printer's marks	כל סימני הדפוס
 	All Rasterized Regions	כל האזורים שהומרו לרסטר
 file-filter	All readable files	כל הקבצים הקריאים
-	All Scripts	כל הסקריפטים
+	All Scripts	כל הכתבים
 	All shortcuts reset to defaults.	כל קיצורי הדרך אופסו לברירות המחדל.
 	All Slices	כל הפרוסות
 	All sources	כל המקורות
@@ -1931,6 +1931,7 @@ swatch	Aqua	אקווה (טורקיז בהיר)
 	Arrowheads:	ראשי חץ:
 @msg	arrowScale must be [start, end]	arrowScale חייב להיות [start, end]
 	Art	גרפיקה
+page-box	Art	גרפיקה
 	Art & Illustration	אמנות ואיור
 	Art and Bright Colors	גרפיקה וצבעים בהירים
 	Art box	תיבת גרפיקה
@@ -2228,6 +2229,7 @@ swatch	Black	שחור
 	Black Overprint	הדפסת-על של שחור
 	BLANK DOCUMENT PRESETS	הגדרות קבועות מראש למסמך ריק
 	Bleed	גלישת דפוס (Bleed)
+page-box	Bleed	גלישת דפוס
 @msg	bleed must be 0–{MAX_BLEED} pt: a number, [top, bottom, left, right] or {{top, bottom, left, right}}	bleed חייב להיות 0–{MAX_BLEED} נק': מספר, [top, bottom, left, right] או {{top, bottom, left, right}}
 	Bleed:	גלישת דפוס:
 	Bleeds	גלישות דפוס
@@ -2285,6 +2287,7 @@ axis	Both	שניהם
 	Bottom-Justified Tab	טאב מיושר למטה
 	Bottom-to-Bottom Leading	מרווח שורות מתחתית לתחתית
 	Bounding Box	תיבה תוחמת
+page-box	Bounding Box	תיבה תוחמת
 	Bounds	גבולות
 	Bounds (Fill Proportionally)	גבולות (מילוי פרופורציונלי)
 	Bounds (Fit Proportionally)	גבולות (התאמה פרופורציונלית)
@@ -2336,6 +2339,7 @@ swatch	Brights	צבעים עזים
 	Bronze	ברונזה
 	Brown	חום
 swatch	Brown	חום
+	Browse	עיון
 	Browser	דפדפן
 	Brush Affects:	המברשת משפיעה על:
 	Brush Art	גרפיקת מברשת
@@ -2764,7 +2768,7 @@ swatch	Chocolate	שוקולד
 @msg	CMX pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	עמודי CMX ארוכים מ-163,830 נקודות נפתחו באורך זה, וגרפיקה סמוך לקצותיהם נמצאת מחוץ למשטח היצירה
 @msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out	טקסט, תמונות, מלבנים, אליפסות, נתיבי חיתוך ואובייקטים נוספים של CMX ש-VectorCraft עדיין אינו קורא הושמטו
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	צבעי CMYK מודפסים עם הערכים שלהם; כשכבוי, גם הם עוברים דרך הגדרות הצבע.
+	CMYK colors print with their own values; off, they go through the color settings too.	צבעי CMYK מודפסים עם הערכים שלהם; כשכבוי, גם הם עוברים דרך הגדרות הצבע.
 	CMYK Equivalents	ערכי CMYK מקבילים
 	CMYK Images	תמונות CMYK
 @msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB	תמונות CMYK שלא ניתן היה לקרוא את הדגימות שלהן ב-CMYK יובאו ב-RGB
@@ -2919,7 +2923,7 @@ swatch	Coffee	קפה
 	Complexity:	מורכבות:
 @msg	composer must be "singleLine", "everyLine", "standardSingleLine" or "standardEveryLine"	composer חייב להיות "singleLine", "everyLine", "standardSingleLine" או "standardEveryLine"
 	Composite	מורכב
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	צבעים משולבים מומרים אליו; הפרדות צבע מופרדות לפיו כאשר הוא פרופיל CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	צבעים משולבים מומרים אליו; הפרדות צבע מופרדות לפיו כאשר הוא פרופיל CMYK.
 	Composite Font	גופן מורכב
 	Composite Fonts	גופנים מורכבים
 file-filter	Composite fonts	גופנים משולבים
@@ -4490,6 +4494,8 @@ file-filter	Flattener presets	הגדרות קבועות מראש למשטח שק
 	Font Style	סגנון גופן
 	Font Style:	סגנון גופן:
 	Font Technology	טכנולוגיית גופן
+@id	fontPicker.classScript	קליגרפי
+@id	fontPicker.sample	דוגמה
 	Fonts added in the last 30 days	גופנים שנוספו ב-30 הימים האחרונים
 	Fonts in Document	גופנים במסמך
 	Fonts in Document: {count}	גופנים במסמך: {count}
@@ -4502,6 +4508,9 @@ file-filter	Flattener presets	הגדרות קבועות מראש למשטח שק
 	Fonts used in this document	גופנים שבשימוש במסמך זה
 	Fonts whose licence doesn't allow embedding are not copied.	גופנים שהרישיון שלהם אינו מתיר הטמעה אינם מועתקים.
 	Fonts you install from Browse go here, for every Craft app.	גופנים שמתקינים מהכרטיסייה 'עיון' מופיעים כאן, לשימוש בכל יישומי Craft.
+@id	fontsBrowse.cardSample	דוגמה
+@id	fontsBrowse.tabInstalled	מותקנים
+@id	fontsPanel.display	גופני ראווה
 	For Fractions	עבור שברים
 	For Fractions:	עבור שברים:
 	For you	בשבילך
@@ -5073,7 +5082,7 @@ effect	Horizontal	אופקי
 	Horizontal Stripes	פסים אופקיים
 	Horizontal:	אופקי:
 @msg	horizontalScale	horizontalScale
-	How colours outside the press's gamut are separated.	כיצד מופרדים צבעים שמחוץ לטווח הצבעים של הדפוס.
+	How colors outside the press's gamut are separated.	כיצד מופרדים צבעים שמחוץ לטווח הצבעים של הדפוס.
 	How far an arrow key moves the selection; with Shift, it moves ten times as far.	עד כמה מקש חץ מזיז את הבחירה; עם Shift, הוא מזיז פי עשרה.
 	How far right and down Paste moves the copy when it is given no position, as from a script; Paste in the app centers it in the view.	עד כמה 'הדבקה' מזיזה את העותק ימינה ולמטה כאשר לא ניתן לו מיקום, כמו מתוך סקריפט; 'הדבקה' באפליקציה ממקמת אותו במרכז התצוגה.
 	How hold shortcuts work	כיצד פועלים קיצורי החזקה
@@ -6059,6 +6068,7 @@ digits	Malayalam	מליאלאם
 	Measurement Labels	תוויות מדידה
 	Measures objects with their strokes and shape-changing effects for size, position and alignment; shadows, glows and blurs are not measured.	מודד אובייקטים יחד עם קווי המתאר שלהם ואפקטים משני-צורה עבור גודל, מיקום ויישור; צללים, זוהרים וטשטושים אינם נמדדים.
 	Media	מדיה
+page-box	Media	מדיה
 	Media Controls	פקדי מדיה
 	Medium (150 ppi)	בינונית (150 ppi)
 	Medium Dark	כהה בינוני
@@ -9772,6 +9782,7 @@ effect	Soft	רך
 	Sort Objects…	מיון אובייקטים…
 	Sort Swatches	מיון דוגמיות צבע
 	Sort Variables	מיון משתנים
+	Source	מקור
 	Source code on GitHub	קוד מקור ב-GitHub
 	Source Folder:	תיקיית מקור:
 	Source Image	תמונת מקור
@@ -11530,6 +11541,7 @@ file-filter	Tracing presets	הגדרות קבועות מראש לעקיבה
 	Triangle to Bar	משולש לקו
 	Triangles	משולשים
 	Trim	קיצוץ
+page-box	Trim	גודל סופי
 	Trim at Crossings	חיתוך בהצטלבויות
 	Trim at Crossings Tool	כלי החיתוך בהצטלבויות
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	קיצוץ גאומטריה מכוסה בעת הרחבת מראה. תצוגה מקדימה חיה שומרת על המשטח המלא. צבעים שקופים ומשטחים החורגים ממגבלות הנראות שומרים על כל הפאות.
@@ -12934,6 +12946,7 @@ variable-list-two	{0}, {1}	{0} ו{1}
 	Corner Tool	כלי פינות
 	Corners	פינות
 	Corners selected: {count}	פינות שנבחרו: {count}
+page-box	Crop	חיתוך
 	Curvature	עקמומיות
 	Delete Brush	מחיקת מברשת
 	Delete Layer	מחיקת שכבה

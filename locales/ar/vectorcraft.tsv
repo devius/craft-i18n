@@ -1673,6 +1673,7 @@ swatch	Aqua	أزرق مائي
 @msg	arrowAlign must be extend|tip, got {o}	يجب أن تكون arrowAlign إحدى القيم extend|tip، وتم تلقي {o}
 	Arrowheads	رؤوس الأسهم
 	Arrows	الأسهم
+page-box	Art	العمل الفني
 @msg	arrowScale must be [start, end]	يجب أن تكون arrowScale بالشكل [start, end]
 	Art & Illustration	الفن والرسم التوضيحي
 	Art box	مربع العمل الفني
@@ -1895,6 +1896,7 @@ swatch	Black	أسود
 	Black becomes the stroke color and white stays white. Other colors become tints of the stroke color by their lightness.	يصبح الأسود بلون الحد ويبقى الأبيض أبيض. تصبح الألوان الأخرى درجات فاتحة من لون الحد بحسب درجة إضاءتها.
 	Black Overprint	الطباعة الفوقية للأسود
 	Bleed	النزف
+page-box	Bleed	النزف
 @msg	bleed must be 0–{MAX_BLEED} pt: a number, [top, bottom, left, right] or {{top, bottom, left, right}}	يجب أن تكون قيمة bleed بين 0–{MAX_BLEED} pt: رقم، أو [top, bottom, left, right] أو {{top, bottom, left, right}}
 	Bleed:	النزف:
 	Bleeds	مناطق النزف
@@ -1932,6 +1934,7 @@ axis	Both	كلاهما
 	Bottom-Justified Tab	علامة جدولة بمحاذاة سفلية
 	Bottom-to-Bottom Leading	تباعد الأسطر من الأسفل إلى الأسفل
 	Bottom:	أسفل:
+page-box	Bounding Box	المربع المحيط
 	Bow	قوس
 	Box Channel	قناة مربعة
 	Box View	عرض المربع
@@ -2269,7 +2272,7 @@ axis	Both	كلاهما
 @msg	closing needs three anchors	يحتاج closing إلى ثلاث نقاط إرساء
 	Cluster Width	عرض المجموعة العنقودية
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	تُطبع ألوان CMYK بقيمها الخاصة؛ وعند إيقاف هذا الخيار، تمر عبر إعدادات الألوان أيضًا.
+	CMYK colors print with their own values; off, they go through the color settings too.	تُطبع ألوان CMYK بقيمها الخاصة؛ وعند إيقاف هذا الخيار، تمر عبر إعدادات الألوان أيضًا.
 	CMYK Images	صور CMYK
 @msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB	استُوردت بنظام RGB صور CMYK التي تعذرت قراءة عيناتها بنظام CMYK
 @msg	CMYK JPEG XL images can't be read	تتعذر قراءة صور JPEG XL بنظام CMYK
@@ -2379,7 +2382,7 @@ axis	Both	كلاهما
 	Complete	إكمال
 	Complexity:	التعقيد:
 @msg	composer must be "singleLine", "everyLine", "standardSingleLine" or "standardEveryLine"	يجب أن تكون قيمة composer هي "singleLine" أو "everyLine" أو "standardSingleLine" أو "standardEveryLine"
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	تُحوَّل الألوان المركبة إليه؛ وتُفصل الفواصل اللونية به عندما يكون ملف تعريف CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	تُحوَّل الألوان المركبة إليه؛ وتُفصل الفواصل اللونية به عندما يكون ملف تعريف CMYK.
 	Composite Font	خط مركب
 	Composite Fonts	الخطوط المركبة
 	Composite fonts	الخطوط المركبة
@@ -2607,6 +2610,7 @@ swatch	Copper	نحاسي
 	Created:	تاريخ الإنشاء:
 	Croatian	الكرواتية
 	Crop	اقتصاص
+page-box	Crop	الاقتصاص
 @msg	crop `{_1}`: only PDF pages have art, trim, bleed and media boxes; use "crop" or "bounding"	crop `{_1}`: صفحات PDF وحدها تحتوي على مربعات art وtrim وbleed وmedia؛ استخدم "crop" أو "bounding"
 	Crop Image	قص الصورة
 	Crop Marks	علامات الاقتصاص
@@ -3547,6 +3551,7 @@ file-filter	Flattener presets	الإعدادات المسبقة للمسطِّح
 	Font store	مخزن الخطوط
 	Font Style	نمط الخط
 	Font Style:	نمط الخط:
+@id	fontPicker.classScript	خط كتابي
 	Fonts added in the last 30 days	الخطوط المضافة خلال آخر 30 يومًا
 	Fonts in Document	الخطوط في المستند
 @msg	fonts must be a list of composite fonts	يجب أن تكون fonts قائمة بالخطوط المركبة
@@ -3556,6 +3561,8 @@ file-filter	Flattener presets	الإعدادات المسبقة للمسطِّح
 	Fonts used in this document	الخطوط المستخدمة في هذا المستند
 	Fonts whose licence doesn't allow embedding are not copied.	لا تُنسخ الخطوط التي لا يسمح ترخيصها بالتضمين.
 	Fonts you install from Browse go here, for every Craft app.	تظهر هنا الخطوط التي تثبّتها من «تصفح»، لكل تطبيقات Craft.
+@id	fontsBrowse.tabInstalled	المثبّتة
+@id	fontsPanel.display	خط العناوين
 	For Fractions	للكسور
 	For Fractions:	للكسور:
 	For you	لك
@@ -3984,7 +3991,7 @@ effect	Horizontal	أفقي
 	Horizontal Scale	المقياس الأفقي
 	Horizontal:	أفقي:
 @msg	horizontalScale	horizontalScale
-	How colours outside the press's gamut are separated.	كيفية فصل الألوان الواقعة خارج نطاق ألوان المطبعة.
+	How colors outside the press's gamut are separated.	كيفية فصل الألوان الواقعة خارج نطاق ألوان المطبعة.
 	HP-GL Options	خيارات HP-GL
 	HP-GL Options Dialog	مربع حوار خيارات HP-GL
 	HSB	HSB
@@ -4739,6 +4746,7 @@ digits	Malayalam	المالايالامية
 @msg	Measured segment no longer exists	لم يعد المقطع المقاس موجودًا
 	Measurement Labels	تسميات القياس
 	Media	الوسائط
+page-box	Media	حجم الوسائط
 	Media Controls	عناصر التحكم في الوسائط
 	Medium	متوسط
 	Medium Dark	داكن متوسط
@@ -9058,6 +9066,7 @@ file-filter	Tracing presets	الإعدادات المسبقة للتتبع
 @msg	Trap: no edges of different colours meet among the selected objects	التراكب: لا تلتقي حواف بألوان مختلفة بين الكائنات المحددة
 @msg	Trap: select two or more objects filled with solid colours	التراكب: حدد كائنين أو أكثر معبأين بألوان خالصة
 	Trim	قص الحواف
+page-box	Trim	الحجم النهائي
 	Trim at Crossings	القص عند التقاطعات
 	Trim at Crossings Tool	أداة القص عند التقاطعات
 @msg	trim keeps the image's pixels as they are: leave out ppi	يحتفظ trim ببكسلات الصورة كما هي: احذف ppi

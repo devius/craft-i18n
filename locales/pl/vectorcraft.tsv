@@ -284,7 +284,7 @@
 	All Affected Objects	Wszystkie obiekty, których to dotyczy
 	All Artwork Above	Całą kompozycję powyżej
 	All categories	Wszystkie kategorie
-	All colours are within the CMYK gamut	Wszystkie kolory mieszczą się w gamucie CMYK
+@msg	All colors are within the CMYK gamut	Wszystkie kolory mieszczą się w gamucie CMYK
 	All in One Folder	Wszystko w jednym folderze
 	All on Active Artboard	Wszystko na aktywnym obszarze kompozycji
 	All on Same Layers	Wszystko na tych samych warstwach
@@ -292,7 +292,7 @@ file-filter	All placeable files	Wszystkie pliki do umieszczenia
 	All printer's marks	Wszystkie znaczniki drukarskie
 	All Rasterized Regions	Wszystkie rasteryzowane obszary
 file-filter	All readable files	Wszystkie obsługiwane pliki
-	All Scripts	Wszystkie skrypty
+	All Scripts	Wszystkie pisma
 	All shortcuts reset to defaults.	Wszystkie skróty przywrócono do domyślnych.
 	All sources	Wszystkie źródła
 	All Text Objects	Wszystkie obiekty tekstowe
@@ -375,6 +375,7 @@ file-filter	All readable files	Wszystkie obsługiwane pliki
 	Arrow (open)	Strzałka (otwarta)
 	Arrowheads:	Groty strzałek:
 	Art	Artystyczny
+page-box	Art	Grafika
 	Art & Illustration	Sztuka i ilustracja
 	Art Brush Options	Opcje pędzla artystycznego
 	Art Optimized	Zoptymalizowane dla grafiki
@@ -467,6 +468,7 @@ file-filter	All readable files	Wszystkie obsługiwane pliki
 	Black and White Logo	Logo czarno-białe
 	BLANK DOCUMENT PRESETS	USTAWIENIA PUSTEGO DOKUMENTU
 	Bleed	Spad
+page-box	Bleed	Spad
 	Bleed:	Spad:
 	Bleeds	Spady
 	Blend	Przejście
@@ -494,6 +496,7 @@ axis	Both	Obie
 	Bottom-to-Bottom Leading	Interlinia od dołu do dołu
 	Bottom:	Dół:
 	Bounding Box	Obwiednia
+page-box	Bounding Box	Obwiednia
 	Bounds	Granice
 	Bounds (Fill Proportionally)	Granice (wypełnij proporcjonalnie)
 	Bounds (Fit Proportionally)	Granice (dopasuj proporcjonalnie)
@@ -663,7 +666,7 @@ axis	Both	Obie
 @msg	closing needs three anchors	zamknięcie wymaga trzech punktów
 	Clumped	Zbite
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	Kolory CMYK drukują się z własnymi wartościami; po wyłączeniu również przechodzą przez ustawienia kolorów.
+	CMYK colors print with their own values; off, they go through the color settings too.	Kolory CMYK drukują się z własnymi wartościami; po wyłączeniu również przechodzą przez ustawienia kolorów.
 	CMYK Equivalents	Odpowiedniki CMYK
 	CMYK profile in effect	Obowiązujący profil CMYK
 	Collapse Panels to Icons	Zwiń panele do ikon
@@ -730,7 +733,7 @@ axis	Both	Obie
 	Complementary 2	Dopełniające 2
 	Complete	Pełny
 	Complexity:	Złożoność:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	Kolory kompozytowe są do niego konwertowane; rozbarwienia korzystają z niego, gdy jest profilem CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	Kolory kompozytowe są do niego konwertowane; rozbarwienia korzystają z niego, gdy jest profilem CMYK.
 	Compound	Złożone
 	Compound 2	Złożone 2
 	Compound Path	Ścieżka złożona
@@ -869,6 +872,7 @@ axis	Both	Obie
 	Created	Utworzono
 	Created:	Utworzono:
 	Crop	Kadruj
+page-box	Crop	Kadrowanie
 	Crop Image	Kadruj obraz
 	Crop Marks	Znaczniki przycięcia
 	Crop To	Kadruj do
@@ -1432,12 +1436,15 @@ file-filter	Flattener presets	Ustawienia spłaszczania
 	Font sources	Źródła czcionek
 	Font store	Magazyn czcionek
 	Font Style:	Styl czcionki:
+@id	fontPicker.classScript	Pisane
 	Fonts in Document	Czcionki w dokumencie
 	Fonts in Document: {count}	Czcionki w dokumencie: {count}
 	fonts not copied: {fonts}	nieskopiowane czcionki: {fonts}
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	Próbka niezainstalowanej czcionki pojawia się dopiero po wyświetleniu jej podglądu. Nic nie zostanie pobrane, dopóki na to nie zezwolisz.
 	Fonts whose licence doesn't allow embedding are not copied.	Czcionki, których licencja nie zezwala na osadzanie, nie są kopiowane.
 	Fonts you install from Browse go here, for every Craft app.	Tu trafiają czcionki instalowane z karty Przeglądaj, dostępne dla każdej aplikacji Craft.
+@id	fontsBrowse.tabInstalled	Zainstalowane
+@id	fontsPanel.display	Tytułowe
 	For Fractions:	Dla ułamków:
 	Force	Wymuś
 	Forced Line Break	Wymuszony podział wiersza
@@ -1623,7 +1630,7 @@ effect	Horizontal	Poziomo
 	Horizontal Plane	Płaszczyzna pozioma
 	Horizontal Scale %	Skala pozioma %
 	Horizontal:	Poziomo:
-	How colours outside the press's gamut are separated.	Sposób rozbarwiania kolorów spoza gamutu maszyny drukarskiej.
+	How colors outside the press's gamut are separated.	Sposób rozbarwiania kolorów spoza gamutu maszyny drukarskiej.
 	HTML and Images	HTML i obrazy
 	Hyphen Limit:	Limit łączników:
 	Hyphenate	Dziel wyrazy
@@ -1711,10 +1718,12 @@ effect	Horizontal	Poziomo
 	Insert Whitespace Character	Wstaw znak odstępu
 	Inserting, deleting and rotating pages	Wstawianie, usuwanie i obracanie stron
 	Inspect Object	Zbadaj obiekt
+	Install	Instaluj
 	Install for All Apps	Instaluj dla wszystkich aplikacji
 	Install for Craft Apps Only	Instaluj tylko dla aplikacji Craft
 	Install {family}	Instaluj {family}
 	Install {style}	Instaluj {style}
+	Installed	Zainstalowana
 	Installed from {source}	Zainstalowana ze źródła {source}
 	Installed on this system	Zainstalowana w tym systemie
 @msg	Installed plug-in {_1}	Zainstalowano wtyczkę {_1}
@@ -2025,6 +2034,7 @@ lighting	Light	Światło
 @msg	Measured segment no longer exists	Mierzony odcinek już nie istnieje
 	Measurement Labels	Etykiety pomiarów
 	Media	Nośnik
+page-box	Media	Nośnik
 	Medium	Średni
 	Medium (150 ppi)	Średnia (150 ppi)
 	Medium Dark	Średnio ciemny
@@ -3097,6 +3107,7 @@ diagnostics	render	renderowanie
 	Same file	Ten sam plik
 	Same item as a later row	Ten sam element co w dalszym wierszu
 	Same size	Ten sam rozmiar
+	Sample	Próbka
 	Sample Color	Pobierz kolor
 	Sample Color from Screen	Pobierz kolor z ekranu
 	Sample Text	Przykładowy tekst
@@ -3932,6 +3943,7 @@ file-filter	Templates	Szablony
 	Triangle (open)	Trójkąt (otwarty)
 	Triangle to Bar	Trójkąt z kreską
 	Trim	Przytnij
+page-box	Trim	Format netto
 	Trim covered geometry on Expand Appearance. Live preview keeps the full surface. Transparent paints and surfaces exceeding visibility limits retain all faces.	Przy rozszerzaniu wyglądu przycina zakrytą geometrię. Podgląd na żywo zachowuje całą powierzchnię. Przezroczyste farby i powierzchnie przekraczające limity widoczności zachowują wszystkie ściany.
 	Trim mark weight:	Grubość znaczników przycięcia:
 	Trim marks	Znaczniki przycięcia
