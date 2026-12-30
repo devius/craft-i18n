@@ -11,6 +11,1774 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
+	pixels	პიქსელი
+	black	შავი
+	Local Adaptation	ლოკალური ადაპტაცია
+	in	დუიმი
+	width	სიგანე
+	Encoding	კოდირება
+	white	თეთრი
+	pt	პუნქტი
+	Export the mockup to a different file to preserve the editable original.	შეასრულეთ მაკეტის ექსპორტი სხვა ფაილში, რომ რედაქტირებადი ორიგინალი შენარჩუნდეს.
+	no document open	გახსნილი დოკუმენტი არ არის
+	CMYK	CMYK
+	Blend Text Colors Using Gamma	ტექსტის ფერების შერევა გამის გამოყენებით
+	Brick Fill	აგურისებრი შევსება
+	Cross Weave	ჯვარედინი წნული
+	Place Along Path	ტრაექტორიის გასწვრივ განთავსება
+	Random Fill	შემთხვევითი შევსება
+	Spiral	სპირალი
+	Symmetry Fill	სიმეტრიული შევსება
+	Clarity and dehaze	სიცხადე და ბურუსის მოცილება
+	Color and vibrance	ფერი და სიხალასე
+	mm	მილიმეტრი
+	pencil	ფანქარი
+	New Set	ახალი ნაკრები
+	Equalize Histogram	ჰისტოგრამის გათანაბრება
+	Exposure needs an RGB or Grayscale document (this one is {mode})	ექსპოზიციას სჭირდება RGB ან ნაცრისფერი ტონების დოკუმენტი (ამ დოკუმენტის რეჟიმია {mode})
+	Data points must be set before measurements can be recorded.	გაზომვების ჩაწერამდე მონაცემთა წერტილები უნდა დაყენდეს.
+	the layer is locked	შრე ჩაკეტილია
+	Artboard Names	სამუშაო დაფების სახელები
+	Canvas Extension	ტილოს გაფართოება
+	Duplicate Artboard	სამუშაო დაფის დუბლირება
+	Edit Artboards	სამუშაო დაფების რედაქტირება
+	New Artboard	ახალი სამუშაო დაფა
+	Camera Raw Filter	Camera Raw ფილტრი
+	Place	განთავსება
+	Set	ნაკრები
+	This step plays with the remembered Content-Aware Fill settings, and their Custom sampling area isn't remembered. Fill once with Auto or Rectangular sampling in Content-Aware Fill, then play it again.	ეს ნაბიჯი სრულდება „შიგთავსის გათვალისწინებით შევსების“ დამახსოვრებული პარამეტრებით, ნიმუშის აღების მორგებული არე კი არ იმახსოვრება. ერთხელ შეავსეთ „შიგთავსის გათვალისწინებით შევსებაში“ ნიმუშის აღების ავტომატური ან მართკუთხა არით, შემდეგ კი ნაბიჯი ხელახლა გაუშვით.
+	JPEG	JPEG
+	px	პიქსელი
+	TIFF	TIFF
+	Channel Options	არხის პარამეტრები
+	New Spot Channel	ახალი სპოტ-ფერის არხი
+	Quick Mask Options	სწრაფი ნიღბის პარამეტრები
+	Quick Mask requires channels, and Bitmap documents have none.	სწრაფ ნიღაბს არხები სჭირდება, ბიტურ დოკუმენტებს კი არხები არ აქვს.
+	Merge Channels	არხების შერწყმა
+	Convert to Working RGB	სამუშაო RGB-ში გარდაქმნა
+	Europe General Purpose 3	ევროპა, ზოგადი დანიშნულება 3
+	Europe Prepress 3	ევროპა, ბეჭდვისწინა მომზადება 3
+	Europe Web/Internet 2	ევროპა, ვები/ინტერნეტი 2
+	Japan Color for Newspaper	იაპონია, გაზეთის ფერები
+	Japan General Purpose 2	იაპონია, ზოგადი დანიშნულება 2
+	Japan Magazine Advertisement Color	იაპონია, ჟურნალის რეკლამის ფერები
+	Japan Prepress 2	იაპონია, ბეჭდვისწინა მომზადება 2
+	Japan Web/Internet	იაპონია, ვები/ინტერნეტი
+	Monitor Color	მონიტორის ფერი
+	North America General Purpose 2	ჩრდილოეთ ამერიკა, ზოგადი დანიშნულება 2
+	North America Newspaper	ჩრდილოეთ ამერიკა, გაზეთი
+	North America Prepress 2	ჩრდილოეთ ამერიკა, ბეჭდვისწინა მომზადება 2
+	North America Web/Internet	ჩრდილოეთ ამერიკა, ვები/ინტერნეტი
+	the layer is locked, so Content-Aware Fill cannot fill it	შრე ჩაკეტილია, ამიტომ „შიგთავსის გათვალისწინებით შევსება“ მას ვერ შეავსებს
+	the layer's group is locked, so Content-Aware Fill cannot add a layer to it	შრის ჯგუფი ჩაკეტილია, ამიტომ „შიგთავსის გათვალისწინებით შევსება“ მასში შრეს ვერ დაამატებს
+	Could not define the custom shape because the current path is empty.	მორგებული ფიგურის განსაზღვრა ვერ მოხერხდა, რადგან მიმდინარე ტრაექტორია ცარიელია.
+	Shape Name	ფიგურის სახელი
+	You must specify a name for the shape.	მიუთითეთ ფიგურის სახელი.
+	Could not complete your request because its group is locked	მოთხოვნა ვერ შესრულდა, რადგან მისი ჯგუფი ჩაკეტილია
+	Load Multiple DICOM Files…	რამდენიმე DICOM ფაილის ჩატვირთვა…
+	Open as Smart Object…	ჭკვიან ობიექტად გახსნა…
+	Layers to Files needs a document with multiple layers.	„შრეები ფაილებად“ რამდენიმეშრიან დოკუმენტს საჭიროებს.
+	Please specify destination.	მიუთითეთ დანიშნულების ადგილი.
+	BMP	BMP
+	PNG	PNG
+	Placing is not available for Indexed Color documents.	ინდექსირებული ფერის დოკუმენტებში განთავსება მიუწვდომელია.
+	WebP	WebP
+	Rendering	რენდერირება
+	You must save to at least one file type.	უნდა შეინახოთ სულ მცირე ერთი ტიპის ფაილად.
+	The saved RAW color profile is unavailable. The image opened in Display P3.	შენახული RAW ფერის პროფილი მიუწვდომელია. გამოსახულება გაიხსნა Display P3-ში.
+	Convert to Frame	ჩარჩოდ გარდაქმნა
+	Merged	შერწყმული
+	AI Blend into Scene	AI-ით სცენასთან შეხამება
+	the document has only the Background layer	დოკუმენტს მხოლოდ ფონის შრე აქვს
+	Merge Clipping Mask	მომჭრელი ნიღბის შერწყმა
+	too large	ზედმეტად დიდია
+	Bricks	აგური
+	Rotate Canvas	ტილოს შემობრუნება
+	Import Patterns…	პატერნების იმპორტი…
+	Could not use the perspective crop tool because it does not work with Bitmap images (convert image to Grayscale mode to edit).	პერსპექტიული ჩამოჭრის ხელსაწყო ვერ გამოიყენება, რადგან ის ბიტურ გამოსახულებებთან არ მუშაობს (რედაქტირებისთვის გამოსახულება გარდაქმენით ნაცრისფერი ტონების რეჟიმში).
+	Could not use the perspective crop tool because the image contains unsupported layers types.	პერსპექტიული ჩამოჭრის ხელსაწყო ვერ გამოიყენება, რადგან გამოსახულება მხარდაუჭერელი ტიპის შრეებს შეიცავს.
+	Export Selected Brushes…	მონიშნული ფუნჯების ექსპორტი…
+	Export Selected Gradients…	მონიშნული გრადიენტების ექსპორტი…
+	Hard Round	ხისტი მრგვალი
+	Import Gradients…	გრადიენტების იმპორტი…
+	{name} Folder	{name}-ის საქაღალდე
+	No sky was detected	ცა ვერ მოიძებნა
+	Convert to Mockup	მაკეტად გარდაქმნა
+	a smart object's contents are open for editing; close the contents document (save it first to keep its edits) before converting it	ჭკვიანი ობიექტის შიგთავსი რედაქტირებისთვის გახსნილია; გარდაქმნამდე დახურეთ შიგთავსის დოკუმენტი (ცვლილებების შესანარჩუნებლად ჯერ შეინახეთ)
+	Mockup Settings	მაკეტის პარამეტრები
+	Clarity and dehaze…	სიცხადე და ბურუსის მოცილება…
+	Grain…	მარცვლოვნება…
+	Move Layer Mask	შრის ნიღბის გადაადგილება
+	Reset {}	ჩამოყრა: {}
+	Replace Adjustment	კორექციის ჩანაცვლება
+	Audio Track	აუდიო ტრეკი
+	This command is unavailable because the target layer is hidden.	ეს ბრძანება მიუწვდომელია, რადგან სამიზნე შრე დამალულია.
+	Paste without Formatting	ფორმატირების გარეშე ჩასმა
+	Convert to Dynamic Text	დინამიკურ ტექსტად გარდაქმნა
+	Japanese 78	იაპონური 78
+	Japanese Expert	იაპონური ექსპერტული
+	Japanese Traditional	იაპონური ტრადიციული
+	Justification Alternates	გასწორების ალტერნატივები
+	Kana	კანა
+	Manage Missing Fonts	ნაკლული შრიფტების მართვა
+	Proportional Metrics	პროპორციული მეტრიკა
+	Reset Character	სიმბოლოს პარამეტრების ჩამოყრა
+	Roman Italics	ლათინური კურსივი
+	Match Font…	მსგავსი შრიფტის პოვნა…
+	'{name}' appears more than once in the first line.	„{name}“ პირველ სტრიქონში ერთზე მეტჯერ გვხვდება.
+	Could not parse the file contents as a data set.	ფაილის შიგთავსის მონაცემთა ნაკრებად წაკითხვა ვერ მოხერხდა.
+	Data set {set} was incomplete.	მონაცემთა ნაკრები {set} არასრულია.
+	Export Data Sets as Files	მონაცემთა ნაკრებების ფაილებად ექსპორტი
+	The file is empty: it has no first line of variable names.	ფაილი ცარიელია: მას არ აქვს პირველი სტრიქონი ცვლადების სახელებით.
+	The name '{name}' is not a variable in the current document.	მიმდინარე დოკუმენტში ცვლადი სახელით „{name}“ არ არის.
+	There were not enough variable names in the first line of the text file.	ტექსტური ფაილის პირველ სტრიქონში ცვლადების სახელები საკმარისი არ არის.
+	There were too many variable names in the first line of the text file.	ტექსტური ფაილის პირველ სტრიქონში ცვლადების ზედმეტად ბევრი სახელია.
+	Too many values were listed for data set {set}.	მონაცემთა ნაკრებისთვის {set} ზედმეტად ბევრი მნიშვნელობაა ჩამოთვლილი.
+	Intersect Path with Selection	ტრაექტორიის მონიშნულთან გადაკვეთა
+	Rasterize Vector Mask	ვექტორული ნიღბის რასტრირება
+	Round Corners…	კუთხეების მომრგვალება…
+	Add Anchor Point	საყრდენი წერტილის დამატება
+	Delete Anchor Point	საყრდენი წერტილის წაშლა
+	burn tool	გამამუქებლის ხელსაწყო
+	dodge tool	გამაღიავებლის ხელსაწყო
+	eraser	საშლელი
+	healing brush	აღმდგენი ფუნჯი
+	sponge tool	ღრუბლის ხელსაწყო
+	spot healing brush	წერტილოვანი აღმდგენი ფუნჯი
+	Disable Vector Mask	ვექტორული ნიღბის გამორთვა
+	Ask where to export each time	ყოველ ჯერზე კითხვა, სად მოხდეს ექსპორტი
+	Export files to an assets folder next to the current document	ფაილების ექსპორტი მიმდინარე დოკუმენტის გვერდით, რესურსების საქაღალდეში
+	Selected Slices	მონიშნული ნაჭრები
+	{name}: {error}	{name}: {error}
+	New Filter Layer	ახალი ფილტრის შრე
+	Could not use the patch tool because the target layer is hidden.	საკერებლის ხელსაწყო ვერ გამოიყენება, რადგან სამიზნე შრე დამალულია.
+	Gray, White	ნაცრისფერი, თეთრი
+	50% gray	50% ნაცრისფერი
+	Add or generate images	გამოსახულებების დამატება ან გენერაცია
+	Customize Save Dialog File Formats…	შენახვის დიალოგის ფაილის ფორმატების მორგება…
+	Notifications…	შეტყობინებები…
+	Reset All Warning Dialogs	ყველა გამაფრთხილებელი დიალოგის ჩამოყრა
+	Reset Preferences On Quit	პარამეტრების ჩამოყრა გასვლისას
+	PDF	PDF
+	{key} is an invalid shortcut.  Menu commands must include Ctrl and/or an F-key in their shortcuts.	{key} დაუშვებელი მალსახმობია.  მენიუს ბრძანებების მალსახმობები Ctrl-ს და/ან F-კლავიშს უნდა შეიცავდეს.
+	{key} is an invalid shortcut.  You can only use A-Z for tool shortcuts.	{key} დაუშვებელი მალსახმობია.  ხელსაწყოების მალსახმობებად მხოლოდ A-Z ასოების გამოყენება შეგიძლიათ.
+	Cloud	ღრუბელი
+	Diagonal Lines	დიაგონალური ხაზები
+	Geometric	გეომეტრიული
+	Paper Noise	ქაღალდის ხმაური
+	Textures	ტექსტურები
+	Weave	წნული
+	Convert to Brush Preset	ფუნჯის პრესეტად გარდაქმნა
+	New Tool Preset…	ხელსაწყოს ახალი პრესეტი…
+	Sort by Tool	ხელსაწყოს მიხედვით დალაგება
+	Camera Raw	Camera Raw
+	Camera Raw Defaults	Camera Raw-ის ნაგულისხმევი პარამეტრები
+	All Tools	ყველა ხელსაწყო
+	Save All	ყველაფრის შენახვა
+	Control	მართვა
+	Could not complete your request because the tool does not work with Indexed Color images. Please convert the image to RGB or another supported mode before using.	მოთხოვნა ვერ შესრულდა, რადგან ხელსაწყო ინდექსირებული ფერის გამოსახულებებთან არ მუშაობს. გამოყენებამდე გამოსახულება გარდაქმენით RGB ან სხვა მხარდაჭერილ რეჟიმში.
+	Couldn't find an object to select. There might not be enough edge contrast, or the object might be too small.	მოსანიშნი ობიექტი ვერ მოიძებნა. შესაძლოა, კიდეების კონტრასტი საკმარისი არ არის ან ობიექტი ზედმეტად პატარაა.
+	Chalk	ცარცი
+	Grass	ბალახი
+	Could not use the background eraser because it does not work with 32 bit per channel images (convert image to 8 or 16 bit per channel to edit).	ფონის საშლელი ვერ გამოიყენება, რადგან ის 32 ბიტი/არხის გამოსახულებებთან არ მუშაობს (რედაქტირებისთვის გამოსახულება გარდაქმენით 8 ან 16 ბიტი/არხად).
+	Could not use the background eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).	ფონის საშლელი ვერ გამოიყენება, რადგან ის ბიტურ გამოსახულებებთან არ მუშაობს (რედაქტირებისთვის გამოსახულება გარდაქმენით ნაცრისფერი ტონების რეჟიმში).
+	Could not use the magic eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).	ჯადოსნური საშლელი ვერ გამოიყენება, რადგან ის ბიტურ გამოსახულებებთან არ მუშაობს (რედაქტირებისთვის გამოსახულება გარდაქმენით ნაცრისფერი ტონების რეჟიმში).
+	Could not use the magic eraser because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	ჯადოსნური საშლელი ვერ გამოიყენება, რადგან ის ინდექსირებული ფერის გამოსახულებებთან არ მუშაობს (რედაქტირებისთვის გამოსახულება გარდაქმენით RGB ფერის რეჟიმში).
+	Content-Aware Move Selection	მონიშნულის გადაადგილება შიგთავსის გათვალისწინებით
+	Could not use the Content-Aware Move tool because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	შიგთავსის გათვალისწინებით გადაადგილების ხელსაწყო ვერ გამოიყენება, რადგან ის ინდექსირებული ფერის გამოსახულებებთან არ მუშაობს (რედაქტირებისთვის გამოსახულება გარდაქმენით RGB ფერის რეჟიმში).
+	Could not use the Content-Aware Move tool because the layer is locked.	შიგთავსის გათვალისწინებით გადაადგილების ხელსაწყო ვერ გამოიყენება, რადგან შრე ჩაკეტილია.
+	Could not use the Content-Aware Move tool because the selected area is empty.	შიგთავსის გათვალისწინებით გადაადგილების ხელსაწყო ვერ გამოიყენება, რადგან მონიშნული არე ცარიელია.
+	Could not use the Content-Aware Move tool because the target layer is hidden.	შიგთავსის გათვალისწინებით გადაადგილების ხელსაწყო ვერ გამოიყენება, რადგან სამიზნე შრე დამალულია.
+	blur tool	გაბუნდოვნების ხელსაწყო
+	sharpen tool	გამკვეთრების ხელსაწყო
+	smudge tool	გადღაბნის ხელსაწყო
+	Cannot erase to history because the source history state has no matching layer.	ისტორიამდე წაშლა ვერ მოხერხდა, რადგან ისტორიის საწყის მდგომარეობას შესაბამისი შრე არ აქვს.
+	Could not set the clone source because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	კლონირების წყარო ვერ დაყენდა, რადგან ეს ინდექსირებული ფერის გამოსახულებებთან არ მუშაობს (რედაქტირებისთვის გამოსახულება გარდაქმენით RGB ფერის რეჟიმში).
+	Could not use the spot healing brush because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	წერტილოვანი აღმდგენი ფუნჯი ვერ გამოიყენება, რადგან ის ინდექსირებული ფერის გამოსახულებებთან არ მუშაობს (რედაქტირებისთვის გამოსახულება გარდაქმენით RGB ფერის რეჟიმში).
+	Could not use the patch tool because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	საკერებლის ხელსაწყო ვერ გამოიყენება, რადგან ის ინდექსირებული ფერის გამოსახულებებთან არ მუშაობს (რედაქტირებისთვის გამოსახულება გარდაქმენით RGB ფერის რეჟიმში).
+	Could not use the patch tool because the layer is locked.	საკერებლის ხელსაწყო ვერ გამოიყენება, რადგან შრე ჩაკეტილია.
+	Could not use the patch tool because the selected area is empty.	საკერებლის ხელსაწყო ვერ გამოიყენება, რადგან მონიშნული არე ცარიელია.
+	Copy CSS	CSS-ის კოპირება
+	Copy SVG	SVG-ის კოპირება
+	Delete Note	შენიშვნის წაშლა
+	a Type Path takes no pasted components	ტექსტის ტრაექტორიაში კომპონენტების ჩასმა შეუძლებელია
+	Copy Shape Attributes	ფიგურის ატრიბუტების კოპირება
+	Paste Shape Attributes	ფიგურის ატრიბუტების ჩასმა
+	Rake	ფოცხი
+	Sampled Brush	ნიმუშიანი ფუნჯი
+	Black and White	შავ-თეთრი
+	Hard Elliptical	ხისტი ელიფსური
+	Soft Elliptical	რბილი ელიფსური
+	Soft Round	რბილი მრგვალი
+	Airbrush Pressure Flow	აეროგრაფი: ნაკადი დაწოლით
+	Airbrush Soft	რბილი აეროგრაფი
+	Calligraphy Flat	ბრტყელი კალიგრაფიული
+	Canvas Texture	ტილოს ტექსტურა
+	Confetti	კონფეტი
+	Dry Bristle	მშრალი ჯაგარი
+	Dry Media Brushes	მშრალი მასალების ფუნჯები
+	Dual Grain	ორმაგი მარცვლოვნება
+	Foliage	ფოთლები
+	Gouache Flat	ბრტყელი გუაში
+	Halftone Dots	ნახევარტონის წერტილები
+	Hard Pencil	მაგარი ფანქარი
+	Hard Round Fine	ხისტი მრგვალი, წვრილი
+	Hard Round Pressure Opacity	ხისტი მრგვალი: გაუმჭვირვალობა დაწოლით
+	Hard Round Pressure Opacity and Flow	ხისტი მრგვალი: გაუმჭვირვალობა და ნაკადი დაწოლით
+	Hard Round Pressure Size	ხისტი მრგვალი: ზომა დაწოლით
+	Ink Pen	სამელნე კალამი
+	Ink Wash Sponge	განზავებული ტუშის ღრუბელი
+	Oil Bristle	ზეთის ჯაგარი
+	Pastel	პასტელი
+	Soft Pencil	რბილი ფანქარი
+	Soft Round Large	რბილი მრგვალი, დიდი
+	Soft Round Pressure Opacity	რბილი მრგვალი: გაუმჭვირვალობა დაწოლით
+	Soft Round Pressure Opacity and Flow	რბილი მრგვალი: გაუმჭვირვალობა და ნაკადი დაწოლით
+	Soft Round Pressure Size	რბილი მრგვალი: ზომა დაწოლით
+	Special Effects Brushes	სპეციალური ეფექტების ფუნჯები
+	Sponge Texture	ღრუბლის ტექსტურა
+	Stipple	წერტილოვანი დაჩრდილვა
+	Watercolor Detail	აკვარელი, დეტალები
+	Watercolor Salt	აკვარელი, მარილის ეფექტი
+	Watercolor Wash	აკვარელი, თხელი ფენა
+	Watercolor Wet Edges	აკვარელი, სველი კიდეები
+	Wax Crayon	ცვილის ფანქარი
+	Wet Media Brushes	სველი მასალების ფუნჯები
+	Clockwise	საათის ისრის მიმართულებით
+	Thai	ტაილანდური
+	AI Fill…	AI შევსება…
+	Add Noise Layer…	ხმაურის დამატების შრე…
+	Agent	აგენტი
+	Blur Layer	გაბუნდოვნების შრე
+	Blur More Layer	მეტად გაბუნდოვნების შრე
+	Bow	რკალი
+	Box Blur Layer…	ბლოკური გაბუნდოვნების შრე…
+	Color and vibrance…	ფერი და სიხალასე…
+	Convert Point and Paragraph Text	წერტილოვანი და აბზაცის ტექსტის ურთიერთგარდაქმნა
+	Delete Pixel Aspect Ratio…	პიქსელის გვერდების თანაფარდობის წაშლა…
+	Despeckle Layer	ლაქების მოცილების შრე
+	Dust & Scratches Layer…	მტვრისა და ნაკაწრების შრე…
+	Emboss Layer…	რელიეფის შრე…
+	Find Edges Layer	კიდეების პოვნის შრე
+	Gaussian Blur Layer…	გაუსის გაბუნდოვნების შრე…
+	High Pass Layer…	მაღალსიხშირული ფილტრის შრე…
+	Keyboard Shortcuts & Menus…	კლავიატურის მალსახმობები და მენიუები…
+	Maximum Layer…	მაქსიმუმის შრე…
+	Median Layer…	მედიანის შრე…
+	Minimum Layer…	მინიმუმის შრე…
+	Mosaic Layer…	მოზაიკის შრე…
+	Motion Blur Layer…	მოძრაობის გაბუნდოვნების შრე…
+	Pattern Preview Tile Bounds	პატერნის გადახედვის ფილის საზღვრები
+	Reset Pixel Aspect Ratios…	პიქსელის გვერდების თანაფარდობების ჩამოყრა…
+	Sharpen Edges Layer	კიდეების გამკვეთრების შრე
+	Sharpen Layer	გამკვეთრების შრე
+	Sharpen More Layer	მეტად გამკვეთრების შრე
+	Smart Sharpen Layer…	ჭკვიანი გამკვეთრების შრე…
+	Solarize Layer	სოლარიზაციის შრე
+	Standard Vertical Roman Alignment	ლათინური ასოების სტანდარტული ვერტიკალური სწორება
+	Surface Blur Layer…	ზედაპირის გაბუნდოვნების შრე…
+	Unsharp Mask Layer…	არამკვეთრი ნიღბის შრე…
+	Header	ფაილის სათაური
+	AI agents may not use PhotoCraft now. Let them in Preferences › AI Integrations, then ask the agent here.	AI აგენტებს ახლა PhotoCraft-ის გამოყენების უფლება არ აქვთ. დართეთ მათ ნება განყოფილებაში პარამეტრები › AI ინტეგრაციები, შემდეგ კი აგენტს აქ მიმართეთ.
+	Open AI Integrations	AI ინტეგრაციების გახსნა
+@plural	{n} type style loaded|{n} type styles loaded	ჩატვირთულია ტექსტის {n} სტილი|ჩატვირთულია ტექსტის {n} სტილი
+@plural	{n} was kept as the document has it|{n} were kept as the document has them	{n} დარჩა ისე, როგორც დოკუმენტშია|{n} დარჩა ისე, როგორც დოკუმენტშია
+	Answer the open question first.	ჯერ უპასუხეთ გახსნილ შეკითხვას.
+	Commit or cancel the transform first	ჯერ დაადასტურეთ ან გააუქმეთ გარდაქმნა
+	Embedded the linked Smart Object	დაკავშირებული ჭკვიანი ობიექტი ჩაშენდა
+	Exported the lookup table	ფერების ცხრილი ექსპორტირებულია
+	No type styles were loaded: the document already has styles with these names	ტექსტის სტილები არ ჩაიტვირთა: დოკუმენტს ამ სახელების სტილები უკვე აქვს
+	No type styles were loaded: the document has no type layer	ტექსტის სტილები არ ჩაიტვირთა: დოკუმენტს ტექსტური შრე არ აქვს
+	No type styles were loaded: there are no saved default type styles	ტექსტის სტილები არ ჩაიტვირთა: შენახული ნაგულისხმევი სტილები არ არის
+	Saved the Smart Object contents	ჭკვიანი ობიექტის შიგთავსი შენახულია
+	The command "Color Balance" is not currently available.	ბრძანება „ფერთა ბალანსი“ ახლა მიუწვდომელია.
+	Tool preset selection cleared.	ხელსაწყოს პრესეტის არჩევანი მოიხსნა.
+	Updated the Smart Object contents	ჭკვიანი ობიექტის შიგთავსი განახლდა
+	Crop the image?	ჩამოვჭრა გამოსახულება?
+	Add To Selection	მონიშნულზე დამატება
+	Canvas Color	ტილოს ფერი
+	Canvas menu	ტილოს მენიუ
+	Custom Canvas Color	ტილოს მორგებული ფერი
+	Fill Subpaths…	ქვეტრაექტორიების შევსება…
+	Fill Subpath…	ქვეტრაექტორიის შევსება…
+	Free Transform Points	წერტილების თავისუფალი გარდაქმნა
+	Hide Contextual Task Bar	კონტექსტური ამოცანების ზოლის დამალვა
+	Intersect Selection	მონიშნულის გადაკვეთა
+	No active type edit	ტექსტი ახლა არ რედაქტირდება
+	No characters are selected	სიმბოლოები მონიშნული არ არის
+	No text is being edited	არცერთი ტექსტი არ რედაქტირდება
+	Show Contextual Task Bar	კონტექსტური ამოცანების ზოლის ჩვენება
+	Stroke Subpaths…	ქვეტრაექტორიების კონტური…
+	Stroke Subpath…	ქვეტრაექტორიის კონტური…
+	Subtract From Selection	მონიშნულიდან გამოკლება
+	The Type editor could not paste	ტექსტის რედაქტორმა ჩასმა ვერ შეძლო
+	There is no color to sample at this point in this tile.	ფილის ამ წერტილში ნიმუშად ასაღები ფერი არ არის.
+	Select the Mixer Brush to change its settings.	შემრევი ფუნჯის პარამეტრების შესაცვლელად აირჩიეთ ეს ფუნჯი.
+	Crop Preview	ჩამოჭრის გადახედვა
+	Document Tab	დოკუმენტის ჩანართი
+	Could not use the {tool} because the target layer is a group.	{tool} ვერ გამოიყენება, რადგან სამიზნე შრე ჯგუფია.
+	No pixels are more than 50% selected. The selection edges will not be visible.	არცერთი პიქსელი 50%-ზე მეტად მონიშნული არ არის. მონიშვნის კიდეები არ გამოჩნდება.
+	No pixels are selected.	პიქსელები მონიშნული არ არის.
+	Drop files to open them	გასახსნელად ჩააგდეთ ფაილები
+	Batch completed with errors. See the error log for details.	პაკეტური დამუშავება შეცდომებით დასრულდა. დეტალები იხილეთ შეცდომების ჟურნალში.
+	Batch finished, but the error log could not be saved.	პაკეტური დამუშავება დასრულდა, მაგრამ შეცდომების ჟურნალის შენახვა ვერ მოხერხდა.
+	The active document changed. Return to the original document or reopen the dialog.	აქტიური დოკუმენტი შეიცვალა. დაუბრუნდით საწყის დოკუმენტს ან ხელახლა გახსენით დიალოგი.
+	Color Balance reset. Midtones selected.	ფერთა ბალანსი ჩამოიყარა. არჩეულია შუალედური ტონები.
+	Preview (Alt+P)	წინასწარი ნახვა (Alt+P)
+	Preview off	წინასწარი ნახვა გამორთულია
+	Preview on	წინასწარი ნახვა ჩართულია
+	The adjustment target is missing or unavailable.	კორექციის სამიზნე ვერ მოიძებნა ან მიუწვდომელია.
+	Load Preset…	პრესეტის ჩატვირთვა…
+	Minimum: 0, Maximum: 100	მინიმუმი: 0, მაქსიმუმი: 100
+	Preset options	პრესეტის პარამეტრები
+	White balance	თეთრის ბალანსი
+	Blue Filter	ლურჯი ფილტრი
+	Bright Highlights	კაშკაშა ღია ტონები
+	Darker	უფრო მუქი
+	Deep Shadows	ღრმა ჩრდილები
+	Even Color Weights	ფერების თანაბარი წონა
+	Green Filter	მწვანე ფილტრი
+	Infrared Foliage	ინფრაწითელი მცენარეულობა
+	Lighter	უფრო ღია
+	Red Filter	წითელი ფილტრი
+	Strong Blue Filter	ძლიერი ლურჯი ფილტრი
+	Strong Red Filter	ძლიერი წითელი ფილტრი
+	Yellow Filter	ყვითელი ფილტრი
+	No options for Invert	ინვერსიას პარამეტრები არ აქვს
+	This RAW Develop layer can't be edited in the RAW Develop window yet. Its settings can be changed through automation (layer.setAdjustment).	RAW დამუშავების ამ შრის რედაქტირება RAW დამუშავების ფანჯარაში ჯერ შეუძლებელია. მისი პარამეტრების შეცვლა ავტომატიზაციით შეიძლება (layer.setAdjustment).
+	Show previously dismissed warning dialogs again?	კვლავ გამოჩნდეს ადრე გათიშული გამაფრთხილებელი დიალოგები?
+	The preference could not be saved: {error}	პარამეტრის შენახვა ვერ მოხერხდა: {error}
+	Collage	კოლაჟი
+	Cylindrical	ცილინდრული
+	Geometric Distortion	გეომეტრიული დეფორმაცია
+	Projection	პროექცია
+	Reposition	პოზიციის შეცვლა
+	Spherical	სფერული
+	Vignette Removal	ვინიეტის მოცილება
+	Blend Method	შერევის მეთოდი
+	Content-Aware Fill Transparent Areas	გამჭვირვალე არეების შევსება შიგთავსის გათვალისწინებით
+	Seamless Tones and Colors	ტონებისა და ფერების შეუმჩნეველი გადასვლა
+	Blur Pins	გაბუნდოვნების სამაგრები
+	Tip	წვერი
+	RAW Develop is already open	„RAW დამუშავება“ უკვე გახსნილია
+	RAW color profile unavailable	RAW ფერის პროფილი მიუწვდომელია
+	Kept {name}: it could not be moved to the trash ({error})	{name} შენარჩუნებულია: ნაგავში გადატანა ვერ მოხერხდა ({error})
+	Moved {files} to the trash	ნაგავში გადატანილია: {files}
+	RAW Defaults is set to ignore sidecars. Choose Open to apply your edits.	„RAW-ის ნაგულისხმევ პარამეტრებში“ თანმხლები ფაილების იგნორირებაა დაყენებული. ცვლილებების გამოსაყენებლად აირჩიეთ „გახსნა“.
+	it was not opened from a file	ის ფაილიდან არ არის გახსნილი
+	this system has no trash	ამ სისტემას ნაგვის ყუთი არ აქვს
+	A Save Images is still running	გამოსახულებების წინა შენახვა ჯერ კიდევ მიმდინარეობს
+	Images saved: {written}	შენახულია გამოსახულება: {written}
+	Images saved: {written} of {count}. Could not be saved: {failed}	შენახულია გამოსახულება: {written} / {count}. ვერ შეინახა: {failed}
+	Save Images failed: {error}	გამოსახულებების შენახვა ვერ მოხერხდა: {error}
+	Save Images stopped. Images saved: {written} of {count}	გამოსახულებების შენახვა შეჩერდა. შენახულია გამოსახულება: {written} / {count}
+	Save Images stopped; the images saved before are kept	გამოსახულებების შენახვა შეჩერდა; მანამდე შენახული გამოსახულებები რჩება
+	Saved with notes	შენახულია შენიშვნებით
+	Saving {count} images	გამოსახულებების შენახვა: {count}
+	Click and drag to adjust the satin effect.	ატლასის ეფექტის მოსარგებად დაწკაპეთ და გადაათრიეთ.
+	Layer Mask Display Options	შრის ნიღბის ჩვენების პარამეტრები
+	Mask Color	ნიღბის ფერი
+	The Color Picker's document is no longer active.	ფერის ამრჩევის დოკუმენტი აღარ არის აქტიური.
+	Ask When Opening	გახსნისას კითხვა
+	Conversion Options	გარდაქმნის პარამეტრები
+	Convert to Working CMYK	სამუშაო CMYK-ში გარდაქმნა
+	Convert to Working Gray	სამუშაო ნაცრისფერში გარდაქმნა
+	Missing Profiles:	პროფილის არქონა:
+	Preserve Embedded Profiles	ჩაშენებული პროფილების შენარჩუნება
+	Profile Mismatches:	პროფილების შეუსაბამობა:
+	Use Black Point Compensation	შავი წერტილის კომპენსაციის გამოყენება
+	Use Dither (8-bit/channel images)	დიზერინგის გამოყენება (8 ბიტი/არხის გამოსახულებები)
+	Palette	პალიტრა
+	Source Mode	წყაროს რეჟიმი
+	Target Mode	სამიზნე რეჟიმი
+	not a Contact Sheet II settings file	ეს „საკონტაქტო ფურცელი II“-ის პარამეტრების ფაილი არ არის
+	pixels/cm	პიქსელი/სანტიმეტრი
+	pixels/inch	პიქსელი/დუიმი
+	Bit Depth	ბიტური სიღრმე
+	Flatten All Layers	ყველა შრის ერთ შრედ გაერთიანება
+	Group Images by Folder	გამოსახულებების დაჯგუფება საქაღალდეების მიხედვით
+	Images in subfolders will start on a new Contact Sheet	ქვესაქაღალდეების გამოსახულებები ახალი საკონტაქტო ფურცლიდან დაიწყება
+	Include Subfolders	ქვესაქაღალდეების ჩართვა
+	Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted.	არასწორი რიცხვითი მნიშვნელობა. საჭიროა მნიშვნელობა {low}-დან {high}-მდე. ჩასმულია წინა მნიშვნელობა.
+	Load Contact Sheet Settings	საკონტაქტო ფურცლის პარამეტრების ჩატვირთვა
+	Restore default settings?	აღვადგინო ნაგულისხმევი პარამეტრები?
+	Rotate For Best Fit	შემობრუნება უკეთ ჩასატევად
+	Save Contact Sheet Settings	საკონტაქტო ფურცლის პარამეტრების შენახვა
+	Script Alert	სკრიპტის შეტყობინება
+	Source Images	წყარო გამოსახულებები
+	Use Auto-Spacing	ავტომატური ინტერვალის გამოყენება
+	Use Filename as Caption	ფაილის სახელის წარწერად გამოყენება
+	[Select Image Folder]	[აირჩიეთ გამოსახულებების საქაღალდე]
+	Converted to layers. Smart filters that could not be kept were discarded: {count}	გარდაიქმნა შრეებად. ჭკვიანი ფილტრები, რომელთა შენარჩუნება ვერ მოხერხდა, გაუქმდა: {count}
+	Keep the smart filters? Yes applies them to the pixels of the converted layers; No discards them.	შევინარჩუნო ჭკვიანი ფილტრები? „დიახ“ მათ გარდაქმნილი შრეების პიქსელებზე გამოიყენებს, „არა“ კი გააუქმებს.
+	The smart object changed before it could be converted.	ჭკვიანი ობიექტი გარდაქმნამდე შეიცვალა.
+	Answer the open question first, then convert the smart object again.	ჯერ უპასუხეთ გახსნილ შეკითხვას, შემდეგ კი ხელახლა გარდაქმენით ჭკვიანი ობიექტი.
+	Keep the smart object's transform on the converted layers?	შევუნარჩუნო გარდაქმნილ შრეებს ჭკვიანი ობიექტის გეომეტრიული გარდაქმნა?
+	The document changed. Please convert the smart object again.	დოკუმენტი შეიცვალა. გთხოვთ, ჭკვიანი ობიექტი ხელახლა გარდაქმნათ.
+	Changing modes will discard an adjustment layer; change mode anyway?	რეჟიმის შეცვლა მაკორექტირებელ შრეს გააუქმებს; მაინც შევცვალო რეჟიმი?
+	A brush preset keeps everything such a tool preset keeps, and also shows a stroke preview and can be sorted into groups.	ფუნჯის პრესეტი ინახავს ყველაფერს, რასაც ხელსაწყოს ასეთი პრესეტი, და ამასთან მონასმის ნიმუშსაც აჩვენებს და ჯგუფებში ნაწილდება.
+	Convert Tool Presets	ხელსაწყოს პრესეტების გარდაქმნა
+	Make brush presets from the tool presets that can become one?	შევქმნა ფუნჯის პრესეტები ხელსაწყოს იმ პრესეტებიდან, რომელთა გარდაქმნაც შესაძლებელია?
+	PhotoCraft tutorials	PhotoCraft-ის გაკვეთილები
+	Remove Tool Presets After Conversion	გარდაქმნის შემდეგ ხელსაწყოს პრესეტების წაშლა
+	Count Group	დათვლის ჯგუფი
+	Count Group Name	დათვლის ჯგუფის სახელი
+	Count Group Name:	დათვლის ჯგუფის სახელი:
+	The document changed. Open Count Group Name again.	დოკუმენტი შეიცვალა. ხელახლა გახსენით „დათვლის ჯგუფის სახელი“.
+	Report a problem	პრობლემის შეტყობინება
+	Brush tip preview	ფუნჯის წვერის გადახედვა
+	Brush tip preview unavailable	ფუნჯის წვერის გადახედვა მიუწვდომელია
+	Pattern Name	პატერნის სახელი
+	Pattern preview	პატერნის გადახედვა
+	Answer the open question first, then delete the group again.	ჯერ უპასუხეთ გახსნილ შეკითხვას, შემდეგ კი ხელახლა წაშალეთ ჯგუფი.
+	Brush group deleted.	ფუნჯების ჯგუფი წაიშალა.
+	Delete the group “{group}” and its brushes?	წავშალო ჯგუფი „{group}“ და მისი ფუნჯები?
+	The brush presets changed. Please request deletion again.	ფუნჯის პრესეტები შეიცვალა. გთხოვთ, წაშლა ხელახლა მოითხოვოთ.
+	Delete the group “{group}” and its contents or delete only the group?	წავშალო ჯგუფი „{group}“ შიგთავსიანად თუ მხოლოდ ჯგუფი?
+	Group Only	მხოლოდ ჯგუფი
+	Group and Contents	ჯგუფი და შიგთავსი
+	Crop the image before closing?	ჩამოვჭრა გამოსახულება დახურვამდე?
+	Free Transform is open; apply or cancel it before closing this view.	თავისუფალი გარდაქმნა გახსნილია; ამ ხედის დახურვამდე გამოიყენეთ ან გააუქმეთ ის.
+	Add Pin	სამაგრის დამატება
+	As:	როგორც:
+	Duplicate:	დუბლირება:
+	Duplicate Group	ჯგუფის დუბლირება
+	The destination document is no longer open. Choose another one.	დანიშნულების დოკუმენტი აღარ არის გახსნილი. აირჩიეთ სხვა.
+	The document name must be text.	დოკუმენტის სახელი ტექსტი უნდა იყოს.
+	The document or selected layers changed. Choose Duplicate Layer again.	დოკუმენტი ან მონიშნული შრეები შეიცვალა. ხელახლა აირჩიეთ „შრის დუბლირება“.
+	no destination document	დანიშნულების დოკუმენტი არ არის
+	All Paths	ყველა ტრაექტორია
+	Choose a folder for the droplet's output...	აირჩიეთ საქაღალდე დროპლეტის შედეგებისთვის...
+	Choose...	არჩევა...
+	Dir	საქაღალდე
+	Event	მოვლენა
+	Export Paths to File	ტრაექტორიების ფაილში ექსპორტი
+	Log Errors to File	შეცდომების ფაილში ჩაწერა
+	Override Action "Open" Commands	მოქმედების „გახსნის“ ბრძანებების უგულებელყოფა
+	Override Action "Save As" Commands	მოქმედების „შენახვა როგორც“ ბრძანებების უგულებელყოფა
+	Save Droplet In	დროპლეტის შენახვის ადგილი
+	Save and Close	შენახვა და დახურვა
+	Save droplet in (*.pcdroplet)	დროპლეტის შენახვის ადგილი (*.pcdroplet)
+	Script Files	სკრიპტის ფაილები
+	Specify name and choose location for error log file	მიუთითეთ შეცდომების ჟურნალის ფაილის სახელი და აირჩიეთ მდებარეობა
+	Stop for Errors	შეცდომისას შეჩერება
+	Suppress Color Profile Warnings	ფერის პროფილის გაფრთხილებების გარეშე
+	Suppress File Open Options Dialogs	ფაილის გახსნის პარამეტრების დიალოგების გარეშე
+	You must choose a destination folder.	აირჩიეთ დანიშნულების საქაღალდე.
+	Choose package destination	აირჩიეთ შეფუთვის დანიშნულების ადგილი
+	A bleed this wide leaves no image inside the trim. Use a width of {limit} {unit} or less.	ასეთი განიერი ჭრისპირა არე ჩამოჭრის ხაზის შიგნით გამოსახულებას აღარ ტოვებს. მიუთითეთ სიგანე {limit} {unit} ან ნაკლები.
+	Any bleed leaves no image inside the trim at this print size. Enter 0 {unit} for no bleed.	ბეჭდვის ამ ზომაზე ნებისმიერი ჭრისპირა არე ჩამოჭრის ხაზის შიგნით გამოსახულებას აღარ ტოვებს. თუ ჭრისპირა არე არ გჭირდებათ, შეიყვანეთ 0 {unit}.
+	Bleed	ჭრისპირა არე
+	Bleed...	ჭრისპირა არე...
+	Color Handling	ფერების დამუშავება
+	Printer Profile	პრინტერის პროფილი
+	Printer Properties needs an open PhotoCraft window.	პრინტერის თვისებებს PhotoCraft-ის გახსნილი ფანჯარა სჭირდება.
+	Remember to disable the printer's color management in the print settings dialog box.	არ დაგავიწყდეთ პრინტერის ფერების მართვის გამორთვა ბეჭდვის პარამეტრების დიალოგში.
+	Remember to enable the printer's color management in the print settings dialog box.	არ დაგავიწყდეთ პრინტერის ფერების მართვის ჩართვა ბეჭდვის პარამეტრების დიალოგში.
+	Rendering Intent	რენდერინგის განზრახვა
+	Scale (%)	მასშტაბი (%)
+	Separations	სეპარაციები
+	This bleed does not fit the print layout.	ეს ჭრისპირა არე ბეჭდვის განლაგებაში არ ეტევა.
+	No slices are selected. Click a slice in the preview to select it.	ნაჭრები მონიშნული არ არის. ნაჭრის მოსანიშნად დაწკაპეთ მასზე გადახედვაში.
+	{count} stored slices past the first {max} were ignored	იგნორირებულია შენახული ნაჭერი: {count} (დამუშავდა მხოლოდ პირველი {max})
+	% of height	სიმაღლის %
+	% of width	სიგანის %
+	Adjust spacing to fit	ინტერვალის მორგება ჩასატევად
+	Alternate patterns	პატერნების მონაცვლეობა
+	Angle from path	კუთხე ტრაექტორიის მიმართ
+	Brightness randomness	სიკაშკაშის შემთხვევითობა
+	Color randomness	ფერის შემთხვევითობა
+	Distance from path	მანძილი ტრაექტორიიდან
+	Keep pattern upright	პატერნის ვერტიკალურად შენარჩუნება
+	Max distance from path	მაქსიმალური მანძილი ტრაექტორიიდან
+	Maximum scale factor	მასშტაბის მაქსიმალური კოეფიციენტი
+	Minimum scale factor	მასშტაბის მინიმალური კოეფიციენტი
+	No pattern to preview	გადასახედი პატერნი არ არის
+	Offset between rows	სტრიქონებს შორის წანაცვლება
+	Pattern Scale	პატერნის მასშტაბი
+	Pattern rotate angle	პატერნის შემობრუნების კუთხე
+	Pattern spacing	პატერნებს შორის ინტერვალი
+	Pattern translation along height	პატერნის წანაცვლება სიმაღლეზე
+	Pattern translation along width	პატერნის წანაცვლება სიგანეზე
+	Ring spacing	რგოლებს შორის ინტერვალი
+	Rotate pattern	პატერნის შემობრუნება
+	Scale progression	მასშტაბის პროგრესია
+	Skip symbol rotation	სიმბოლოს შემობრუნების გარეშე
+	Symmetry type	სიმეტრიის ტიპი
+	The document or active layer changed. Open Fill again.	დოკუმენტი ან აქტიური შრე შეიცვალა. ხელახლა გახსენით „შევსება“.
+	Artboards To PDF was successful.	„სამუშაო დაფები PDF-ად“ წარმატებით შესრულდა.
+	Choose a displacement map	აირჩიეთ წანაცვლების რუკა
+	Closed document	დახურული დოკუმენტი
+	Imported {profile}. It cannot be selected as a working space in Color Settings.	იმპორტირებულია {profile}. „ფერის პარამეტრებში“ მისი სამუშაო სივრცედ არჩევა შეუძლებელია.
+	Layer Comps To Files was successful.	„შრეების კომპოზიციები ფაილებად“ წარმატებით შესრულდა.
+	New Artboard from Layers	ახალი სამუშაო დაფა შრეებიდან
+	Scale Layer Effects	შრის ეფექტების მასშტაბირება
+	Shape preview	ფიგურის გადახედვა
+	The layers don't overlap enough to find an alignment. Images meant to be aligned should overlap by about 40%.	შრეები გასასწორებლად საკმარისად არ ფარავს ერთმანეთს. გასასწორებელი გამოსახულებები ერთმანეთს დაახლოებით 40%-ით უნდა ფარავდეს.
+	Ungrouped Actions	დაუჯგუფებელი მოქმედებები
+	Auto Scale Image	გამოსახულების ავტომატური მასშტაბირება
+	BGR	BGR
+	Chromatic Aberration	ქრომატული აბერაცია
+	Data Order	მონაცემების მიმდევრობა
+	Eyedroppers	პიპეტები
+	Matte Color	მატის ფერი
+	Table Order	ცხრილის მიმდევრობა
+	There are no options for this HDR Toning method	HDR ტონირების ამ მეთოდს პარამეტრები არ აქვს
+	Use Selection in Source to Calculate Colors	წყაროს მონიშნულის გამოყენება ფერების გამოსათვლელად
+	Use Selection in Target to Calculate Adjustment	სამიზნის მონიშნულის გამოყენება კორექციის გამოსათვლელად
+	Vignette	ვინიეტი
+	No document is open.	გახსნილი დოკუმენტი არ არის.
+	The document or filter layer changed. Reopen its dialog.	დოკუმენტი ან ფილტრის შრე შეიცვალა. ხელახლა გახსენით მისი დიალოგი.
+	The filter layer's dialog lost its target. Reopen its dialog.	ფილტრის შრის დიალოგმა სამიზნე დაკარგა. ხელახლა გახსენით მისი დიალოგი.
+	The layer is not a filter layer.	ეს შრე ფილტრის შრე არ არის.
+	Answer the layer warning to continue	გასაგრძელებლად უპასუხეთ შრის გაფრთხილებას
+	Cancel could not take back the replacements: other changes came after them.	„გაუქმებამ“ ჩანაცვლებები ვერ დააბრუნა: მათ შემდეგ სხვა ცვლილებები შევიდა.
+	Change/Find	ჩანაცვლება/ძებნა
+	Close the end-of-search message to continue	გასაგრძელებლად დახურეთ ძებნის დასრულების შეტყობინება
+	Enter text to find	შეიყვანეთ მოსაძებნი ტექსტი
+	Find What:	რა მოიძებნოს:
+	Find a match before changing it	ჩანაცვლებამდე ჯერ იპოვეთ დამთხვევა
+	Find and Replace Text is not available right now	„ტექსტის ძებნა და ჩანაცვლება“ ახლა მიუწვდომელია
+	Ignore Accents	დიაკრიტიკული ნიშნების იგნორირება
+	No more found, one replacement made.	მეტი ვერ მოიძებნა, შესრულდა ერთი ჩანაცვლება.
+	No more found, {count} replacements made.	მეტი ვერ მოიძებნა, შესრულდა {count} ჩანაცვლება.
+	None found, no replacements made.	ვერაფერი მოიძებნა, ჩანაცვლება არ შესრულებულა.
+	Search All Layers	ყველა შრეში ძიება
+	Search All Layers is not available while editing type	„ყველა შრეში ძიება“ ტექსტის რედაქტირებისას მიუწვდომელია
+	Skip All	ყველას გამოტოვება
+	The text layer “{name}” is hidden and cannot be searched.  Skip hidden layer and continue searching?	ტექსტური შრე „{name}“ დამალულია და მასში ძიება შეუძლებელია.  გამოვტოვო დამალული შრე და გავაგრძელო ძიება?
+	The text layer “{name}” is locked and cannot be searched.  Skip locked layer and continue searching?	ტექსტური შრე „{name}“ ჩაკეტილია და მასში ძიება შეუძლებელია.  გამოვტოვო ჩაკეტილი შრე და გავაგრძელო ძიება?
+	Whole Word Only	მხოლოდ მთლიანი სიტყვა
+	Press F or Escape to return to Standard Screen Mode.	ეკრანის სტანდარტულ რეჟიმში დასაბრუნებლად დააჭირეთ F-ს ან Escape-ს.
+	Press Tab to show or hide the panels. Move the pointer to a screen edge to reveal a hidden panel.	პანელების საჩვენებლად ან დასამალად დააჭირეთ Tab-ს. დამალული პანელის გამოსაჩენად მაჩვენებელი ეკრანის კიდესთან მიიტანეთ.
+	Close the current confirmation before changing modes.	რეჟიმის შეცვლამდე დახურეთ მიმდინარე დადასტურება.
+	Don't Flatten	გაერთიანების გარეშე
+	EV	EV
+	EV:	EV:
+	Exposure Time, f-Stop and ISO	ექსპოზიციის დრო, დიაფრაგმა და ISO
+	Exposure Time:	ექსპოზიციის დრო:
+	ISO:	ISO:
+	Image {n} of {m}	გამოსახულება {n} / {m}
+	Manually Set EV	EV-ის ხელით დაყენება
+	Merge to HDR Pro is unavailable	„HDR Pro-ში შერწყმა“ მიუწვდომელია
+	Set an exposure for every image	დააყენეთ ექსპოზიცია თითოეული გამოსახულებისთვის
+	f-Stop:	დიაფრაგმა:
+	Choose two or more files from a set of exposures to merge and create a High Dynamic Range image.	აირჩიეთ სხვადასხვა ექსპოზიციით გადაღებული ორი ან მეტი ფაილი, რომ შეერწყას და შეიქმნას მაღალი დინამიკური დიაპაზონის (HDR) გამოსახულება.
+	Choose two or more files to merge	აირჩიეთ შესარწყმელად ორი ან მეტი ფაილი
+	Documents must be saved before they can be merged.	შერწყმამდე დოკუმენტები უნდა შეინახოს.
+	Select folder	აირჩიეთ საქაღალდე
+	Close the open dialog before opening a history copy.	ისტორიის ასლის გახსნამდე დახურეთ გახსნილი დიალოგი.
+	Confirm this history copy in the editor.	დაადასტურეთ ისტორიის ეს ასლი რედაქტორში.
+	Finish the pending editor operation before opening a copy.	ასლის გახსნამდე დაასრულეთ რედაქტორში მიმდინარე ოპერაცია.
+	History state	ისტორიის მდგომარეობა
+	Open Copy	ასლის გახსნა
+	Open an Unsaved History Copy	ისტორიის შეუნახავი ასლის გახსნა
+	Open the history copy in the editor.	გახსენით ისტორიის ასლი რედაქტორში.
+	Stop recording the action before opening a history copy.	ისტორიის ასლის გახსნამდე შეაჩერეთ მოქმედების ჩაწერა.
+	The source document or its history changed. Cancel and open the history copy again.	საწყისი დოკუმენტი ან მისი ისტორია შეიცვალა. გააუქმეთ და ხელახლა გახსენით ისტორიის ასლი.
+	There is no history state to copy.	დასაკოპირებელი ისტორიის მდგომარეობა არ არის.
+	{position}. {name}	{position}. {name}
+	{position}. {name} (Current)	{position}. {name} (მიმდინარე)
+	History Options	ისტორიის პარამეტრები
+	Choose a source folder.	აირჩიეთ წყარო საქაღალდე.
+	Choose an action to run.	აირჩიეთ გასაშვები მოქმედება.
+	Could not open the Image Processor settings file.	გამოსახულებების დამმუშავებლის პარამეტრების ფაილის გახსნა ვერ მოხერხდა.
+	Load a settings file from disk	პარამეტრების ფაილის ჩატვირთვა დისკიდან
+	No Set	ნაკრების გარეშე
+	Open a document or choose a source folder.	გახსენით დოკუმენტი ან აირჩიეთ წყარო საქაღალდე.
+	Pick a source folder	აირჩიეთ წყარო საქაღალდე
+	Pick an XML file to load	აირჩიეთ ჩასატვირთი XML ფაილი
+	Pick an XML file to save	აირჩიეთ შესანახი XML ფაილი
+	Run	გაშვება
+	Save the current dialog settings to disk	დიალოგის მიმდინარე პარამეტრების დისკზე შენახვა
+	Saving Image Processor settings is unavailable.	გამოსახულებების დამმუშავებლის პარამეტრების შენახვა მიუწვდომელია.
+	The settings file name is not valid text.	პარამეტრების ფაილის სახელი სწორი ტექსტი არ არის.
+	XML Files (*.xml)	XML ფაილები (*.xml)
+	Could not read Image Processor settings: {error}	გამოსახულებების დამმუშავებლის პარამეტრების წაკითხვა ვერ მოხერხდა: {error}
+	Image Processor settings contain an unescaped ampersand.	გამოსახულებების დამმუშავებლის პარამეტრებში & სიმბოლო სწორად არ არის ჩაწერილი (უნდა იყოს &amp;).
+	Image Processor settings must be UTF-8.	გამოსახულებების დამმუშავებლის პარამეტრები UTF-8 კოდირებით უნდა იყოს.
+	Invalid Image Processor setting: {setting}	გამოსახულებების დამმუშავებლის არასწორი პარამეტრი: {setting}
+	The Image Processor settings file is too large.	გამოსახულებების დამმუშავებლის პარამეტრების ფაილი ზედმეტად დიდია.
+	This file does not contain Image Processor settings.	ეს ფაილი გამოსახულებების დამმუშავებლის პარამეტრებს არ შეიცავს.
+	Layer from Background was cancelled	„შრე ფონიდან“ გაუქმდა
+	Click and drag to reposition the effect.	დაწკაპეთ და გადაათრიეთ ეფექტის გადასაადგილებლად.
+	Click and drag to reposition the gradient.	დაწკაპეთ და გადაათრიეთ გრადიენტის გადასაადგილებლად.
+	Click and drag to reposition the pattern.	დაწკაპეთ და გადაათრიეთ პატერნის გადასაადგილებლად.
+	Jitter	ცვალებადობა
+	Color Picker (Satin Color)	ფერის ამრჩევი (ატლასის ფერი)
+	Append Default Patterns…	ნაგულისხმევი პატერნების დამატება…
+	Choose a pattern file (.pat).	აირჩიეთ პატერნების ფაილი (.pat).
+	Choose a pattern first.	ჯერ აირჩიეთ პატერნი.
+	Delete Pattern…	პატერნის წაშლა…
+	Export Selected Patterns…	მონიშნული პატერნების ექსპორტი…
+	Large List	დიდი სია
+	Large Thumbnail	დიდი ესკიზი
+	New Pattern…	ახალი პატერნი…
+	Not available yet	ჯერ ხელმისაწვდომი არ არის
+	Pattern Options	პატერნის პარამეტრები
+	Rename Pattern…	პატერნის სახელის შეცვლა…
+	Small List	პატარა სია
+	Small Thumbnail	პატარა ესკიზი
+	Text Only	მხოლოდ ტექსტი
+	Align with Layer	შრესთან სწორება
+	Fill Type	შევსების ტიპი
+	Shape Burst	ფორმის მიხედვით
+	Other...	სხვა...
+	Choose files for batch lens correction.	აირჩიეთ ფაილები ობიექტივის პაკეტური კორექციისთვის.
+	Correction Options	კორექციის პარამეტრები
+	Destination Folder	დანიშნულების საქაღალდე
+	File Type	ფაილის ტიპი
+	Lens Correction Profile	ობიექტივის კორექციის პროფილი
+	Lens Correction needs a lens profile: Match Best Profile or a profile file	ობიექტივის კორექციას ობიექტივის პროფილი სჭირდება: „საუკეთესო პროფილის შერჩევა“ ან პროფილის ფაილი
+	Lens Correction needs at least one source file	ობიექტივის კორექციას ერთი წყარო ფაილი მაინც სჭირდება
+	Match Best Profile	საუკეთესო პროფილის შერჩევა
+	Please select the lens profile (LCP) to apply.	აირჩიეთ ობიექტივის პროფილი (LCP), რომელიც უნდა გამოიყენოთ.
+	Liquify belongs to a different document	გათხევადება სხვა დოკუმენტს ეკუთვნის
+	Liquify was canceled before it was applied.	გათხევადება გამოყენებამდე გაუქმდა.
+	No anchor to delete	წასაშლელი საყრდენი წერტილი არ არის
+	The path changed, so the transform wasn't applied.	ტრაექტორია შეიცვალა, ამიტომ გარდაქმნა არ შესრულდა.
+	Don't Replace	არ ჩანაცვლდეს
+	Replace all missing fonts with the default font	ყველა ნაკლული შრიფტის ნაგულისხმევი შრიფტით ჩანაცვლება
+	Some fonts in this document are missing. Replace each one with the default font or with a font this document already uses, or replace all of them with the default font. Changes apply to the whole document.	ამ დოკუმენტის ზოგიერთი შრიფტი ნაკლულია. ჩაანაცვლეთ თითოეული ნაგულისხმევი შრიფტით ან ამ დოკუმენტში უკვე გამოყენებული შრიფტით, ან ჩაანაცვლეთ ყველა ნაგულისხმევი შრიფტით. ცვლილებები მთელ დოკუმენტზე გავრცელდება.
+	Adjust the text selection box to include up to 3 lines of text.	მოარგეთ ტექსტის მოსანიშნი ჩარჩო ისე, რომ ტექსტის არაუმეტეს 3 სტრიქონს მოიცავდეს.
+	Couldn't find the text	ტექსტი ვერ მოიძებნა
+	Favorite	რჩეული
+	Match Font	მსგავსი შრიფტის პოვნა
+	Match Font is not available right now	მსგავსი შრიფტის პოვნა ახლა ხელმისაწვდომი არ არის
+	Results for similar fonts:	მსგავსი შრიფტების შედეგები:
+	Sample	ნიმუში
+	Search for similar fonts first	ჯერ მოძებნეთ მსგავსი შრიფტები
+	Searching fonts...	შრიფტების ძიება...
+	Type Option	ტექსტის ტიპი
+	The document changed. Choose the image mode again.	დოკუმენტი შეიცვალა. ხელახლა აირჩიეთ გამოსახულების რეჟიმი.
+	A Background layer cannot be moved, reordered, or given a different blending mode or opacity. Convert it to a normal layer to make those changes.	ფონის შრის გადაადგილება, რიგის შეცვლა ან მისთვის სხვა შერევის რეჟიმის თუ გაუმჭვირვალობის მინიჭება შეუძლებელია. ამ ცვლილებებისთვის გარდაქმენით ის ჩვეულებრივ შრედ.
+	Convert to Normal Layer	ჩვეულებრივ შრედ გარდაქმნა
+	The Background layer changed. Drag it again to convert it.	ფონის შრე შეიცვალა. გარდასაქმნელად ხელახლა გადაათრიეთ.
+	New Group from Layers	ახალი ჯგუფი შრეებიდან
+	Fill with neutral color	ნეიტრალური ფერით შევსება
+	Minimum: 0%, Maximum: 100%	მინიმუმი: 0%, მაქსიმუმი: 100%
+	Neutral color	ნეიტრალური ფერი
+	Neutral color: {color}	ნეიტრალური ფერი: {color}
+	The document changed. Open New Layer again.	დოკუმენტი შეიცვალა. ხელახლა გახსენით „ახალი შრე“.
+	Use previous layer to create clipping mask	წინა შრის გამოყენება მომჭრელი ნიღბის შესაქმნელად
+	Little memory would be left after opening this file. Close other apps first, or PhotoCraft may run out of memory.	ამ ფაილის გახსნის შემდეგ ცოტა მეხსიერება დარჩება. ჯერ დახურეთ სხვა აპები, თორემ PhotoCraft-ს შეიძლება მეხსიერება არ ეყოს.
+	The estimate is above 8 GiB and the available memory is unknown, so this process or browser tab may run out of memory. You can still try to open it.	სავარაუდო მოცულობა 8 GiB-ს აჭარბებს, ხელმისაწვდომი მეხსიერება კი უცნობია, ამიტომ ამ პროცესს ან ბრაუზერის ჩანართს შეიძლება მეხსიერება არ ეყოს. მაინც შეგიძლიათ სცადოთ გახსნა.
+	Paragraph Text Size	აბზაცის ტექსტის ზომა
+	Import Gradients	გრადიენტების იმპორტი
+	Could not use the gradient tool because the pixels in a type layer cannot be edited without first rasterizing the layer.	გრადიენტის ხელსაწყო ვერ გამოიყენება, რადგან ტექსტური შრის პიქსელების რედაქტირება შრის რასტრირებამდე შეუძლებელია.
+	Could not use the gradient tool because the smart object is not directly editable.	გრადიენტის ხელსაწყო ვერ გამოიყენება, რადგან ჭკვიანი ობიექტის პირდაპირ რედაქტირება შეუძლებელია.
+	16 Bits	16 ბიტი
+	32 Bits	32 ბიტი
+	8 Bits	8 ბიტი
+	Byte Order	ბაიტების რიგი
+	Describe "{name}": ({bytes} bytes)	აღწერეთ „{name}“: ({bytes} ბაიტი)
+	Height (pixels)	სიმაღლე (პიქსელი)
+	IBM PC	IBM PC
+	Interleaved	არხების მონაცვლეობით
+	Last Channel is Transparency	ბოლო არხი გამჭვირვალობაა
+	Mac	Mac
+	Only 8 bits can be read so far	ჯერჯერობით მხოლოდ 8 ბიტის წაკითხვა შეიძლება
+	Raw Options	Raw პარამეტრები
+	Raw Options is already open	Raw პარამეტრები უკვე გახსნილია
+	Retain When Saving	შენახვისას შენარჩუნება
+	Size (bytes)	ზომა (ბაიტი)
+	Width (pixels)	სიგანე (პიქსელი)
+	Digits:	ციფრები:
+	Number Layers	შრეების დანომვრა
+	Rename Layers	შრეების სახელის შეცვლა
+	Start At:	დაწყება:
+	The document changed. Open Rename Layers again.	დოკუმენტი შეიცვალა. ხელახლა გახსენით „შრეების სახელის შეცვლა“.
+	Replace Layer Mask?	ჩანაცვლდეს შრის ნიღაბი?
+	The document changed. Drag the mask again to replace it.	დოკუმენტი შეიცვალა. ჩასანაცვლებლად ხელახლა გადაათრიეთ ნიღაბი.
+	Replace Vector Mask?	ჩანაცვლდეს ვექტორული ნიღაბი?
+	Replace the Shape's Path?	ჩანაცვლდეს ფიგურის ტრაექტორია?
+	Counter clockwise	საათის ისრის საწინააღმდეგოდ
+	Documents saved: {saved}	შენახული დოკუმენტები: {saved}
+	Documents saved: {saved}. Not saved: {unsaved}	შენახული დოკუმენტები: {saved}. შეუნახავი: {unsaved}
+	Its saves are left out of the action being recorded. Record File › Save on each document instead.	მისი შენახვები ჩასაწერ მოქმედებაში არ შედის. ამის ნაცვლად თითოეულ დოკუმენტზე ჩაწერეთ ფაილი › შენახვა.
+	Save All is already saving the open documents	„ყველაფრის შენახვა“ გახსნილ დოკუმენტებს უკვე ინახავს
+	Save All is not recorded	„ყველაფრის შენახვა“ არ იწერება
+	Some documents were not saved	ზოგიერთი დოკუმენტი არ შეინახა
+	Add the files to load	დაამატეთ ჩასატვირთი ფაილები
+	Choose two or more files to compute the statistics operation on.	აირჩიეთ ორი ან მეტი ფაილი, რომლებზეც სტატისტიკური ოპერაცია უნდა გამოითვალოს.
+	Choose two or more files to load into an image stack.	აირჩიეთ ორი ან მეტი ფაილი გამოსახულებების დასტაში ჩასატვირთად.
+	Image Statistics	გამოსახულებების სტატისტიკა
+	Load Layers	შრეების ჩატვირთვა
+	The document or active layer changed. Open Stroke again.	დოკუმენტი ან აქტიური შრე შეიცვალა. ხელახლა გახსენით „კონტური“.
+	The system color picker could not open, so the built-in Color Picker is shown.	სისტემის ფერის ამრჩევი ვერ გაიხსნა, ამიტომ ნაჩვენებია ჩაშენებული ფერის ამრჩევი.
+	The video layer changed before it could be converted.	ვიდეოშრე გარდაქმნამდე შეიცვალა.
+	Transforming a video layer requires converting it to a smart object layer.	ვიდეოშრის გარდასაქმნელად საჭიროა მისი ჭკვიანი ობიექტის შრედ ქცევა.
+	The warp changed before its grid could be changed.	დეფორმაცია შეიცვალა, სანამ მისი ბადე შეიცვლებოდა.
+	Choose a file type that supports this document's colour mode and bit depth.	აირჩიეთ ფაილის ტიპი, რომელიც ამ დოკუმენტის ფერის რეჟიმსა და ბიტურ სიღრმეს უჭერს მხარს.
+	File Picker	ფაილის ამრჩევი
+	If you can't see the system file picker, you can continue in PhotoCraft. Its file picker shows only folders PhotoCraft already has access to.	თუ სისტემის ფაილის ამრჩევს ვერ ხედავთ, შეგიძლიათ PhotoCraft-ში გააგრძელოთ. მისი ფაილის ამრჩევი მხოლოდ იმ საქაღალდეებს აჩვენებს, რომლებზეც PhotoCraft-ს წვდომა უკვე აქვს.
+	Keep Waiting	ლოდინის გაგრძელება
+	Use PhotoCraft File Picker	PhotoCraft-ის ფაილის ამრჩევის გამოყენება
+	File Info Categories	ფაილის ინფორმაციის კატეგორიები
+	File Info Page	ფაილის ინფორმაციის გვერდი
+	GPS Data	GPS მონაცემები
+	Template Folder	შაბლონების საქაღალდე
+	Frame Rate	კადრების სიხშირე
+	Could not open "{name}" because PhotoCraft does not recognize this type of file.	„{name}“ ვერ გაიხსნა, რადგან PhotoCraft ამ ტიპის ფაილს ვერ ცნობს.
+	The PDF has {count} pages in the page range; pages {first} to {last} are placed (the page limit is {limit})	PDF-ის გვერდების დიაპაზონში {count} გვერდია; განთავსდა გვერდები {first}-დან {last}-მდე (გვერდების ზღვარია {limit})
+	couldn't read the file	ფაილის წაკითხვა ვერ მოხერხდა
+	it is a folder, not a file; drop the files inside it instead	ეს საქაღალდეა და არა ფაილი; ამის ნაცვლად ჩააგდეთ მასში არსებული ფაილები
+	PhotoCraft could not save your unsaved work for recovery after a graphics error; save it yourself.	გრაფიკის შეცდომის შემდეგ PhotoCraft-მა აღსადგენად ვერ შეინახა თქვენი შეუნახავი სამუშაო; შეინახეთ ის თავად.
+	CSV (*.CSV)	CSV (*.CSV)
+	Encoding:	კოდირება:
+	Import Data Set	მონაცემთა ნაკრების იმპორტი
+	Import Data Set is not open.	„მონაცემთა ნაკრების იმპორტი“ გახსნილი არ არის.
+	Keeping existing data sets during import is not supported yet.	იმპორტისას არსებული მონაცემთა ნაკრებების შენარჩუნება ჯერ მხარდაჭერილი არ არის.
+	Native (CJK)	სისტემური (CJK)
+	No file has been selected	ფაილი არჩეული არ არის
+	Replace Existing Data Sets	არსებული მონაცემთა ნაკრებების ჩანაცვლება
+	Select File…	ფაილის არჩევა…
+	Text File (*.TXT)	ტექსტური ფაილი (*.TXT)
+	The picker did not return a data file.	ამრჩევმა მონაცემთა ფაილი არ დააბრუნა.
+	The selected file must be a path or file name.	არჩეული ფაილი უნდა იყოს გზა ან ფაილის სახელი.
+	The selected path is not valid Unicode.	არჩეული გზა არ არის სწორი Unicode.
+	Unicode (UTF-16)	Unicode (UTF-16)
+	Unicode (UTF-8)	Unicode (UTF-8)
+	Use First Column For Data Set Names	პირველი სვეტის გამოყენება მონაცემთა ნაკრებების სახელებად
+	Using the first column for data set names is not supported yet.	პირველი სვეტის გამოყენება მონაცემთა ნაკრებების სახელებად ჯერ მხარდაჭერილი არ არის.
+	Western (ISO Latin 1)	დასავლური (ISO Latin 1)
+	Western (Mac OS Roman)	დასავლური (Mac OS Roman)
+	Panel Menus	პანელების მენიუები
+	A command was canceled or stopped during batch processing. Continue with the next file or stop?	პაკეტური დამუშავებისას ბრძანება გაუქმდა ან შეჩერდა. გაგრძელდეს შემდეგი ფაილით თუ შეჩერდეს?
+	Saving	შენახვა
+	Flame can't draw on this layer because the layer is locked.	„ალი“ ამ შრეზე ვერ დაიხატება, რადგან შრე ჩაკეტილია.
+	Free Transform is unavailable for an artboard. Select a layer inside it to transform its contents.	თავისუფალი გარდაქმნა სამუშაო დაფისთვის მიუწვდომელია. შიგთავსის გარდასაქმნელად მონიშნეთ მასში მდებარე შრე.
+	Keep	შენარჩუნება
+	Picture Frame can't draw on this layer because the layer is locked.	„სურათის ჩარჩო“ ამ შრეზე ვერ დაიხატება, რადგან შრე ჩაკეტილია.
+	This selection isn't available in Quick Mask mode. Leave Quick Mask first.	ეს მონიშვნა სწრაფი ნიღბის რეჟიმში მიუწვდომელია. ჯერ გამოდით სწრაფი ნიღბიდან.
+	Tree can't draw on this layer because the layer is locked.	„ხე“ ამ შრეზე ვერ დაიხატება, რადგან შრე ჩაკეტილია.
+	A connected scanner or camera is not found either; importing through WIA is not available in this version.	მიერთებული სკანერი ან კამერაც ვერ მოიძებნა; WIA-ით იმპორტი ამ ვერსიაში მიუწვდომელია.
+	Add Frame to Layer	შრისთვის ჩარჩოს დამატება
+	Check that the device is connected to the computer and switched on.	შეამოწმეთ, რომ მოწყობილობა კომპიუტერთან მიერთებული და ჩართულია.
+	Choose a format that keeps it, such as PhotoCraft (.pcraft), or save a copy.	აირჩიეთ ფორმატი, რომელიც მას შეინარჩუნებს, მაგალითად PhotoCraft (.pcraft), ან შეინახეთ ასლი.
+	Could not use the type tool because the layer is locked.	ტექსტის ხელსაწყო ვერ გამოიყენება, რადგან შრე ჩაკეტილია.
+	No WIA-compatible device was found.	WIA-თავსებადი მოწყობილობა ვერ მოიძებნა.
+	PhotoCraft cannot search for WIA devices yet.	PhotoCraft-ს WIA მოწყობილობების ძიება ჯერ არ შეუძლია.
+	Some of the text does not fit in its box and will be deleted if you convert to point text. Continue?	ტექსტის ნაწილი თავის ბლოკში არ ეტევა და წერტილოვან ტექსტად გარდაქმნისას წაიშლება. გაგრძელდეს?
+	The document changed. Choose Convert to Point Text again.	დოკუმენტი შეიცვალა. ხელახლა აირჩიეთ „წერტილოვან ტექსტად გარდაქმნა“.
+	This command is unavailable while a Perspective Crop is pending.	ეს ბრძანება მიუწვდომელია, სანამ პერსპექტიული ჩამოჭრა დაუსრულებელია.
+	This filter has no settings to change.	ამ ფილტრს შესაცვლელი პარამეტრები არ აქვს.
+	Align Layers to Selection	შრეების მონიშნულზე სწორება
+	The plug-in {id} is not installed.	პლაგინი {id} დაინსტალირებული არ არის.
+	This filter's record names no plug-in.	ამ ფილტრის ჩანაწერში პლაგინი მითითებული არ არის.
+	Actual Size uses Screen Resolution because the display's physical size is unavailable	„რეალური ზომა“ ეკრანის გარჩევადობის პარამეტრს იყენებს, რადგან ეკრანის ფიზიკური ზომა უცნობია
+	Actual Size uses the display's physical resolution	„რეალური ზომა“ ეკრანის ფიზიკურ გარჩევადობას იყენებს
+	16bit	16 ბიტი
+	24bit	24 ბიტი
+	32bit	32 ბიტი
+	Image Compression	გამოსახულების შეკუმშვა
+	Maximize Compatibility	თავსებადობის მაქსიმიზაცია
+	Preserve Artboard	სამუშაო დაფის შენარჩუნება
+	Canvas Extension Color	ტილოს გაფართოების ფერი
+	Include Artboard Name	სამუშაო დაფის სახელის ჩართვა
+	Name Options	სახელის პარამეტრები
+	Select the font style	აირჩიეთ შრიფტის სტილი
+	Size (pt)	ზომა (პტ)
+	Source 1	წყარო 1
+	Source 2	წყარო 2
+	16 Bit	16 ბიტი
+	32 Bit	32 ბიტი
+	8 Bit	8 ბიტი
+	All Visible Layers	ყველა ხილული შრე
+	Also process images in nested source folders	ჩადგმული წყარო საქაღალდეების გამოსახულებების დამუშავებაც
+	Artboard Content Only	მხოლოდ სამუშაო დაფის შიგთავსი
+	Blend Images Together	გამოსახულებების ერთმანეთში შერევა
+	Choose a batch folder…	აირჩიეთ პაკეტური დამუშავების საქაღალდე…
+	Choose the folder containing source images	აირჩიეთ საქაღალდე, რომელშიც წყარო გამოსახულებებია
+	Constrain Within	ჩატევა ზომებში
+	Convert Profile to sRGB	პროფილის sRGB-ად გარდაქმნა
+	Converted to a linked Smart Object	გარდაიქმნა დაკავშირებულ ჭკვიან ობიექტად
+	Data Sets as Files stopped at “{name}”	„მონაცემთა ნაკრებები ფაილებად“ შეჩერდა ნაკრებზე „{name}“
+	Data Sets as Files stopped at “{name}”. Data sets not exported (replacement file not found): {names}	„მონაცემთა ნაკრებები ფაილებად“ შეჩერდა ნაკრებზე „{name}“. არაექსპორტირებული მონაცემთა ნაკრებები (ჩასანაცვლებელი ფაილი ვერ მოიძებნა): {names}
+	Data Sets as Files stopped: another question is open	„მონაცემთა ნაკრებები ფაილებად“ შეჩერდა: გახსნილია სხვა შეკითხვა
+	Data Sets as Files stopped: the document changed while the question was open	„მონაცემთა ნაკრებები ფაილებად“ შეჩერდა: დოკუმენტი შეიცვალა, სანამ შეკითხვა გახსნილი იყო
+	Data sets not exported (replacement file not found): {names}	არაექსპორტირებული მონაცემთა ნაკრებები (ჩასანაცვლებელი ფაილი ვერ მოიძებნა): {names}
+	Destination does not exist.	დანიშნულების ადგილი არ არსებობს.
+	Document Per Artboard	დოკუმენტი თითო სამუშაო დაფაზე
+	Don't Enlarge	გადიდების გარეშე
+	Export Layers To Files	შრეების ფაილებად ექსპორტი
+	Export Selected Artboards	მონიშნული სამუშაო დაფების ექსპორტი
+	File Extension	ფაილის გაფართოება
+	File Name Prefix	ფაილის სახელის პრეფიქსი
+	File Name Prefix:	ფაილის სახელის პრეფიქსი:
+	File Type:	ფაილის ტიპი:
+	Geometric Distortion Correction	გეომეტრიული დეფორმაციის კორექცია
+	Grid Size	ბადის ზომა
+	Image source	გამოსახულების წყარო
+	Include All sub-folders	ყველა ქვესაქაღალდის ჩართვა
+	Include Background in Export	ფონის ჩართვა ექსპორტში
+	Include Overlapping Areas	გადაფარული არეების ჩართვა
+	LZW Compression	LZW შეკუმშვა
+	Log (*.TXT)	ჟურნალი (*.TXT)
+	Mask…	ნიღაბი…
+	Multi-Page Document	მრავალგვერდიანი დოკუმენტი
+	No images have been selected	გამოსახულებები არჩეული არ არის
+	No layer comp is selected or applied, so nothing was exported.	შრეების კომპოზიცია არც მონიშნულია და არც გამოყენებული, ამიტომ არაფერი ექსპორტირებულა.
+	Opened Files	გახსნილი ფაილები
+	Output Folder	გამოტანის საქაღალდე
+	Please specify the format and location for saving each layer as a file.	მიუთითეთ ფორმატი და ადგილი თითოეული შრის ფაილად შესანახად.
+	Please specify the format and location for saving each layer comp as a file.	მიუთითეთ ფორმატი და ადგილი შრეების თითოეული კომპოზიციის ფაილად შესანახად.
+	Relinked Smart Object	ჭკვიანი ობიექტი ხელახლა დაკავშირდა
+	Remove Ghosts	ორეულების მოცილება
+	Replaced Smart Object contents	ჭკვიანი ობიექტის შიგთავსი ჩანაცვლდა
+	Resize to Fit	ზომის მორგება
+	Reverse Page Order	გვერდების რიგის შებრუნება
+	Run Action	მოქმედების შესრულება
+	Same as Source	წყაროს მსგავსად
+	Save as JPEG	JPEG-ად შენახვა
+	Save as PSD	PSD-ად შენახვა
+	Save as TIFF	TIFF-ად შენახვა
+	Selected Adjustments	მონიშნული კორექციები
+	Selected Layer Comps Only	შრეების მხოლოდ მონიშნული კომპოზიციები
+	Source Folder	წყარო საქაღალდე
+	Starting Serial Number	საწყისი რიგითი ნომერი
+	Trim Layers	შრეების შეკვეცა
+	Use Open Documents	გახსნილი დოკუმენტების გამოყენება
+	Use Open Images	გახსნილი გამოსახულებების გამოყენება
+	Use a folder	საქაღალდის გამოყენება
+	Uses the Action's PDF settings, with spot plates	იყენებს მოქმედების PDF პარამეტრებს, სპოტ-ფერის ფირფიტებით
+	Uses the Action's PDF settings, without spot plates	იყენებს მოქმედების PDF პარამეტრებს, სპოტ-ფერის ფირფიტების გარეშე
+	Uses the Action's recorded PDF save settings	იყენებს მოქმედებაში ჩაწერილ PDF-ის შენახვის პარამეტრებს
+	Using the current document from loaded settings.	გამოიყენება მიმდინარე დოკუმენტი ჩატვირთული პარამეტრებიდან.
+	Visible Layers Only	მხოლოდ ხილული შრეები
+	When this option is on, source files will be opened from the source folder only by open steps in the action. If there are no open steps, no files will be opened.	როცა ეს პარამეტრი ჩართულია, წყარო ფაილებს წყარო საქაღალდიდან მხოლოდ მოქმედების გახსნის ნაბიჯები ხსნის. თუ გახსნის ნაბიჯები არ არის, არცერთი ფაილი არ გაიხსნება.
+	You must choose a source folder.	აუცილებლად აირჩიეთ წყარო საქაღალდე.
+	“{name}” was not exported: its replacement file was not found. Export the remaining data sets?	„{name}“ არ ექსპორტირებულა: მისი ჩასანაცვლებელი ფაილი ვერ მოიძებნა. გაგრძელდეს დარჩენილი მონაცემთა ნაკრებების ექსპორტი?
+	Append	დამატება
+	Delete Pixel Aspect Ratio	პიქსელის გვერდების თანაფარდობის წაშლა
+	Only Square Pixels is left.	დარჩენილია მხოლოდ „კვადრატული პიქსელები“.
+	Replace current pixel aspect ratios with the default values?	ჩანაცვლდეს პიქსელის გვერდების მიმდინარე თანაფარდობები ნაგულისხმევი მნიშვნელობებით?
+	Square Pixels	კვადრატული პიქსელები
+	Square Pixels cannot be deleted.	„კვადრატული პიქსელების“ წაშლა შეუძლებელია.
+	The options bar cannot be undocked while the workspace is locked.	პარამეტრების ზოლის მოხსნა შეუძლებელია, სანამ სამუშაო სივრცე ჩაკეტილია.
+@plural	{what}: {n} file failed|{what}: {n} files failed	{what}: ვერ დამუშავდა {n} ფაილი|{what}: ვერ დამუშავდა {n} ფაილი
+	Select an action first.	ჯერ აირჩიეთ მოქმედება.
+	Insert Stop	შეჩერების ჩასმა
+	The dialog names no action	დიალოგში მოქმედება მითითებული არ არის
+	Stop recording or playback before changing the Actions library.	მოქმედებების ბიბლიოთეკის შეცვლამდე შეწყვიტეთ ჩაწერა ან შესრულება.
+	The Actions file is too large.	მოქმედებების ფაილი ძალიან დიდია.
+	The Actions library changed. Choose the command again.	მოქმედებების ბიბლიოთეკა შეიცვალა. ხელახლა აირჩიეთ ბრძანება.
+	The actions changed. Request Replace Actions again.	მოქმედებები შეიცვალა. ხელახლა მოითხოვეთ „მოქმედებების ჩანაცვლება“.
+	The command permissions changed. Choose the command again.	ბრძანების უფლებები შეიცვალა. ხელახლა აირჩიეთ ბრძანება.
+	Wait for the Actions library to load.	დაელოდეთ მოქმედებების ბიბლიოთეკის ჩატვირთვას.
+	Confirm or cancel the pending menu item first.	ჯერ დაადასტურეთ ან გააუქმეთ მენიუს პუნქტის დაუსრულებელი ჩასმა.
+	Insert Menu Item	მენიუს პუნქტის ჩასმა
+	No menu item belongs to this chooser.	ამ ასარჩევ ფანჯარას მენიუს პუნქტი არ შეესაბამება.
+	The action or insertion command changed. Request Insert Menu Item again.	მოქმედება ან ჩასმის ბრძანება შეიცვალა. ხელახლა მოითხოვეთ „მენიუს პუნქტის ჩასმა“.
+	The command permissions changed. Request Insert Menu Item again.	ბრძანების უფლებები შეიცვალა. ხელახლა მოითხოვეთ „მენიუს პუნქტის ჩასმა“.
+	Pause For takes a whole number of seconds	„პაუზა“ წამების მთელ რიცხვს იღებს
+	Confirm or cancel the pending Record Again editor first.	ჯერ დაადასტურეთ ან გააუქმეთ „ხელახლა ჩაწერის“ გახსნილი რედაქტორი.
+	No recorded step belongs to this editor.	ამ რედაქტორს ჩაწერილი ნაბიჯი არ შეესაბამება.
+	No step is waiting.	მომლოდინე ნაბიჯი არ არის.
+	The Record Again command changed.	„ხელახლა ჩაწერის“ ბრძანება შეიცვალა.
+	The actions changed. Request Record Again again.	მოქმედებები შეიცვალა. კვლავ მოითხოვეთ „ხელახლა ჩაწერა“.
+	The command permissions changed. Request Record Again again.	ბრძანების უფლებები შეიცვალა. კვლავ მოითხოვეთ „ხელახლა ჩაწერა“.
+	The document changed. Request Record Again again.	დოკუმენტი შეიცვალა. კვლავ მოითხოვეთ „ხელახლა ჩაწერა“.
+	No document.	დოკუმენტი არ არის.
+	The command 'Select' is not currently available	ბრძანება „მონიშვნა“ ამჟამად მიუწვდომელია
+	The object 'Layer "{name}"' is not currently available	ობიექტი „შრე {name}“ ამჟამად მიუწვდომელია
+	3DLUT File	3DLUT ფაილი
+	Abstract	აბსტრაქტული
+	Abstract Profile	აბსტრაქტული პროფილი
+	Applying abstract profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	აბსტრაქტული პროფილების გამოყენება ჯერ მხარდაჭერილი არ არის: {name} არ გამოყენებულა, შრე თავის LUT-ს ინარჩუნებს.
+	Applying device link profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	მოწყობილობათა კავშირის პროფილების გამოყენება ჯერ მხარდაჭერილი არ არის: {name} არ გამოყენებულა, შრე თავის LUT-ს ინარჩუნებს.
+	Device Link	მოწყობილობათა კავშირი
+	Device Link Profile	მოწყობილობათა კავშირის პროფილი
+	ICC Profile	ICC პროფილი
+	Load Abstract Profile…	აბსტრაქტული პროფილის ჩატვირთვა…
+	Load DeviceLink Profile…	მოწყობილობათა კავშირის პროფილის ჩატვირთვა…
+	Lookup	ფერების ცხრილი
+	{name} could not be read as an ICC profile: {error}	{name} ICC პროფილად ვერ წაიკითხა: {error}
+	{name} is not a device link profile.	{name} მოწყობილობათა კავშირის პროფილი არ არის.
+	{name} is not an abstract profile.	{name} აბსტრაქტული პროფილი არ არის.
+	Changes all layers below. Click to change only the layer below.	ცვლის ყველა ქვედა შრეს. დაწკაპეთ, რომ მხოლოდ უშუალოდ ქვედა შრე შეცვალოს.
+	Changes only the layer below. Click to change all layers below.	ცვლის მხოლოდ უშუალოდ ქვედა შრეს. დაწკაპეთ, რომ ყველა ქვედა შრე შეცვალოს.
+	Delete this adjustment layer.	ამ მაკორექტირებელი შრის წაშლა.
+	Hold to see the image without this layer's latest changes.	დააჭირეთ და არ აუშვათ, რომ გამოსახულება ამ შრის ბოლო ცვლილებების გარეშე ნახოთ.
+	Layer visibility	შრის ხილვადობა
+	Return this adjustment to its default settings.	ამ კორექციის ნაგულისხმევ პარამეტრებზე დაბრუნება.
+	Show or hide this adjustment layer.	ამ მაკორექტირებელი შრის ჩვენება ან დამალვა.
+	View previous state	წინა მდგომარეობის ნახვა
+	Data Set:	მონაცემთა ნაკრები:
+	Select a data set to apply.	მონიშნეთ გამოსაყენებელი მონაცემთა ნაკრები.
+	The value entered is not a valid number.	შეყვანილი მნიშვნელობა სწორი რიცხვი არ არის.
+	{name} moved to {group}, position {position}.	{name} გადატანილია ჯგუფში {group}, პოზიცია {position}.
+@plural	Exported {n} brush to {file}|Exported {n} brushes to {file}	ფუნჯი: {n} ექსპორტირებულია {file}-ში|ფუნჯი: {n} ექსპორტირებულია {file}-ში
+	Brushes (*.abr)	ფუნჯები (*.abr)
+	Choose a brush file to save.	აირჩიეთ ფუნჯების ფაილი შესანახად.
+	The exported brush data could not be read.	ექსპორტირებული ფუნჯის მონაცემები ვერ წაიკითხა.
+	Untitled Brushes.abr	უსათაურო ფუნჯები.abr
+	Use the brush export command with an automation workspace destination.	გამოიყენეთ ფუნჯების ექსპორტის ბრძანება, რომელსაც დანიშნულებად ავტომატიზაციის სამუშაო სივრცე აქვს მითითებული.
+	Angle and roundness	კუთხე და სიმრგვალე
+	Brush tips	ფუნჯის წვერები
+	Stroke preview	მონასმის გადახედვა
+	Invalid Zoom	არასწორი მასშტაბი
+@plural	Exported {n} gradient to {file}|Exported {n} gradients to {file}	გრადიენტი: {n} ექსპორტირებულია {file}-ში|გრადიენტი: {n} ექსპორტირებულია {file}-ში
+	Choose a gradient file to save.	აირჩიეთ გრადიენტების ფაილი შესანახად.
+	Gradients (*.GRD)	გრადიენტები (*.GRD)
+	The exported gradient data could not be read.	ექსპორტირებული გრადიენტის მონაცემები ვერ წაიკითხა.
+	Untitled Gradients.GRD	უსათაურო გრადიენტები.GRD
+	Use the gradient export command with an automation workspace destination.	გამოიყენეთ გრადიენტების ექსპორტის ბრძანება, რომელსაც დანიშნულებად ავტომატიზაციის სამუშაო სივრცე აქვს მითითებული.
+	Adjustment Composite	კორექციის კომპოზიტი
+	Entire Image	მთელი გამოსახულება
+	Selected Layer	მონიშნული შრე
+	Click and drag to mark an area with the Selection Brush.	დაწკაპეთ და გადაათრიეთ არის მოსანიშნად მონიშვნის ფუნჯით.
+	Click image to choose new color	ახალი ფერის ასარჩევად დაწკაპეთ გამოსახულებაზე
+	Click or drag over the image to enlarge it. The options bar sets the zoom direction.	გასადიდებლად დაწკაპეთ გამოსახულებაზე ან გადაატარეთ მასზე. მასშტაბის მიმართულებას პარამეტრების ზოლი განსაზღვრავს.
+	Click outside the text to accept it; Escape, or Command and period, discard the edit.	მისაღებად დაწკაპეთ ტექსტის გარეთ; Escape ან Command და წერტილი რედაქტირებას აუქმებს.
+	Click outside the text to accept it; Escape, or Ctrl and period, discard the edit.	მისაღებად დაწკაპეთ ტექსტის გარეთ; Escape ან Ctrl და წერტილი რედაქტირებას აუქმებს.
+	Click outside the text, or press Escape, to accept it; Command and period discard the edit.	მისაღებად დაწკაპეთ ტექსტის გარეთ ან დააჭირეთ Escape-ს; Command და წერტილი რედაქტირებას აუქმებს.
+	Click outside the text, or press Escape, to accept it; Ctrl and period discard the edit.	მისაღებად დაწკაპეთ ტექსტის გარეთ ან დააჭირეთ Escape-ს; Ctrl და წერტილი რედაქტირებას აუქმებს.
+	Click to choose a new foreground color	დაწკაპეთ წინა პლანის ახალი ფერის ასარჩევად
+	Click to place the selection's points; Shift, Alt and Ctrl add options.	დაწკაპეთ მონიშნულის წერტილების დასასმელად; Shift, Alt და Ctrl დამატებით შესაძლებლობებს იძლევა.
+	Click to place the selection's points; Shift, Option and Command add options.	დაწკაპეთ მონიშნულის წერტილების დასასმელად; Shift, Option და Command დამატებით შესაძლებლობებს იძლევა.
+	Click to zoom in, or drag a marquee to zoom to that area.  Alt and Ctrl give more options.	დაწკაპეთ გასადიდებლად, ან ჩარჩო შემოავლეთ არეს მის გასადიდებლად.  Alt და Ctrl მეტ შესაძლებლობას იძლევა.
+	Click to zoom in, or drag a marquee to zoom to that area.  Option and Command give more options.	დაწკაპეთ გასადიდებლად, ან ჩარჩო შემოავლეთ არეს მის გასადიდებლად.  Option და Command მეტ შესაძლებლობას იძლევა.
+	Click to zoom out. Alt and Ctrl give more options.	დაწკაპეთ დასაპატარავებლად. Alt და Ctrl მეტ შესაძლებლობას იძლევა.
+	Click to zoom out. Option and Command give more options.	დაწკაპეთ დასაპატარავებლად. Option და Command მეტ შესაძლებლობას იძლევა.
+	Drag to move the layer or a copy of the selection.	გადაათრიეთ შრის ან მონიშნულის ასლის გადასაადგილებლად.
+	Drag to move the layer or selection in 45 degree steps.	გადაათრიეთ შრის ან მონიშნულის 45-გრადუსიანი ბიჯით გადასაადგილებლად.
+	Drag to move the layer or selection.	გადაათრიეთ შრის ან მონიშნულის გადასაადგილებლად.
+	Drag to paint with the foreground color. Shift, Alt and Ctrl change the brush options.	გადაათრიეთ წინა პლანის ფერით დასახატად. Shift, Alt და Ctrl ფუნჯის პარამეტრებს ცვლის.
+	Drag to paint with the foreground color. Shift, Option and Command change the brush options.	გადაათრიეთ წინა პლანის ფერით დასახატად. Shift, Option და Command ფუნჯის პარამეტრებს ცვლის.
+	Drag to rotate the box. Enter applies the transform; Escape cancels it.	გადაათრიეთ ჩარჩოს შემოსაბრუნებლად. Enter გარდაქმნას იყენებს; Escape აუქმებს.
+	Drag to rotate the box. Return applies the transform; Escape cancels it.	გადაათრიეთ ჩარჩოს შემოსაბრუნებლად. Return გარდაქმნას იყენებს; Escape აუქმებს.
+	Drag to scale the box from its corner. Enter applies the transform; Escape cancels it.	გადაათრიეთ ჩარჩოს კუთხიდან მასშტაბირებისთვის. Enter გარდაქმნას იყენებს; Escape აუქმებს.
+	Drag to scale the box from its corner. Return applies the transform; Escape cancels it.	გადაათრიეთ ჩარჩოს კუთხიდან მასშტაბირებისთვის. Return გარდაქმნას იყენებს; Escape აუქმებს.
+	Drag to scroll the image in any direction.  Alt and Ctrl give more options	გადაათრიეთ გამოსახულების ნებისმიერი მიმართულებით გადასაწევად.  Alt და Ctrl მეტ შესაძლებლობას იძლევა
+	Drag to scroll the image in any direction.  Option and Command give more options	გადაათრიეთ გამოსახულების ნებისმიერი მიმართულებით გადასაწევად.  Option და Command მეტ შესაძლებლობას იძლევა
+	Drag to skew the box. Enter applies the transform; Escape cancels it.	გადაათრიეთ ჩარჩოს დასახრელად. Enter გარდაქმნას იყენებს; Escape აუქმებს.
+	Drag to skew the box. Return applies the transform; Escape cancels it.	გადაათრიეთ ჩარჩოს დასახრელად. Return გარდაქმნას იყენებს; Escape აუქმებს.
+	Drag to turn the view in the direction you move.  Hold Alt or Ctrl for more options.	გადაათრიეთ ხედის მოძრაობის მიმართულებით შემოსაბრუნებლად.  მეტი შესაძლებლობისთვის დააჭირეთ Alt-ს ან Ctrl-ს.
+	Drag to turn the view in the direction you move.  Hold Option or Command for more options.	გადაათრიეთ ხედის მოძრაობის მიმართულებით შემოსაბრუნებლად.  მეტი შესაძლებლობისთვის დააჭირეთ Option-ს ან Command-ს.
+	Enter applies the transform; Escape cancels it.	Enter გარდაქმნას იყენებს; Escape აუქმებს.
+	Return applies the transform; Escape cancels it.	Return გარდაქმნას იყენებს; Escape აუქმებს.
+	Shift and Alt change the move options.	Shift და Alt გადაადგილების პარამეტრებს ცვლის.
+	Shift and Option change the move options.	Shift და Option გადაადგილების პარამეტრებს ცვლის.
+	Shift constrains it to 45 degree steps.	Shift მას 45-გრადუსიანი ბიჯით ზღუდავს.
+	Shift, Alt and Ctrl change the selection options.	Shift, Alt და Ctrl მონიშვნის პარამეტრებს ცვლის.
+	Shift, Option and Command change the selection options.	Shift, Option და Command მონიშვნის პარამეტრებს ცვლის.
+	The spacebar switches to the navigation tools.	Space ნავიგაციის ხელსაწყოებზე გადართავს.
+	Disable Layer Effects	შრის ეფექტების გამორთვა
+	Duplicate Group…	ჯგუფის დუბლირება…
+	Enable Layer Effects	შრის ეფექტების ჩართვა
+	Hide Group	ჯგუფის დამალვა
+	Layer Cleanup	შრეების მოწესრიგება
+	Lock Group	ჯგუფის ჩაკეტვა
+	Show Group	ჯგუფის ჩვენება
+	The selected components have no width or height to resize	მონიშნულ კომპონენტებს არ აქვს სიგანე ან სიმაღლე, რომლის შეცვლაც შეიძლება
+	No layers match the filter.	ფილტრს არცერთი შრე არ შეესაბამება.
+	Tab Group	ჩანართების ჯგუფი
+	Add Transparency Mask	გამჭვირვალობის ნიღბის დამატება
+	Close All Other Groups	ყველა სხვა ჯგუფის ჩაკეცვა
+	Close This Group	ამ ჯგუფის ჩაკეცვა
+	Edit Adjustment…	კორექციის რედაქტირება…
+	Enhance edge	კიდის გაძლიერება
+	Intersect Transparency Mask	გამჭვირვალობის ნიღბის გადაკვეთა
+	Locked by group	ჩაკეტილია ჯგუფით
+	Open Other Groups	სხვა ჯგუფების ჩამოშლა
+	Open This Group	ამ ჯგუფის ჩამოშლა
+	Select Pixels	პიქსელების მონიშვნა
+	Subtract Transparency Mask	გამჭვირვალობის ნიღბის გამოკლება
+	Text Anti-aliasing	ტექსტის დაგლუვება
+	Text Orientation	ტექსტის ორიენტაცია
+	This layer uses a font that is not installed.	ეს შრე იყენებს შრიფტს, რომელიც დაინსტალირებული არ არის.
+	position and transparency are locked; its pixels can still be painted. Unlocking makes it a normal layer.	პოზიცია და გამჭვირვალობა ჩაკეტილია; პიქსელებზე ხატვა მაინც შეიძლება. განბლოკვა მას ჩვეულებრივ შრედ აქცევს.
+	position and transparency are locked; the image is in the channels, so target a channel to edit it. Unlocking makes it a normal layer.	პოზიცია და გამჭვირვალობა ჩაკეტილია; გამოსახულება არხებშია, ამიტომ რედაქტირებისთვის აირჩიეთ არხი. განბლოკვა მას ჩვეულებრივ შრედ აქცევს.
+	position, transparency and pixels are locked. Unlocking makes it a normal layer.	პოზიცია, გამჭვირვალობა და პიქსელები ჩაკეტილია. განბლოკვა მას ჩვეულებრივ შრედ აქცევს.
+	Enter Select and Mask	„მონიშვნა და ნიღაბში“ გადასვლა
+	View Mask Properties	ნიღბის თვისებების ნახვა
+	What should double-clicking a layer mask do?	რა უნდა გააკეთოს შრის ნიღაბზე ორმაგმა დაწკაპუნებამ?
+	You can change this choice in Tools preferences.	ამ არჩევანის შეცვლა ხელსაწყოების პარამეტრებში შეგიძლიათ.
+	Always use Pressure for Opacity. When off, Brush Preset controls pressure	გაუმჭვირვალობისთვის ყოველთვის დაწოლის გამოყენება. თუ გამორთულია, დაწოლას ფუნჯის პრესეტი მართავს
+	Cancel any current edits	მიმდინარე ცვლილებების გაუქმება
+	Cancel current crop operation	მიმდინარე ჩამოჭრის გაუქმება
+	Choose a Workspace	აირჩიეთ სამუშაო სივრცე
+	Commit	დადასტურება
+	Commit any current edits	მიმდინარე ცვლილებების დადასტურება
+	Commit current crop operation	მიმდინარე ჩამოჭრის დადასტურება
+	Painting Mode	ხატვის რეჟიმი
+	Search for tools, help, and more	ხელსაწყოების, დახმარებისა და სხვა რამეების ძიება
+	Set flow rate for stroke	მონასმის ნაკადის დაყენება
+	Set opacity for stroke	მონასმის გაუმჭვირვალობის დაყენება
+	This tool has no options.	ამ ხელსაწყოს პარამეტრები არ აქვს.
+	An integer between 1% and 100% is required. Closest value inserted.	საჭიროა მთელი რიცხვი 1%-დან 100%-მდე. ჩაისვა უახლოესი მნიშვნელობა.
+	Average the colors of all visible layers, not just this one	ფერების საშუალოს გამოთვლა ყველა ხილული შრიდან და არა მხოლოდ ამ შრიდან
+	Draw the outline freehand, or drag a rectangle or an ellipse	მოხაზეთ კონტური ხელით, ან გადათრევით შექმენით მართკუთხედი ან ელიფსი
+	Fill & Stroke	შევსება და კონტური
+	Fill Mode	შევსების რეჟიმი
+	Fill composite image	გაერთიანებული გამოსახულების შევსება
+	Fill only contiguous pixels	მხოლოდ მომიჯნავე პიქსელების შევსება
+	Fill the outline, stroke it, or both (Fill & Stroke strokes in the background color)	მოხაზულობის შევსება, კონტურის გავლება ან ორივე („შევსება და კონტური“ კონტურს ფონის ფერით ავლებს)
+	Fill with the foreground color, or with the average color inside the outline	წინა პლანის ფერით ან მოხაზულობის შიგნით არსებული საშუალო ფერით შევსება
+	Freehand	ხელით ხაზვა
+	Paint each outline on a new layer above this one	თითოეული მოხაზულობის დახატვა ახალ შრეზე, ამ შრის ზემოთ
+	Range of colors to fill	შესავსები ფერების დიაპაზონი
+	Set opacity for fill	შევსების გაუმჭვირვალობის დაყენება
+	Set source for fill area	შევსების წყაროს დაყენება
+	Smoothes edge transition	აგლუვებს კიდის გადასვლას
+	Soften the edge of the fill and the stroke	შევსებისა და კონტურის კიდის დარბილება
+	Stroke inside, centered on or outside the outline	კონტური მოხაზულობის შიგნით, ცენტრში ან გარეთ
+	Stroke width	კონტურის სისქე
+	{name} ({w} by {h} pixels)	{name} ({w} × {h} პიქსელი)
+	{name} ({w} by {h} pixels, {mode} mode)	{name} ({w} × {h} პიქსელი, რეჟიმი: {mode})
+	Invalid numeric entry. An integer between {low} and {high} is required. Restored last valid value.	არასწორი რიცხვითი მნიშვნელობა. საჭიროა მთელი რიცხვი {low}-დან {high}-მდე. აღდგა ბოლო სწორი მნიშვნელობა.
+	Enter a pixel value between {low} and {high}. The previous value was kept.	შეიყვანეთ მნიშვნელობა პიქსელებში {low}-დან {high}-მდე. დარჩა წინა მნიშვნელობა.
+	Selection mode	მონიშვნის რეჟიმი
+	No Tool Presets Defined for Current Tool.	მიმდინარე ხელსაწყოსთვის პრესეტები განსაზღვრული არ არის.
+	Tool Preset Options	ხელსაწყოს პრესეტის პარამეტრები
+	Tool Preset Picker	ხელსაწყოს პრესეტის ამრჩევი
+	Auto-Show Hidden Panels	დამალული პანელების ავტომატური ჩვენება
+	Interface Options…	ინტერფეისის პარამეტრები…
+	Invalid panel layout	პანელების განლაგება არასწორია
+	Add the default gradients to the end of the gradient presets?	დაემატოს ნაგულისხმევი გრადიენტები გრადიენტების პრესეტების ბოლოში?
+	Answer the open question first, then append the default gradients again.	ჯერ უპასუხეთ ღია შეკითხვას, შემდეგ ნაგულისხმევი გრადიენტები ხელახლა დაამატეთ.
+	Answer the open question first, then delete the tool preset again.	ჯერ უპასუხეთ ღია შეკითხვას, შემდეგ ხელსაწყოს პრესეტი ხელახლა წაშალეთ.
+	Append Default Gradients	ნაგულისხმევი გრადიენტების დამატება
+	Append Default Gradients…	ნაგულისხმევი გრადიენტების დამატება…
+	Choose a saved tool preset set from the Tool Presets panel menu.	აირჩიეთ ხელსაწყოს პრესეტების შენახული ნაკრები „ხელსაწყოს პრესეტების“ პანელის მენიუდან.
+	Convert All to Brush Presets…	ყველას ფუნჯის პრესეტებად გარდაქმნა…
+	Delete Gradient…	გრადიენტის წაშლა…
+	Delete the tool preset "{name}"?	წაიშალოს ხელსაწყოს პრესეტი „{name}“?
+	Load Tool Presets…	ხელსაწყოს პრესეტების ჩატვირთვა…
+	New Gradient Preset…	გრადიენტის ახალი პრესეტი…
+	No tool presets are defined for the current tool.	მიმდინარე ხელსაწყოსთვის პრესეტები განსაზღვრული არ არის.
+	Only presets of the brush tools convert to brush presets.	ფუნჯის პრესეტებად მხოლოდ ფუნჯის ხელსაწყოების პრესეტები გარდაიქმნება.
+	Print Size Presets	საბეჭდი ზომის პრესეტები
+	Rename Gradient…	გრადიენტის სახელის შეცვლა…
+	Replace Tool Presets…	ხელსაწყოს პრესეტების ჩანაცვლება…
+	Reset Tool Presets…	ხელსაწყოს პრესეტების ჩამოყრა…
+	Save Tool Presets…	ხელსაწყოს პრესეტების შენახვა…
+	Saved Tool Preset Set	ხელსაწყოს პრესეტების შენახული ნაკრები
+	Select a tool preset shown in the list first.	ჯერ მონიშნეთ სიაში ნაჩვენები ხელსაწყოს პრესეტი.
+	Show All Tool Presets	ხელსაწყოს ყველა პრესეტის ჩვენება
+	Show Current Tool Presets	მიმდინარე ხელსაწყოს პრესეტების ჩვენება
+	Style Library	სტილების ბიბლიოთეკა
+	The gradients could not be exported.	გრადიენტების ექსპორტი ვერ მოხერხდა.
+	The tool preset changed. Select it again to delete it.	ხელსაწყოს პრესეტი შეიცვალა. წასაშლელად ხელახლა მონიშნეთ.
+	Tool Preset Name	ხელსაწყოს პრესეტის სახელი
+	Type Size Presets	ტექსტის ზომის პრესეტები
+	{file} is not a gradient library (.grd)	{file} გრადიენტების ბიბლიოთეკა (.grd) არ არის
+	{preset}, {tool}	{preset}, {tool}
+	Source: document closed	წყარო: დოკუმენტი დახურულია
+	Enter a name for the gradient	შეიყვანეთ გრადიენტის სახელი
+	Gradient Name	გრადიენტის სახელი
+	A brush preset keeps the brush tip and its settings and is listed in the Brushes panel.	ფუნჯის პრესეტი ინახავს ფუნჯის წვერსა და მის პარამეტრებს და ჩანს ფუნჯების პანელში.
+	A tool preset keeps the tool together with its options.	ხელსაწყოს პრესეტი ხელსაწყოს თავის პარამეტრებთან ერთად ინახავს.
+	A tool preset with this name already exists	ხელსაწყოს პრესეტი ამ სახელით უკვე არსებობს
+	Answer the open question first, then add the tool preset again.	ჯერ უპასუხეთ ღია შეკითხვას, შემდეგ ხელსაწყოს პრესეტი ხელახლა დაამატეთ.
+	Enter a name for the tool preset	შეიყვანეთ ხელსაწყოს პრესეტის სახელი
+	Make a brush preset instead?	ამის ნაცვლად ფუნჯის პრესეტი შეიქმნას?
+	The New Tool Preset dialog is already open for another tool. Close it first.	დიალოგი „ხელსაწყოს ახალი პრესეტი“ უკვე გახსნილია სხვა ხელსაწყოსთვის. ჯერ ის დახურეთ.
+	The tool preset list is full. Delete some presets first.	ხელსაწყოს პრესეტების სია სავსეა. ჯერ წაშალეთ რამდენიმე პრესეტი.
+	Answer the open question first, then try again.	ჯერ უპასუხეთ ღია შეკითხვას, შემდეგ ხელახლა სცადეთ.
+	Append adds them after the current tool presets.	„დამატება“ მათ ხელსაწყოს მიმდინარე პრესეტების შემდეგ ამატებს.
+	Loaded tool presets from {file}	ხელსაწყოს პრესეტები ჩაიტვირთა {file}-დან
+	Replace the current tool presets with the default tool presets?	ჩანაცვლდეს ხელსაწყოს მიმდინარე პრესეტები ნაგულისხმევი პრესეტებით?
+	Replace the current tool presets with the {set} set?	ჩანაცვლდეს ხელსაწყოს მიმდინარე პრესეტები ნაკრებით „{set}“?
+	Save the current tool presets before they are replaced?	შეინახოს ხელსაწყოს მიმდინარე პრესეტები ჩანაცვლებამდე?
+	Saved tool presets to {file}	ხელსაწყოს პრესეტები შეინახა {file}-ში
+	The tool presets could not be saved.	ხელსაწყოს პრესეტების შენახვა ვერ მოხერხდა.
+	{file} is not a tool preset file.	{file} ხელსაწყოს პრესეტების ფაილი არ არის.
+	Invert properties	ინვერსიის თვისებები
+	Add Mask To Selection	ნიღბის მონიშნულში დამატება
+	Intersect Mask With Selection	ნიღბის მონიშნულთან გადაკვეთა
+	Subtract Mask From Selection	ნიღბის მონიშნულიდან გამოკლება
+@plural	{size} byte on disk|{size} bytes on disk	{size} ბაიტი დისკზე|{size} ბაიტი დისკზე
+	Color Swatch Name	ფერის ნიმუშის სახელი
+	Enter a name for the swatch.	შეიყვანეთ ფერის ნიმუშის სახელი.
+	Exported to {file}	ექსპორტირებულია: {file}
+	Swatch color	ნიმუშის ფერი
+	Playhead	დაკვრის კურსორი
+	Transport	დაკვრის მართვა
+	Add from device	მოწყობილობიდან დამატება
+	Color marks masked areas	ფერი აღნიშნავს ნიღბიან არეებს
+	Color marks selected areas	ფერი აღნიშნავს მონიშნულ არეებს
+	Exit Quick Mask Mode	სწრაფი ნიღბის რეჟიმიდან გამოსვლა
+	Sample the background color	ფონის ფერის ნიმუშის აღება
+	Sample the foreground color	წინა პლანის ფერის ნიმუშის აღება
+	Double click to change Quick Mask Mode options	სწრაფი ნიღბის რეჟიმის პარამეტრების შესაცვლელად დაწკაპეთ ორჯერ
+	Add Anchor Point tool	საყრდენი წერტილის დამატების ხელსაწყო
+	Adds an anchor point to a path.	ტრაექტორიას საყრდენ წერტილს ამატებს.
+	Adds crispness to the area you paint over.	მეტ სიმკვეთრეს მატებს არეს, რომელზეც ფუნჯს გაატარებთ.
+	Adds or removes color saturation where you paint.	ზრდის ან ამცირებს ფერის გაჯერებას იქ, სადაც ფუნჯს გაატარებთ.
+	Adds text that runs across the page.	ამატებს ტექსტს, რომელიც გვერდზე ჰორიზონტალურად იწერება.
+	Adds text that runs down the page.	ამატებს ტექსტს, რომელიც გვერდზე ვერტიკალურად იწერება.
+	Adds, moves and resizes artboards.	ამატებს და გადაადგილებს სამუშაო დაფებს და ცვლის მათ ზომას.
+	Adjustment Brush tool	კორექციის ფუნჯის ხელსაწყო
+	Art History Brush tool	მხატვრული ისტორიის ფუნჯის ხელსაწყო
+	Artboard tool	სამუშაო დაფის ხელსაწყო
+	Background Eraser tool	ფონის საშლელის ხელსაწყო
+	Blur tool	გაბუნდოვნების ხელსაწყო
+	Brush tool	ფუნჯის ხელსაწყო
+	Burn tool	გამამუქებლის ხელსაწყო
+	Clone Stamp tool	კლონირების შტამპის ხელსაწყო
+	Color Replacement tool	ფერის ჩანაცვლების ხელსაწყო
+	Color Sampler tool	ფერის სინჯის აღების ხელსაწყო
+	Content-Aware Move tool	შიგთავსის გათვალისწინებით გადაადგილების ხელსაწყო
+	Convert Point tool	წერტილის გარდაქმნის ხელსაწყო
+	Count tool	დათვლის ხელსაწყო
+	Crop tool	ჩამოჭრის ხელსაწყო
+	Crops a four-cornered area and straightens its perspective.	ჩამოჭრის ოთხკუთხა არეს და ასწორებს მის პერსპექტივას.
+	Curvature Pen tool	მრუდის კალმის ხელსაწყო
+	Custom Shape tool	მორგებული ფიგურის ხელსაწყო
+	Cuts the image into slices for export.	ექსპორტისთვის გამოსახულებას ნაჭრებად ყოფს.
+	Darkens the area you paint over.	ამუქებს არეს, რომელზეც ფუნჯს გაატარებთ.
+	Delete Anchor Point tool	საყრდენი წერტილის წაშლის ხელსაწყო
+	Direct Selection tool	პირდაპირი მონიშვნის ხელსაწყო
+	Dodge tool	გამაღიავებლის ხელსაწყო
+	Drags layers and selected pixels to a new place.	შრეები და მონიშნული პიქსელები ახალ ადგილას გადააქვს.
+	Draws a frame that holds and masks an image.	ხატავს ჩარჩოს, რომელიც გამოსახულებას იტევს და ნიღბავს.
+	Draws a path that follows the pointer.	ხატავს ტრაექტორიას, რომელიც მაჩვენებელს მიჰყვება.
+	Draws a shape from the shape library.	ხატავს ფიგურას ფიგურების ბიბლიოთეკიდან.
+	Draws ellipses and circles.	ხატავს ელიფსებსა და წრეებს.
+	Draws paths and shapes from anchor points and curves.	ხატავს ტრაექტორიებსა და ფიგურებს საყრდენი წერტილებითა და მრუდებით.
+	Draws rectangles and rounded rectangles.	ხატავს მართკუთხედებსა და მომრგვალებულ მართკუთხედებს.
+	Draws shapes with as many sides as you set.	ხატავს ფიგურებს იმდენი გვერდით, რამდენსაც მიუთითებთ.
+	Draws smooth paths from the points you click.	ხატავს გლუვ ტრაექტორიებს თქვენ მიერ დასმული წერტილებით.
+	Draws stars with as many points as you set.	ხატავს ვარსკვლავებს იმდენი წვერით, რამდენსაც მიუთითებთ.
+	Draws straight lines and arrows.	ხატავს სწორ ხაზებსა და ისრებს.
+	Draws triangles.	ხატავს სამკუთხედებს.
+	Ellipse tool	ელიფსის ხელსაწყო
+	Elliptical Marquee tool	ელიფსური მონიშვნის ხელსაწყო
+	Eraser tool	საშლელის ხელსაწყო
+	Erases pixels of a similar color with one click.	ერთი დაწკაპუნებით შლის მსგავსი ფერის პიქსელებს.
+	Erases pixels to transparency or the background color.	პიქსელებს შლის გამჭვირვალობამდე ან ფონის ფერამდე.
+	Erases the color under the brush center and keeps edges.	შლის ფერს ფუნჯის ცენტრის ქვეშ და კიდეებს ინარჩუნებს.
+	Eyedropper tool	პიპეტის ხელსაწყო
+	Fills or strokes an outline you draw.	ავსებს თქვენს დახატულ მოხაზულობას ან კონტურს ავლებს.
+	Fills pixels of a similar color with the foreground color.	მსგავსი ფერის პიქსელებს წინა პლანის ფერით ავსებს.
+	Fills with a blend between colors along a line you drag.	ფერების მდორე გადასვლით ავსებს თქვენ მიერ გავლებული ხაზის გასწვრივ.
+	Frame tool	ჩარჩოს ხელსაწყო
+	Freeform Pen tool	თავისუფალი ფორმის კალმის ხელსაწყო
+	Gradient tool	გრადიენტის ხელსაწყო
+	Grows a selection over similar areas as you paint.	ხატვისას მონიშნულს მსგავს არეებზე აფართოებს.
+	Hand tool	ხელის ხელსაწყო
+	Healing Brush tool	აღმდგენი ფუნჯის ხელსაწყო
+	History Brush tool	ისტორიის ფუნჯის ხელსაწყო
+	Horizontal Type Mask tool	ჰორიზონტალური ტექსტური ნიღბის ხელსაწყო
+	Horizontal Type tool	ჰორიზონტალური ტექსტის ხელსაწყო
+	Lasso tool	ლასოს ხელსაწყო
+	Lightens the area you paint over.	აღიავებს არეს, რომელზეც ფუნჯს გაატარებთ.
+	Line tool	ხაზის ხელსაწყო
+	Magic Eraser tool	ჯადოსნური საშლელის ხელსაწყო
+	Magic Wand tool	ჯადოსნური ჯოხის ხელსაწყო
+	Magnetic Lasso tool	მაგნიტური ლასოს ხელსაწყო
+	Makes a selection in the shape of horizontal text.	ქმნის მონიშნულს ჰორიზონტალური ტექსტის ფორმით.
+	Makes a selection in the shape of vertical text.	ქმნის მონიშნულს ვერტიკალური ტექსტის ფორმით.
+	Measures distances and angles in the image.	ზომავს მანძილებსა და კუთხეებს გამოსახულებაში.
+	Mixer Brush tool	შემრევი ფუნჯის ხელსაწყო
+	Move tool	გადაადგილების ხელსაწყო
+	Moves a selection and fills the hole it leaves.	გადაადგილებს მონიშნულს და ავსებს დარჩენილ ცარიელ ადგილს.
+	Numbers the things you click on, to count them.	დასათვლელად ნომრავს ობიექტებს, რომლებზეც დაწკაპავთ.
+	Object Selection tool	ობიექტის მონიშვნის ხელსაწყო
+	Outline Fill tool	მოხაზულობის შევსების ხელსაწყო
+	Paint Bucket tool	საღებავის ვედროს ხელსაწყო
+	Paints a copy of the image from a source point you pick.	ხატავს გამოსახულების ასლს თქვენ მიერ არჩეული წყაროს წერტილიდან.
+	Paints a new color over the colors under the brush.	ფუნჯის ქვეშ არსებულ ფერებს ახალი ფერით ფარავს.
+	Paints a selection on or off with a brush.	ფუნჯით ამატებს ან აკლებს მონიშნულ არეს.
+	Paints an adjustment onto part of the image.	გამოსახულების ნაწილზე კორექცია ფუნჯით დააქვს.
+	Paints an earlier state back in with stylized strokes.	სტილიზებული შტრიხებით აბრუნებს ადრინდელ მდგომარეობას.
+	Paints an earlier state of the image back in.	ხატვით აბრუნებს გამოსახულების ადრინდელ მდგომარეობას.
+	Paints hard-edged strokes with no smoothing.	ხატავს მკვეთრკიდიან მონასმებს დაგლუვების გარეშე.
+	Paints out spots and blemishes from the area around them.	აქრობს ლაქებსა და დეფექტებს მათ გარშემო არსებული არის მიხედვით.
+	Paints over an object to remove it and fill in what was behind.	გადახატვით აშორებს ობიექტს და მის უკან არსებულ ადგილს ავსებს.
+	Paints strokes in the foreground color with the current brush.	მიმდინარე ფუნჯით ხატავს მონასმებს წინა პლანის ფერით.
+	Paints with a pattern.	ხატავს პატერნით.
+	Paints with wet color that blends with the image.	ხატავს სველი საღებავით, რომელიც გამოსახულებას ერევა.
+	Patch tool	საკერებლის ხელსაწყო
+	Path Selection tool	ტრაექტორიის მონიშვნის ხელსაწყო
+	Pattern Stamp tool	პატერნის შტამპის ხელსაწყო
+	Pen tool	კალმის ხელსაწყო
+	Pencil tool	ფანქრის ხელსაწყო
+	Perspective Crop tool	პერსპექტიული ჩამოჭრის ხელსაწყო
+	Picks a color from the image as the foreground color.	იღებს ფერს გამოსახულებიდან და აყენებს წინა პლანის ფერად.
+	Picks and moves single anchor points and segments.	მონიშნავს და გადაადგილებს ცალკეულ საყრდენ წერტილებსა და სეგმენტებს.
+	Picks and moves whole paths and shapes.	მონიშნავს და გადაადგილებს მთლიან ტრაექტორიებსა და ფიგურებს.
+	Picks, moves and resizes slices.	მონიშნავს და გადაადგილებს ნაჭრებს და ცვლის მათ ზომას.
+	Pins a text note to the image.	გამოსახულებაზე ამაგრებს ტექსტურ შენიშვნას.
+	Places points whose color values the Info panel shows.	სვამს წერტილებს, რომელთა ფერის მნიშვნელობებს ინფორმაციის პანელი აჩვენებს.
+	Polygon tool	მრავალკუთხედის ხელსაწყო
+	Polygonal Lasso tool	მრავალკუთხა ლასოს ხელსაწყო
+	Pushes color around like a finger in wet paint.	ფერს ისე გადააქვს, როგორც თითს სველ საღებავში.
+	Quick Selection tool	სწრაფი მონიშვნის ხელსაწყო
+	Rectangle tool	მართკუთხედის ხელსაწყო
+	Rectangular Marquee tool	მართკუთხა მონიშვნის ხელსაწყო
+	Red Eye tool	წითელი თვალების ხელსაწყო
+	Remove tool	მოშორების ხელსაწყო
+	Removes an anchor point from a path.	ტრაექტორიიდან შლის საყრდენ წერტილს.
+	Removes red eye from flash photos with a click.	ერთი დაწკაპუნებით აშორებს წითელ თვალებს განათებით გადაღებულ ფოტოებს.
+	Repairs an area with pixels from a source point you pick.	აღადგენს არეს თქვენ მიერ არჩეული წყაროს წერტილის პიქსელებით.
+	Replaces a selected area with pixels from another area.	მონიშნულ არეს სხვა არის პიქსელებით ანაცვლებს.
+	Rotate View tool	ხედის შემობრუნების ხელსაწყო
+	Ruler tool	სახაზავის ხელსაწყო
+	Scrolls the view by dragging.	გადათრევით გადაადგილებს ხედს.
+	Selection Brush tool	მონიშვნის ფუნჯის ხელსაწყო
+	Selects a freehand shape you draw.	მონიშნავს თავისუფლად მოხაზულ ფორმას.
+	Selects a rectangle; hold Shift for a square.	მონიშნავს მართკუთხედს; კვადრატისთვის დააჭირეთ Shift-ს.
+	Selects a shape made of straight edges, one click per corner.	მონიშნავს სწორკიდეებიან ფორმას: ყოველ კუთხეზე ერთი დაწკაპუნება.
+	Selects along the edges the pointer follows.	მონიშნავს იმ კიდეების გასწვრივ, რომლებსაც მაჩვენებელი მიჰყვება.
+	Selects an ellipse; hold Shift for a circle.	მონიშნავს ელიფსს; წრისთვის დააჭირეთ Shift-ს.
+	Selects one column of pixels down the image.	მონიშნავს პიქსელების ერთ სვეტს გამოსახულების მთელ სიმაღლეზე.
+	Selects one row of pixels across the image.	მონიშნავს პიქსელების ერთ სტრიქონს გამოსახულების მთელ სიგანეზე.
+	Selects pixels of a similar color with one click.	ერთი დაწკაპუნებით მონიშნავს მსგავსი ფერის პიქსელებს.
+	Selects the object inside a box or lasso you draw.	მონიშნავს ობიექტს თქვენ მიერ დახაზული ჩარჩოს ან ლასოს შიგნით.
+	Sharpen tool	გამკვეთრების ხელსაწყო
+	Single Column Marquee tool	ერთი სვეტის მონიშვნის ხელსაწყო
+	Single Row Marquee tool	ერთი სტრიქონის მონიშვნის ხელსაწყო
+	Slice Select tool	ნაჭრის მონიშვნის ხელსაწყო
+	Slice tool	ნაჭრის ხელსაწყო
+	Smudge tool	გადღაბნის ხელსაწყო
+	Softens the area you paint over.	არბილებს არეს, რომელზეც ფუნჯს გაატარებთ.
+	Sponge tool	ღრუბლის ხელსაწყო
+	Spot Healing Brush tool	წერტილოვანი აღმდგენი ფუნჯის ხელსაწყო
+	Star tool	ვარსკვლავის ხელსაწყო
+	Switches an anchor point between a corner and a curve.	საყრდენ წერტილს კუთხიდან მრუდად გარდაქმნის და პირიქით.
+	Triangle tool	სამკუთხედის ხელსაწყო
+	Trims or extends the canvas and can straighten it.	ჩამოჭრის ან აფართოებს ტილოს; შეუძლია მისი გასწორებაც.
+	Turns the view without changing the image.	შემოაბრუნებს ხედს გამოსახულების შეუცვლელად.
+	Vertical Type Mask tool	ვერტიკალური ტექსტური ნიღბის ხელსაწყო
+	Vertical Type tool	ვერტიკალური ტექსტის ხელსაწყო
+	Zoom tool	მასშტაბის ხელსაწყო
+	Zooms the view in or out where you click.	ადიდებს ან აპატარავებს ხედს იქ, სადაც დააწკაპებთ.
+	Language: {name}	ენა: {name}
+	The active document changed while Check Spelling was open	აქტიური დოკუმენტი შეიცვალა, სანამ „მართლწერის შემოწმება“ ღია იყო
+	The type layer “{name}” is hidden, so its spelling cannot be checked. Skip this hidden layer and go on checking?	ტექსტური შრე „{name}“ დამალულია, ამიტომ მისი მართლწერა ვერ შემოწმდება. გამოვტოვოთ ეს დამალული შრე და გავაგრძელოთ შემოწმება?
+	The type layer “{name}” is locked, so its spelling cannot be checked. Skip this locked layer and go on checking?	ტექსტური შრე „{name}“ ჩაკეტილია, ამიტომ მისი მართლწერა ვერ შემოწმდება. გამოვტოვოთ ეს ჩაკეტილი შრე და გავაგრძელოთ შემოწმება?
+	Add Variable	ცვლადის დამატება
+	As Is keeps the original image size, even if the image extends beyond the layer.	„როგორც არის“ ინარჩუნებს გამოსახულების თავდაპირველ ზომას, მაშინაც კი, როცა გამოსახულება შრის საზღვრებს სცდება.
+	Choose the layer you're defining this variable for.	აირჩიეთ შრე, რომლისთვისაც ამ ცვლადს განსაზღვრავთ.
+	Conform stretches the image to match the layer's width and height exactly.	„მორგება“ გამოსახულებას ისე წელავს, რომ ზუსტად დაემთხვეს შრის სიგანესა და სიმაღლეს.
+	Fill scales the image proportionally to cover the layer. Extra pixels may extend beyond its edges.	„შევსება“ გამოსახულებას პროპორციულად ამასშტაბირებს, რომ შრე დაფაროს. ზედმეტი პიქსელები შეიძლება მის კიდეებს გასცდეს.
+	Fit scales the whole image inside the layer without changing its proportions.	„ჩატევა“ მთელ გამოსახულებას შრის შიგნით ამასშტაბირებს პროპორციების შეუცვლელად.
+	Name a new variable or rename an existing variable. The name links this layer to a value in each data set.	დაარქვით სახელი ახალ ცვლადს ან შეუცვალეთ სახელი არსებულს. სახელი ამ შრეს მონაცემთა თითოეული ნაკრების მნიშვნელობას უკავშირებს.
+	Next Data Set	მონაცემთა შემდეგი ნაკრები
+	Pixel Replacement loads the image from the file path stored in each data set.	„პიქსელების ჩანაცვლება“ გამოსახულებას ტვირთავს ფაილის იმ მისამართიდან, რომელიც მონაცემთა თითოეულ ნაკრებშია შენახული.
+	Previous Data Set	მონაცემთა წინა ნაკრები
+	Remove Variable	ცვლადის მოშორება
+	Variables let each data set control a layer's visibility, text or replacement pixels.	ცვლადების მეშვეობით მონაცემთა თითოეული ნაკრები მართავს შრის ხილვადობას, ტექსტს ან ჩამნაცვლებელ პიქსელებს.
+	Visibility uses the value stored in each data set to show or hide the layer.	„ხილვადობა“ შრეს აჩვენებს ან მალავს მონაცემთა თითოეულ ნაკრებში შენახული მნიშვნელობის მიხედვით.
+	A light touch already paints strongly.	მსუბუქი შეხებაც კი უკვე ძლიერად ხატავს.
+	AI apps such as Claude can open, edit and save documents in this window. Only programs on this computer can connect.	AI აპლიკაციებს, მაგალითად Claude-ს, შეუძლია ამ ფანჯარაში დოკუმენტების გახსნა, რედაქტირება და შენახვა. დაკავშირება მხოლოდ ამ კომპიუტერზე არსებულ პროგრამებს შეუძლია.
+	Always use sidecar XMP files	ყოველთვის XMP თანმხლები ფაილების გამოყენება
+	Brush Leash Color	ფუნჯის დამაკავშირებელი ხაზის ფერი
+	Brush Leash Color:	ფუნჯის დამაკავშირებელი ხაზის ფერი:
+	Brush Preview Color	ფუნჯის წინასწარი ნახვის ფერი
+	Brush Tip Outline	ფუნჯის წვერის კონტური
+	Brush strength follows pen pressure evenly.	ფუნჯის სიძლიერე კალმის დაწოლას თანაბრად მიჰყვება.
+	Cache Levels and Cache Tile Size changed.	ქეშის დონეები და ქეშის ფილის ზომა შეიცვალა.
+	Cache Levels changed.	ქეშის დონეები შეიცვალა.
+	Cache Tile Size changed.	ქეშის ფილის ზომა შეიცვალა.
+	Close the Color Picker first.	ჯერ დახურეთ ფერის ამრჩევი.
+	Color to use for out of gamut image areas	ფერი, რომლითაც აღინიშნება გამოსახულების ფერთა დიაპაზონს გარეთ მყოფი არეები
+	Colors to use for the transparency background	გამჭვირვალობის ფონის ფერები
+	Default / Photos	ნაგულისხმევი / ფოტოები
+	Draws a crosshair at the center of the brush outline.	ფუნჯის კონტურის ცენტრში ხატავს ჯვარს.
+	Enable quiet mode	ჩუმი რეჟიმის ჩართვა
+	First transparency background color	გამჭვირვალობის ფონის პირველი ფერი
+	Full Size Brush Tip	ფუნჯის სრული ზომის წვერი
+	Glossy Paper	პრიალა ქაღალდი
+	Grid Colors	ბადის ფერები
+	Grid colors is now Custom.	ბადის ფერები ახლა მორგებულია.
+	Gridline Every	ბადის ხაზი ყოველ
+	Hides the cursor during a stroke, which keeps large brushes responsive.	მონასმის დროს მალავს კურსორს, რაც დიდ ფუნჯებს სწრაფ რეაგირებას უნარჩუნებს.
+	Hovering a tool in the toolbar shows a card with its name, its shortcut and what it does.	ხელსაწყოთა ზოლში ხელსაწყოზე მაჩვენებლის მიტანისას ჩნდება ბარათი მისი სახელით, მალსახმობითა და დანიშნულებით.
+	How far the Histogram panel may scale a large document down before counting it: higher is faster, lower is more exact. Applies at once.	რამდენად შეუძლია ჰისტოგრამის პანელს დიდი დოკუმენტის შემცირება დათვლამდე: მეტი უფრო სწრაფია, ნაკლები — უფრო ზუსტი. ძალაში შედის დაუყოვნებლივ.
+	How hard you press the pen maps to how strongly the brush paints. Drag the points to reshape the curve.	კალმის დაწოლის ძალა განსაზღვრავს, რამდენად ძლიერად ხატავს ფუნჯი. გადაათრიეთ წერტილები მრუდის ფორმის შესაცვლელად.
+	How many of the fonts you used last the font menu lists at its top.	ბოლოს გამოყენებული რამდენი შრიფტი გამოჩნდეს შრიფტების მენიუს თავში.
+	How many undo steps each document keeps in the History panel. Applies at once.	დაბრუნების რამდენ ნაბიჯს ინახავს თითოეული დოკუმენტი ისტორიის პანელში. ძალაში შედის დაუყოვნებლივ.
+	How thick the brush outline is drawn on the canvas.	რა სისქით იხატება ფუნჯის კონტური ტილოზე.
+	Huge Pixel Dimensions	უზარმაზარი ზომები პიქსელებში
+	Ignore sidecar XMP files	XMP თანმხლები ფაილების უგულებელყოფა
+	Invalid numeric entry. A number between {low} and {high} is required. Restored last valid value.	არასწორი რიცხვითი მნიშვნელობა. საჭიროა რიცხვი {low}-დან {high}-მდე. აღდგა ბოლო სწორი მნიშვნელობა.
+	It takes a firm press to paint at full strength.	სრული სიძლიერით დასახატად მტკიცე დაწოლაა საჭირო.
+	Let Agents Connect	აგენტების დაკავშირების ნებართვა
+	Line Color	ხაზის ფერი
+	Lists	სიები
+	Matte Paper	მქრქალი ქაღალდი
+	Move selected Scratch Disk down	მონიშნული დროებითი დისკის ჩამოწევა
+	Move selected Scratch Disk up	მონიშნული დროებითი დისკის აწევა
+	No Cursor While Painting	ხატვისას კურსორის გარეშე
+	Normal Brush Tip	ფუნჯის ჩვეულებრივი წვერი
+	Opacity for the out of gamut colored areas	ფერთა დიაპაზონს გარეთ მყოფი შეფერილი არეების გაუმჭვირვალობა
+	Optimize Cache Levels and Tile Size for:	ქეშის დონეებისა და ფილის ზომის ოპტიმიზაცია:
+	Other Cursor	სხვა კურსორი
+	Other Cursors	სხვა კურსორები
+	Other tools show a crosshair as the pointer.	სხვა ხელსაწყოების მაჩვენებელი ჯვარია.
+	Other tools show their tool icon as the pointer.	სხვა ხელსაწყოების მაჩვენებელი მათივე ხატულაა.
+	Output Medium	გამოტანის საშუალება
+	Painting Cursor	ხატვის კურსორი
+	Painting Cursors	ხატვის კურსორები
+	Painting tools show a crosshair as the pointer.	ხატვის ხელსაწყოების მაჩვენებელი ჯვარია.
+	Painting tools show their tool icon as the pointer.	ხატვის ხელსაწყოების მაჩვენებელი მათივე ხატულაა.
+	Panel Color	პანელის ფერი
+	PhotoCraft can't import theme files yet.	PhotoCraft-ს თემის ფაილების იმპორტი ჯერ არ შეუძლია.
+	PhotoCraft can't keep an appearance of its own yet: these settings apply to all Craft apps.	PhotoCraft-ს საკუთარი იერსახის შენახვა ჯერ არ შეუძლია: ეს პარამეტრები Craft-ის ყველა აპლიკაციაზე მოქმედებს.
+	PhotoCraft can't remove theme files yet.	PhotoCraft-ს თემის ფაილების მოშორება ჯერ არ შეუძლია.
+	PhotoCraft doesn't follow Contrast and Motion yet.	PhotoCraft ჯერ არ ითვალისწინებს კონტრასტისა და მოძრაობის პარამეტრებს.
+	PhotoCraft sets every type layer with one text engine: it shapes complex scripts and mixes right-to-left with left-to-right text on the same line.	PhotoCraft ყველა ტექსტურ შრეს ერთი ტექსტის ძრავით აწყობს: ის რთულ დამწერლობებს სწორად აფორმებს და ერთ სტრიქონში მარჯვნიდან მარცხნივ და მარცხნიდან მარჯვნივ ნაწერ ტექსტს ათავსებს.
+	Pressure Curve	დაწოლის მრუდი
+	Rec. 2020	Rec. 2020
+	Resolution Unit	გარჩევადობის ერთეული
+	Rich Tooltips	დეტალური მინიშნებები
+	Rich Tooltips is back to its own setting.	დეტალური მინიშნებები თავის პარამეტრს დაუბრუნდა.
+	Rich Tooltips is off while quiet mode is on.	დეტალური მინიშნებები გამორთულია, სანამ ჩუმი რეჟიმია ჩართული.
+	Scratch disk order	დროებითი დისკების რიგი
+	Second transparency background color	გამჭვირვალობის ფონის მეორე ფერი
+	Set your notification preferences.	დააყენეთ შეტყობინებების პარამეტრები.
+	Sets few cache levels and small tiles, for small images with many layers.	აყენებს ქეშის ცოტა დონესა და პატარა ფილებს მრავალშრიანი პატარა გამოსახულებებისთვის.
+	Sets many cache levels and large tiles, for very large images.	აყენებს ქეშის ბევრ დონესა და დიდ ფილებს ძალიან დიდი გამოსახულებებისთვის.
+	Sets the cache levels and tile size of a new install, for images of ordinary size.	აყენებს ქეშის იმ დონეებსა და ფილის ზომას, რომლებიც ახალ ინსტალაციას აქვს, ჩვეულებრივი ზომის გამოსახულებებისთვის.
+	Sharpen For	გამკვეთრება:
+	Show Brush Leash While Smoothing	დაგლუვებისას ფუნჯის დამაკავშირებელი ხაზის ჩვენება
+	Show Crosshair in Brush Tip	ფუნჯის წვერში ჯვრის ჩვენება
+	Show Only Crosshair While Painting	ხატვისას მხოლოდ ჯვრის ჩვენება
+	Shows just a crosshair during a stroke, which keeps large brushes responsive.	მონასმის დროს მხოლოდ ჯვარს აჩვენებს, რაც დიდ ფუნჯებს სწრაფ რეაგირებას უნარჩუნებს.
+	Sidecars	თანმხლები ფაილები
+	System alerts (always active)	სისტემური გაფრთხილებები (ყოველთვის აქტიურია)
+	System temp folder: {path}	სისტემის დროებითი საქაღალდე: {path}
+	Text Engine	ტექსტის ძრავა
+	The brush outline marks the whole area the brush covers.	ფუნჯის კონტური აღნიშნავს მთელ არეს, რომელსაც ფუნჯი ფარავს.
+	The brush outline marks where the brush paints at half strength.	ფუნჯის კონტური აღნიშნავს საზღვარს, სადაც ფუნჯი ნახევარი სიძლიერით ხატავს.
+	The color of the line that joins a smoothed stroke to the pointer.	იმ ხაზის ფერი, რომელიც დაგლუვებულ მონასმს მაჩვენებელთან აკავშირებს.
+	The color of the preview shown while you edit a brush.	ფუნჯის რედაქტირებისას ნაჩვენები წინასწარი ნახვის ფერი.
+	The current scratch directory ({path}) doesn't report its free space, so PhotoCraft can't stop before it fills up, and large files get no extra room from it without a Scratch Size Limit. This warning applies to the current configuration; changes above take effect on Apply or OK. Set a limit or use a local disk.	მიმდინარე დროებითი საქაღალდე ({path}) თავისუფალ ადგილს არ იუწყება, ამიტომ PhotoCraft მის გავსებამდე ვერ შეჩერდება, დიდი ფაილები კი დროებითი დისკის ზომის ლიმიტის გარეშე მისგან დამატებით ადგილს ვერ მიიღებს. ეს გაფრთხილება მიმდინარე კონფიგურაციას ეხება; ზემოთ შეტანილი ცვლილებები ძალაში შედის „გამოყენება“-ზე ან OK-ზე დაჭერისას. დააყენეთ ლიმიტი ან გამოიყენეთ ლოკალური დისკი.
+	The graphics interface PhotoCraft draws through; Auto picks one that works here. Applies at next launch.	გრაფიკული ინტერფეისი, რომლითაც PhotoCraft ხატავს; „ავტომატური“ ირჩევს ამ კომპიუტერზე მომუშავეს. ძალაში შედის შემდეგი გაშვებისას.
+	The most memory each open document may use for its pixels and History, in MB. Applies at once.	მაქსიმალური მეხსიერება (მბ), რომელიც თითოეულ ღია დოკუმენტს შეუძლია გამოიყენოს თავისი პიქსელებისა და ისტორიისთვის. ძალაში შედის დაუყოვნებლივ.
+	Timing Sensitivity	დროის მგრძნობელობა
+	Transparency Grid Color	გამჭვირვალობის ბადის ფერი
+	Transparency preview	გამჭვირვალობის წინასწარი ნახვა
+	Web / UI Design	ვების / ინტერფეისის დიზაინი
+	Which graphics card draws the window and the canvas on a computer with more than one. Applies at next launch.	რომელი გრაფიკული ბარათი ხატავს ფანჯარასა და ტილოს, თუ კომპიუტერს რამდენიმე აქვს. ძალაში შედის შემდეგი გაშვებისას.
+	While smoothing makes the stroke trail behind the pointer, a line joins the stroke to the pointer.	როცა დაგლუვების გამო მონასმი მაჩვენებელს ჩამორჩება, მონასმს მაჩვენებელთან ხაზი აკავშირებს.
+	milliseconds	მილიწამი
+	{n} px	{n} px
+	Artboard guide color	სამუშაო დაფის დამხმარე ხაზების ფერი
+	Artboard guide style	სამუშაო დაფის დამხმარე ხაზების სტილი
+	Choose artboard guide color	აირჩიეთ სამუშაო დაფის დამხმარე ხაზების ფერი
+	Choose inactive artboard guide color	აირჩიეთ არააქტიური სამუშაო დაფის დამხმარე ხაზების ფერი
+	Dashed Lines	წყვეტილი ხაზები
+	Inactive Artboard	არააქტიური სამუშაო დაფა
+	Inactive artboard guide color	არააქტიური სამუშაო დაფის დამხმარე ხაზების ფერი
+	Inactive artboard guide style	არააქტიური სამუშაო დაფის დამხმარე ხაზების სტილი
+	Show Inactive Artboard Guides	არააქტიური სამუშაო დაფის დამხმარე ხაზების ჩვენება
+	Whether to show inactive Artboard guides	გამოჩნდეს თუ არა არააქტიური სამუშაო დაფის დამხმარე ხაზები
+	Clear Tools	ხელსაწყოების გასუფთავება
+	Customize Toolbar	ხელსაწყოთა ზოლის მორგება
+	Disable Shortcuts for Hidden Toolbar Extras	ხელსაწყოთა ზოლის დამალული დამატებითი ხელსაწყოების მალსახმობების გამორთვა
+	Dragged tools	გადათრეული ხელსაწყოები
+	Keyboard Shortcut	კლავიატურის მალსახმობი
+	The shortcut '{letter}' is already in use by {command}.	მალსახმობს „{letter}“ უკვე იყენებს {command}.
+	Tools in Extra Tools do not answer their shortcut keys	„დამატებით ხელსაწყოებში“ მყოფი ხელსაწყოები თავის მალსახმობებზე არ რეაგირებს
+	{char} is an invalid shortcut.  You can only use A-Z for tool shortcuts.	{char} არასწორი მალსახმობია.  ხელსაწყოების მალსახმობებად მხოლოდ A-Z ასოების გამოყენება შეგიძლიათ.
+	Preferences weren't saved: {error}	პარამეტრები ვერ შეინახა: {error}
+	Save a Copy will stop adding "copy" to the suggested file name. If the copy has the same file name and folder as another document, saving it can accidentally overwrite that document and cause loss of work.	„ასლის შენახვა“ ფაილის შემოთავაზებულ სახელს სიტყვას „copy“ აღარ დაუმატებს. თუ ასლს სხვა დოკუმენტის სახელი და საქაღალდე აქვს, შენახვამ შეიძლება ის დოკუმენტი შემთხვევით გადააწეროს და ნამუშევარი დაიკარგოს.
+	Control Color	მართვის ელემენტების ფერი
+	Path Options	ტრაექტორიის პარამეტრები
+	Chartreuse	შარტრეზი
+	Line thickness to use for Path display	ტრაექტორიის ჩვენებისას გამოყენებული ხაზის სისქე
+	Path preview: {color}, {width}	ტრაექტორიის წინასწარი ნახვა: {color}, {width}
+	Set control colors	მართვის ელემენტების ფერის დაყენება
+	Set the non-printing, on-screen display for paths	ტრაექტორიების ეკრანზე ჩვენების დაყენება (არ იბეჭდება)
+	New Workflow Preset	სამუშაო პროცესის ახალი პრესეტი
+	New Workflow Preset…	სამუშაო პროცესის ახალი პრესეტი…
+	Updated linked smart objects changed on disk	განახლდა დისკზე შეცვლილი დაკავშირებული ჭკვიანი ობიექტები
+	{log} ({path}): {error}	{log} ({path}): {error}
+	A menu set file was not read: {error}	მენიუების ნაკრების ფაილი ვერ წაიკითხა: {error}
+	Application Menu Command	აპლიკაციის მენიუს ბრძანება
+	Application Menus	აპლიკაციის მენიუები
+	Apply to All Commands	ყველა ბრძანებაზე გამოყენება
+	Create a new set based on the current set of menus	მენიუების მიმდინარე ნაკრების საფუძველზე ახალი ნაკრების შექმნა
+	Delete the current set of menus	მენიუების მიმდინარე ნაკრების წაშლა
+	If you continue, you will change these shortcuts already in use:	თუ გააგრძელებთ, შეიცვლება ეს უკვე გამოყენებული მალსახმობები:
+	Match Case	რეგისტრის გათვალისწინება
+	Menu For	მენიუ
+	Panel Menu Command	პანელის მენიუს ბრძანება
+	Save all changes to the current set of menus	მენიუების მიმდინარე ნაკრებში ყველა ცვლილების შენახვა
+	Search in Application Menus	ძიება აპლიკაციის მენიუებში
+	Search in Panel Menus	ძიება პანელების მენიუებში
+	Search in Taskspaces	ძიება ამოცანების სივრცეებში
+	Search in Tools	ძიება ხელსაწყოებში
+	Shortcuts For:	მალსახმობები:
+	Taskspace Command	ამოცანების სივრცის ბრძანება
+	Taskspaces	ამოცანების სივრცეები
+	The keyboard shortcuts were not saved: {error}	კლავიატურის მალსახმობები ვერ შეინახა: {error}
+	The menu set was not deleted: {error}	მენიუების ნაკრები ვერ წაიშალა: {error}
+	The menu set was not saved: {error}	მენიუების ნაკრები ვერ შეინახა: {error}
+	The menus were not saved: {error}	მენიუები ვერ შეინახა: {error}
+	These tool shortcuts were ignored, because tools can only use A-Z: {keys}	ხელსაწყოების ეს მალსახმობები უგულებელყოფილია, რადგან ხელსაწყოებს მხოლოდ A-Z ასოების გამოყენება შეუძლია: {keys}
+	This key is free, but an action can be given it too, and then the action runs instead of this command.	ეს კლავიში თავისუფალია, მაგრამ მისი მინიჭება მოქმედებისთვისაც შეიძლება და მაშინ ამ ბრძანების ნაცვლად ის მოქმედება შესრულდება.
+	To change a shortcut: choose the set to change, or make a copy with New Set. Click the command's shortcut, press the keys, then press Accept or Enter. OK saves the set.	მალსახმობის შესაცვლელად აირჩიეთ ნაკრები ან „ახალი ნაკრები“-ით შექმენით ასლი. დაწკაპეთ ბრძანების მალსახმობზე, დააჭირეთ კლავიშებს, შემდეგ კი — „მიღება“-ს ან Enter-ს. OK ინახავს ნაკრებს.
+	To turn off menu colors, go to the Interface Preference panel and uncheck Show Menu Colors.	მენიუს ფერების გამოსართავად გადადით პარამეტრების „ინტერფეისი“ პანელზე და მოხსენით თოლია „მენიუს ფერების ჩვენება“-ს.
+	Tool Panel Command	ხელსაწყოების პანელის ბრძანება
+	Use Legacy Channel Shortcuts	არხების ძველი მალსახმობების გამოყენება
+	Use Legacy Undo Shortcuts	დაბრუნების ძველი მალსახმობების გამოყენება
+	a menu set named {name} already exists	მენიუების ნაკრები სახელით {name} უკვე არსებობს
+	{error} and {n} more	{error} და კიდევ {n}
+	Choose a brush file (.abr).	აირჩიეთ ფუნჯების ფაილი (.abr).
+	Clear Formats	ფორმატების გასუფთავება
+	Customize Save Dialog File Formats	შენახვის დიალოგის ფაილის ფორმატების მორგება
+	Disable Format	ფორმატის გამორთვა
+	Disabled File Formats	გამორთული ფაილის ფორმატები
+	Drag and drop file formats to customize the saved lists. Save As and Save a Copy still use their standard lists.	შენახული სიების მოსარგებად გადაათრიეთ ფაილის ფორმატები. „შენახვა როგორც“ და „ასლის შენახვა“ კვლავ თავის სტანდარტულ სიებს იყენებს.
+	Enable Format	ფორმატის ჩართვა
+	Save Dialog File Format Options	შენახვის დიალოგის ფაილის ფორმატების პარამეტრები
+	Some file formats cannot be disabled	ფაილის ზოგიერთი ფორმატის გამორთვა შეუძლებელია
+	{name} moved to {list}, position {position}.	{name} გადავიდა სიაში „{list}“, პოზიცია: {position}.
+	Save this document to apply your changes to the smart object in "{name}".	შეინახეთ ეს დოკუმენტი, რომ თქვენი ცვლილებები აისახოს ჭკვიან ობიექტზე „{name}“-ში.
+	Classic gradient	კლასიკური გრადიენტი
+	Add to mask areas to apply adjustment to more of the image	დაამატეთ ნიღბის არეებს, რომ კორექცია გამოსახულების მეტ ნაწილზე გავრცელდეს
+	Adjustment:	კორექცია:
+	Apply to object	ობიექტზე გამოყენება
+	Choose an object and have the adjustment applied to it	აირჩიეთ ობიექტი, რომელზეც კორექცია გამოიყენება
+	Choose an object rectangle	ობიექტის არჩევის მართკუთხედი
+	Could not complete your request because the tool has an unavailable adjustment type selected for the current image mode.	მოთხოვნა ვერ შესრულდა, რადგან ხელსაწყოში არჩეული კორექციის ტიპი გამოსახულების მიმდინარე რეჟიმში მიუწვდომელია.
+	Mask mode	ნიღბის რეჟიმი
+	Show or hide the painted mask areas	დახატული ნიღბის არეების ჩვენება ან დამალვა
+	Subtract from mask areas to remove adjustment from areas of the image	გამოაკელით ნიღბის არეებს, რომ კორექცია გამოსახულების ნაწილებს მოშორდეს
+	Count Color	დათვლის ფერი
+	Count group color	დათვლის ჯგუფის ფერი
+	Delete the currently selected count group	დათვლის მონიშნული ჯგუფის წაშლა
+	Hide count group	დათვლის ჯგუფის დამალვა
+	Show count group	დათვლის ჯგუფის ჩვენება
+	Toggle visibility of count group	დათვლის ჯგუფის ხილვადობის გადართვა
+	Color samplers	ფერის სინჯის წერტილები
+	Could not create a new sampler because the maximum number of samplers is {max}.	ახალი სინჯის წერტილი ვერ შეიქმნა, რადგან სინჯის წერტილების მაქსიმალური რაოდენობაა {max}.
+	Count markers	დათვლის მარკერები
+	Common	საერთო
+	Data Point Selection	მონაცემთა წერტილების არჩევა
+	Data Points	მონაცემთა წერტილები
+	Data Points:	მონაცემთა წერტილები:
+	Remove existing scale markers?	წაიშალოს მასშტაბის არსებული მარკერები?
+	The Ruler tool has been activated while this dialog is open. You may use it to measure the pixel length for use in your scale.	სანამ ეს დიალოგი ღიაა, ჩართულია სახაზავის ხელსაწყო. მისი დახმარებით შეგიძლიათ გაზომოთ სიგრძე პიქსელებში და თქვენს მასშტაბში გამოიყენოთ.
+	The document changed. Place the scale marker again.	დოკუმენტი შეიცვალა. ხელახლა განათავსეთ მასშტაბის მარკერი.
+	The measurement scale changed. Place the scale marker again.	საზომი მასშტაბი შეიცვალა. ხელახლა განათავსეთ მასშტაბის მარკერი.
+	Set Data Points…	მონაცემთა წერტილების დაყენება…
+	Some notes are placed outside the canvas.	ზოგიერთი შენიშვნა ტილოს გარეთაა განთავსებული.
+	There are no measurement data points currently enabled for the {source}.	ამჟამად გაზომვის არც ერთი მონაცემთა წერტილი არ არის ჩართული წყაროსთვის: {source}.
+	There is no selection to measure.	გასაზომად არაფერია მონიშნული.
+	Are you sure you want to delete all notes?	ნამდვილად გსურთ ყველა შენიშვნის წაშლა?
+	Delete this note?	წაიშალოს ეს შენიშვნა?
+	Note deleted, but the preference could not be saved: {error}	შენიშვნა წაიშალა, მაგრამ პარამეტრი ვერ შეინახა: {error}
+	The document changed. Please choose Clear All again.	დოკუმენტი შეიცვალა. გთხოვთ, ხელახლა აირჩიოთ „ყველას გასუფთავება“.
+	The document or its notes changed. Please delete the note again.	დოკუმენტი ან მისი შენიშვნები შეიცვალა. გთხოვთ, შენიშვნა ხელახლა წაშალოთ.
+	Click a note to view or edit	დაწკაპეთ შენიშვნაზე მის სანახავად ან რედაქტირებისთვის
+	Add artboard	სამუშაო დაფის დამატება
+	Brush Leash	ფუნჯის დამაკავშირებელი ხაზი
+	Clone source	კლონირების წყარო
+	Clone source overlay	კლონირების წყაროს გადაფარვა
+	Tip cell	წვერის უჯრა
+	Brush Preset	ფუნჯის პრესეტი
+	Click to open the Brush Preset picker	დაწკაპეთ ფუნჯის პრესეტის ამრჩევის გასახსნელად
+	Toggle the Clone Source panel	კლონირების წყაროს პანელის ჩვენება/დამალვა
+	Could not use the brush tool because the target channel is hidden.	ფუნჯის ხელსაწყო ვერ გამოიყენება, რადგან სამიზნე არხი დამალულია.
+	The Eraser cannot edit this adjustment layer's content directly.	საშლელს ამ მაკორექტირებელი შრის შიგთავსის პირდაპირ რედაქტირება არ შეუძლია.
+	art history brush	მხატვრული ისტორიის ფუნჯი
+	brush tool	ფუნჯის ხელსაწყო
+	clone stamp tool	კლონირების შტამპის ხელსაწყო
+	gradient tool	გრადიენტის ხელსაწყო
+	magic eraser	ჯადოსნური საშლელი
+	paint bucket	საღებავის ვედრო
+	pattern stamp	პატერნის შტამპი
+	red eye removal tool	წითელი თვალების მოშორების ხელსაწყო
+	More Properties	სხვა თვისებები
+	Crop presets	ჩამოჭრის პრესეტები
+	Delete Crop Preset	ჩამოჭრის პრესეტის წაშლა
+	New Crop Preset	ჩამოჭრის ახალი პრესეტი
+	Add to mask	ნიღაბში დამატება
+	Fill background with color	ფონის შევსება ფერით
+	Load as selection	მონიშნულად ჩატვირთვა
+	On layers	შრეებზე
+	Reset layer mask	შრის ნიღბის ჩამოყრა
+	Show overlay	გადაფარვის ჩვენება
+	Subtract from mask	ნიღბიდან გამოკლება
+	Always use Pressure for Size. When off, Brush Preset controls pressure	ზომისთვის ყოველთვის დაწოლის გამოყენება. როცა გამორთულია, დაწოლას ფუნჯის პრესეტი მართავს
+	Do not erase the foreground swatch color	წინა პლანის ფერის ნიმუში არ წაიშალოს
+	Erase only contiguous pixels	მხოლოდ მომიჯნავე პიქსელების წაშლა
+	Erase range of similar colors	მსგავსი ფერების დიაპაზონის წაშლა
+	Erase to History is unavailable because the canvas and history source have different sizes.	„ისტორიამდე წაშლა“ მიუწვდომელია, რადგან ტილოსა და ისტორიის წყაროს სხვადასხვა ზომა აქვს.
+	How far to let the erasing spread	რამდენად შორს გავრცელდეს წაშლა
+	Sampling	ნიმუშის აღება
+	Set the brush angle	ფუნჯის კუთხის დაყენება
+	Use merged data to determine areas to erase	წასაშლელი არეების განსაზღვრა შერწყმული მონაცემებით
+	Click to choose a new background color.	დაწკაპეთ ფონის ახალი ფერის ასარჩევად.
+	Click to choose a new foreground color; Shift, Alt and Ctrl add options.	დაწკაპეთ წინა პლანის ახალი ფერის ასარჩევად; Shift, Alt და Ctrl დამატებით შესაძლებლობებს იძლევა.
+	Click to choose a new foreground color; Shift, Option and Command add options.	დაწკაპეთ წინა პლანის ახალი ფერის ასარჩევად; Shift, Option და Command დამატებით შესაძლებლობებს იძლევა.
+	Click to delete the color sampler.	დაწკაპეთ ფერის სინჯის წერტილის წასაშლელად.
+	Click to place a new color sampler.	დაწკაპეთ ფერის სინჯის ახალი წერტილის დასასმელად.
+	Drag to move the color sampler.	გადაათრიეთ ფერის სინჯის წერტილის გადასაადგილებლად.
+	Drag to move the color sampler; Alt deletes it.	გადაათრიეთ ფერის სინჯის წერტილის გადასაადგილებლად; Alt შლის მას.
+	Drag to move the color sampler; Option deletes it.	გადაათრიეთ ფერის სინჯის წერტილის გადასაადგილებლად; Option შლის მას.
+	Set Frame stroke type	ჩარჩოს კონტურის ტიპის დაყენება
+	Set Frame stroke width	ჩარჩოს კონტურის სისქის დაყენება
+	Set align type for stroke	კონტურის სწორების ტიპის დაყენება
+	Set radius of rounded corners	მომრგვალებული კუთხეების რადიუსის დაყენება
+	Star Ratio	ვარსკვლავის თანაფარდობა
+	Use the mouse to create a new custom Frame	შექმენით ახალი მორგებული ჩარჩო მაუსით
+	Use the mouse to create a new elliptical Frame	შექმენით ახალი ელიფსური ჩარჩო მაუსით
+	Use the mouse to create a new polygonal Frame	შექმენით ახალი მრავალკუთხა ჩარჩო მაუსით
+	Use the mouse to create a new rectangular Frame	შექმენით ახალი მართკუთხა ჩარჩო მაუსით
+	Use the mouse to create a new triangular Frame	შექმენით ახალი სამკუთხა ჩარჩო მაუსით
+	Center Content in Frame	შიგთავსის ჩარჩოში ცენტრირება
+	Decide how the frame and its content fit in relation to each other	განსაზღვრეთ, როგორ ერგება ჩარჩო და მისი შიგთავსი ერთმანეთს
+	Fill Frame Proportionally	ჩარჩოს პროპორციულად შევსება
+	Gradient preset	გრადიენტის პრესეტი
+	Gradient preset: the layer's gradient; click to choose a preset	გრადიენტის პრესეტი: შრის გრადიენტი; დაწკაპეთ პრესეტის ასარჩევად
+	Gradient presets	გრადიენტის პრესეტები
+	Gradient presets: choose a gradient preset	გრადიენტის პრესეტები: აირჩიეთ გრადიენტის პრესეტი
+	Gradient style	გრადიენტის სტილი
+	Gradient style: how the gradient runs from its start	გრადიენტის სტილი: როგორ ვრცელდება გრადიენტი საწყისი წერტილიდან
+	Opacity stops	გაუმჭვირვალობის გადასვლის წერტილები
+	Opacity stops: edit the gradient's opacity stops instead of its colour stops	გაუმჭვირვალობის გადასვლის წერტილები: გრადიენტის ფერის წერტილების ნაცვლად გაუმჭვირვალობის წერტილების რედაქტირება
+	Properties: show the layer's settings in the Properties panel	თვისებები: შრის პარამეტრების ჩვენება თვისებების პანელში
+	Reverse the order of the gradient's colours	გრადიენტის ფერების რიგის შებრუნება
+	Stop color	გადასვლის წერტილის ფერი
+	Stop color: the selected colour stop's colour; click to pick another	გადასვლის წერტილის ფერი: მონიშნული ფერის წერტილის ფერი; დაწკაპეთ სხვის ასარჩევად
+	Stop opacity	გადასვლის წერტილის გაუმჭვირვალობა
+	Stop opacity: the selected opacity stop's opacity as grey, black for opaque; click to change it	გადასვლის წერტილის გაუმჭვირვალობა: მონიშნული წერტილის გაუმჭვირვალობა ნაჩვენებია ნაცრისფრად, შავი ნიშნავს სრულ გაუმჭვირვალობას; დაწკაპეთ შესაცვლელად
+	Gradient mode	გრადიენტის რეჟიმი
+	Drag to fill with a gradient.	გადაათრიეთ გრადიენტით შესავსებად.
+	Snapped to 45°	მიბმულია 45°-ზე
+	Click to set the first fastening point; Shift, Alt and Ctrl add options.	დაწკაპეთ დამაგრების პირველი წერტილის დასასმელად; Shift, Alt და Ctrl დამატებით შესაძლებლობებს იძლევა.
+	Click to set the first fastening point; Shift, Option and Command add options.	დაწკაპეთ დამაგრების პირველი წერტილის დასასმელად; Shift, Option და Command დამატებით შესაძლებლობებს იძლევა.
+	Shift adds to the selection; with the button up it constrains a straight segment.	Shift მონიშნულს უმატებს; როცა ღილაკი აშვებულია, ის სწორი მონაკვეთის მიმართულებას ზღუდავს.
+	Disable mask	ნიღბის გამორთვა
+	Enable mask	ნიღბის ჩართვა
+	Mask properties	ნიღბის თვისებები
+	Mask view	ნიღბის ხედი
+	Layer marquee	შრეების მონიშვნის ჩარჩო
+	Layer rollover	შრე მაჩვენებლის ქვეშ
+	Nudge	მცირედ გადაწევა
+	no path components are selected	ტრაექტორიის არც ერთი კომპონენტი არ არის მონიშნული
+	the active layer's path is locked or hidden	აქტიური შრის ტრაექტორია ჩაკეტილი ან დამალულია
+	Could not use the perspective crop tool because the center point is not correctly placed or the corners are not properly selected.	პერსპექტიული ჩამოჭრის ხელსაწყო ვერ გამოიყენება, რადგან ცენტრის წერტილი არასწორადაა განთავსებული ან კუთხეები არასწორადაა არჩეული.
+	Don't Crop	არ ჩამოიჭრას
+	The document this question was about is no longer the active document, so nothing was cropped.	დოკუმენტი, რომელსაც ეს კითხვა ეხებოდა, აქტიური აღარ არის, ამიტომ არაფერი ჩამოჭრილა.
+	Add image	გამოსახულების დამატება
+	Remove background	ფონის მოშორება
+	Delete Pin	სამაგრის წაშლა
+	Hide Mesh	ბადის დამალვა
+	Pin menu	სამაგრის მენიუ
+	Reset Depth	სიღრმის ჩამოყრა
+	Select All Pins	ყველა სამაგრის მონიშვნა
+	Set Auto Rotation	ავტომატური შემობრუნების დაყენება
+	Could not use the clone stamp tool because the area to clone has not been defined (Alt-click to define a source point).	კლონირების შტამპის ხელსაწყო ვერ გამოიყენება, რადგან კლონირების არე განსაზღვრული არ არის (წყაროს წერტილის მისათითებლად: Alt+დაწკაპუნება).
+	Could not use the clone stamp tool because the area to clone has not been defined (Option-click to define a source point).	კლონირების შტამპის ხელსაწყო ვერ გამოიყენება, რადგან კლონირების არე განსაზღვრული არ არის (წყაროს წერტილის მისათითებლად: Option+დაწკაპუნება).
+	No brushed area to subtract from. Turn off Remove after each stroke to brush one first.	არ არის ფუნჯით მონიშნული არე, რომელსაც რამე გამოაკლდება. ჯერ არის მოსანიშნად გამორთეთ „ყოველი შტრიხის შემდეგ მოშორება“.
+	The Spot Healing Brush Tool automatically samples pixels to correct a spot with one step. To manually set the source, use the Healing Brush Tool.	წერტილოვანი აღმდგენი ფუნჯის ხელსაწყო პიქსელების ნიმუშს ავტომატურად იღებს და ლაქას ერთი ნაბიჯით ასწორებს. წყაროს ხელით მისათითებლად გამოიყენეთ აღმდგენი ფუნჯის ხელსაწყო.
+	Apply to current strokes	მიმდინარე შტრიხებზე გამოყენება
+	Reset all strokes	ყველა შტრიხის ჩამოყრა
+	Add to brushed area	ფუნჯით მონიშნულ არეში დამატება
+	Adjust the degree of diffusion	დიფუზიის ხარისხის რეგულირება
+	Allows rotation and scaling of selection	იძლევა მონიშნულის შემობრუნებისა და მასშტაბირების საშუალებას
+	An integer between 1 and 5000 is required. Closest value inserted.	საჭიროა მთელი რიცხვი 1-დან 5000-მდე. ჩაისვა უახლოესი მნიშვნელობა.
+	Brushed area	ფუნჯით მონიშნული არე
+	Choose a patch mode	აირჩიეთ საკერებლის რეჟიმი
+	Choose a remix mode	აირჩიეთ რემიქსის რეჟიმი
+	Choose the pattern to heal with	აირჩიეთ პატერნი, რომლითაც აღდგენა მოხდება
+	Choose where the healing texture comes from	აირჩიეთ, საიდან აიღება აღდგენის ტექსტურა
+	Choose whether the Remove tool can use generative AI. Auto decides depending on the scene	აირჩიეთ, შეუძლია თუ არა მოშორების ხელსაწყოს გენერაციული AI-ის გამოყენება. „ავტომატური“ სცენის მიხედვით წყვეტს
+	Choose which layers to sample	აირჩიეთ, რომელი შრეებიდან აიღოთ ნიმუში
+	Control how closely the patch preserves edges and texture	განსაზღვრავს, რამდენად ზუსტად ინარჩუნებს საკერებელი კიდეებსა და ტექსტურას
+	Control how much the patch color adapts to its surroundings	განსაზღვრავს, რამდენად ერგება საკერებლის ფერი გარემოს
+	Create new layer with results	შედეგით ახალი შრის შექმნა
+	Device	მოწყობილობა
+	Enable to remix all layers	ჩართეთ ყველა შრის რემიქსისთვის
+	Generative AI mode	გენერაციული AI-ის რეჟიმი
+	Generative AI off	გენერაციული AI გამორთულია
+	Generative AI on	გენერაციული AI ჩართულია
+	Generative AI processing	გენერაციული AI-ით დამუშავება
+	Ignore adjustment layers	მაკორექტირებელი შრეების უგულებელყოფა
+	Keep the same source offset between strokes	მონასმებს შორის წყაროს ერთი და იმავე წანაცვლების შენარჩუნება
+	May use generative AI	შეიძლება გენერაციული AI გამოიყენოს
+	Overlay options	გადაფარვის პარამეტრები
+	Patch destination from source	დანიშნულების არის დაკერება წყაროდან
+	Patch source from destination	წყაროს დაკერება დანიშნულების არიდან
+	Remove area after a single stroke	არის მოშორება ერთი შტრიხის შემდეგ
+	Sample all layers	ყველა შრიდან ნიმუშის აღება
+	Sample content from all visible layers	ნიმუშის აღება ყველა ხილული შრის შიგთავსიდან
+	Sampled	აღებული ნიმუში
+	Set additional options	დამატებითი პარამეტრების დაყენება
+	Set the brush size	ფუნჯის ზომის დაყენება
+	Structure	სტრუქტურა
+	Subtract from brushed area	ფუნჯით მონიშნული არიდან გამოკლება
+	Turn on to ignore adjustment layers when healing	ჩართეთ, რომ აღდგენისას მაკორექტირებელი შრეები უგულებელყოფილი იყოს
+	Use Pattern	პატერნის გამოყენება
+	Use pattern to fill the selected area and patch it	მონიშნული არის პატერნით შევსება და დაკერება
+	Use transparency when blending patch	საკერებლის შერევისას გამჭვირვალობის გამოყენება
+	Darken Amount:	ჩამუქების რაოდენობა:
+	Painting area diameter	სახატავი არის დიამეტრი
+	Painting tolerance	ხატვის დაშვება
+	Pattern Angle	პატერნის კუთხე
+	Pupil Size:	გუგის ზომა:
+	Render the pattern as paint dabs for an impressionist effect	პატერნის საღებავის ლაქებით დახატვა იმპრესიონისტული ეფექტისთვის
+	Use same offset for each stroke	ყოველი მონასმისთვის ერთი და იმავე წანაცვლების გამოყენება
+	Auto Refresh	ავტომატური განახლება
+	Click to refresh object finder.	დაწკაპეთ ობიექტების მაძიებლის განსაახლებლად.
+	Hard Edge	მკვეთრი კიდე
+	Manual Refresh	ხელით განახლება
+	Object Subtract	ობიექტის გამოკლება
+	Overlay Options	გადაფარვის პარამეტრები
+	Set selection preview overlay opacity.	მონიშნულის წინასწარი ნახვის გადაფარვის გაუმჭვირვალობის დაყენება.
+	Show all objects	ყველა ობიექტის ჩვენება
+	Show all objects (hold N to toggle preview mode)	ყველა ობიექტის ჩვენება (წინასწარი ნახვის რეჟიმის გადასართავად დააჭირეთ N-ს და არ აუშვათ)
+	Anti-alias brush application	ფუნჯის მონასმის კიდეების დაგლუვება
+	Determines the spread of replaced color	განსაზღვრავს, რამდენად გავრცელდეს ჩანაცვლებული ფერი
+	Limits	ზღვრები
+	Minimizes clipping in shadows and highlights, and keeps colors from shifting hue	ამცირებს დეტალების დაკარგვას ჩრდილებსა და ღია ტონებში და იცავს ფერებს ტონის ცვლილებისგან
+	Set exposure for stroke	მონასმის ექსპოზიციის დაყენება
+	Tolerance for choosing related colors	მონათესავე ფერების შერჩევის დაშვება
+	Create mask from selection	მონიშნულიდან ნიღბის შექმნა
+	Invert selection	მონიშვნის შებრუნება
+	Modify selection	მონიშვნის შეცვლა
+	New adjustment layer	ახალი მაკორექტირებელი შრე
+	A line with arrowheads can't be shorter than {w} px or thinner than {h} px.	ისრისწვერიანი ხაზი {w} px-ზე მოკლე ან {h} px-ზე წვრილი ვერ იქნება.
+	Duplicate layer	შრის დუბლირება
+	More properties	სხვა თვისებები
+	Line preview	ხაზის წინასწარი ნახვა
+	Stroke footprint	მონასმის კვალი
+	Waiting removals	მოშორების მოლოდინში მყოფი არეები
+	Mandala Symmetry	მანდალის სიმეტრია
+	Radial Symmetry	რადიალური სიმეტრია
+	Segment Count:	სეგმენტების რაოდენობა:
+	Restore the defaults for every tool?	აღდგეს ყველა ხელსაწყოს ნაგულისხმევი პარამეტრები?
+	Could not use Free Transform because the layer has no bounds to transform.	თავისუფალი გარდაქმნა ვერ გამოიყენება, რადგან შრეს გარდასაქმნელი საზღვრები არ აქვს.
+	Preparing Free Transform	თავისუფალი გარდაქმნის მომზადება
+	Always Show Guides	დამხმარე ხაზები ყოველთვის გამოჩნდეს
+	Auto Show Guides	დამხმარე ხაზები ავტომატურად გამოჩნდეს
+	Custom Grid Size	ბადის მორგებული ზომა
+	Never Show Guides	დამხმარე ხაზები არასდროს გამოჩნდეს
+	Set warp guide line display options	დეფორმაციის დამხმარე ხაზების ჩვენების პარამეტრების დაყენება
+	Show guides	დამხმარე ხაზების ჩვენება
+	Warp guide lines	დეფორმაციის დამხმარე ხაზები
+	Text on path	ტექსტი ტრაექტორიაზე
+	Change Text Orientation	ტექსტის ორიენტაციის შეცვლა
+	Character Alignment	სიმბოლოების სწორება
+	Fractional Widths	წილადი სიგანეები
+	No Break	გადატანის გარეშე
+	System Layout	სისტემის განლაგება
+	Text frame	ტექსტური ჩარჩო
+	Text outline	ტექსტის კონტური
+	Type editor	ტექსტის რედაქტორი
+	Type mask	ტექსტური ნიღაბი
+	Dynamic Text	დინამიკური ტექსტი
+	Dynamic fit	დინამიკური მორგება
+	Fit each line of text to the width of its box	ტექსტის ყოველი სტრიქონის მორგება მისი ბლოკის სიგანეზე
+	Word spacing	სიტყვებს შორის ინტერვალი
+	The text was selected but not painted: the image layer is hidden or locked, or there is more than one.	ტექსტი მოინიშნა, მაგრამ არ დაიხატა: გამოსახულების შრე დამალული ან ჩაკეტილია, ან ერთზე მეტია.
+	Alternate {n} of {count}	ალტერნატივა {n} / {count}
+	Glyph alternates	გლიფის ალტერნატივები
+	Select characters within one line	მონიშნეთ სიმბოლოები ერთი სტრიქონის ფარგლებში
+	That alternate is not offered	ასეთი ალტერნატივა შემოთავაზებული არ არის
+	The selected character has no alternates in its font	მონიშნულ სიმბოლოს თავის შრიფტში ალტერნატივები არ აქვს
+	Manage	მართვა
+	Replace sets them in the default font so you can edit now. Manage handles the missing fonts of the whole document.	„ჩანაცვლება“ მათ ნაგულისხმევი შრიფტით აწყობს, რომ რედაქტირება ახლავე შეძლოთ. „მართვა“ მთელი დოკუმენტის დაკარგულ შრიფტებს ეხება.
+	This type layer uses fonts that are not installed:	ეს ტექსტური შრე იყენებს შრიფტებს, რომლებიც დაინსტალირებული არ არის:
+	Bulleted list	ბურთულებიანი სია
+	Needs Japanese text in a font that has this feature	საჭიროა იაპონური ტექსტი ისეთი შრიფტით, რომელსაც ეს შესაძლებლობა აქვს
+	Numbered list	დანომრილი სია
+	Proportional Metrics is always on	პროპორციული მეტრიკა ყოველთვის ჩართულია
+	Bottom align text	ტექსტის ქვემოთ სწორება
+	More text options	ტექსტის სხვა პარამეტრები
+	Set text color	ტექსტის ფერის დაყენება
+	Top align text	ტექსტის ზემოთ სწორება
+	Arabic	არაბული
+	Arabic-Indic	არაბულ-ინდური
+	As Typed	როგორც აიკრიფა
+	Bengali	ბენგალური
+	Bulgarian	ბულგარული
+	Catalan	კატალანური
+	Chinese (Simplified)	ჩინური (გამარტივებული)
+	Chinese (Traditional)	ჩინური (ტრადიციული)
+	Contextual	კონტექსტური
+	Croatian	ხორვატული
+	Czech	ჩეხური
+	Danish	დანიური
+	Devanagari	დევანაგარი
+	English (Canada)	ინგლისური (კანადა)
+	English (UK)	ინგლისური (დიდი ბრიტანეთი)
+	English (US)	ინგლისური (აშშ)
+	Estonian	ესტონური
+	Finnish	ფინური
+	French (Canada)	ფრანგული (კანადა)
+	Georgian	ქართული
+	German (Switzerland)	გერმანული (შვეიცარია)
+	German (Switzerland, Traditional Spelling)	გერმანული (შვეიცარია, ტრადიციული მართლწერა)
+	German (Traditional Spelling)	გერმანული (ტრადიციული მართლწერა)
+	Gujarati	გუჯარათული
+	Gurmukhi	გურმუხი
+	Hebrew	ივრითი
+	Hungarian	უნგრული
+	Icelandic	ისლანდიური
+	Indonesian	ინდონეზიური
+	Kannada	კანნადა
+	Latvian	ლატვიური
+	Lithuanian	ლიტვური
+	Malayalam	მალაიალამური
+	Marathi	მარათჰი
+	Norwegian (Bokmål)	ნორვეგიული (ბუკმოლი)
+	Norwegian (Nynorsk)	ნორვეგიული (ნიუნორსკი)
+	Odia	ორია
+	Persian	სპარსული
+	Polish	პოლონური
+	Portuguese (Brazil)	პორტუგალიური (ბრაზილია)
+	Portuguese (Portugal)	პორტუგალიური (პორტუგალია)
+	Punjabi	პენჯაბური
+	Romanian	რუმინული
+	Serbian	სერბული
+	Slovak	სლოვაკური
+	Slovenian	სლოვენური
+	Swedish	შვედური
+	Tamil	ტამილური
+	Telugu	ტელუგუ
+	Turkish	თურქული
+	Ukrainian	უკრაინული
+	Urdu	ურდუ
+	Vietnamese	ვიეტნამური
+	Western	დასავლური
+	Type transform	ტექსტის გარდაქმნა
+	Align Edges	კიდეების სწორება
+	Active Layers	აქტიური შრეები
+	Make:	შექმნა:
+	No options for the Add Anchor Point Tool.	საყრდენი წერტილის დამატების ხელსაწყოს პარამეტრები არ აქვს.
+	No options for the Delete Anchor Point Tool.	საყრდენი წერტილის წაშლის ხელსაწყოს პარამეტრები არ აქვს.
+	No path to make a mask from: draw one with the Pen tool or select one in the Paths panel.	ნიღბის შესაქმნელად ტრაექტორია არ არის: დახაზეთ კალმის ხელსაწყოთი ან მონიშნეთ ტრაექტორიების პანელში.
+	Selection…	მონიშნული…
+	Set additional pen and path options	კალმისა და ტრაექტორიის დამატებითი პარამეტრების დაყენება
+	Shape properties	ფიგურის თვისებები
+	Align To:	რის მიმართ სწორდება:
+	Align:	სწორება:
+	Distribute Spacing:	დაშორების განაწილება:
+	Distribute:	განაწილება:
+	Path alignment	ტრაექტორიების სწორება
+	Path arrangement	ტრაექტორიების დალაგება
+	No path to make a shape from: draw one with the Pen tool or select one in the Paths panel.	ფიგურის შესაქმნელად ტრაექტორია არ არის: დახაზეთ კალმის ხელსაწყოთი ან მონიშნეთ ტრაექტორიების პანელში.
+	pen tool	კალმის ხელსაწყო
+	A custom shape is placed from its preset	მორგებული ფიგურა თავისი პრესეტიდან თავსდება
+	This custom shape can't be added to a shape layer with a path operation: choose New Layer	ეს მორგებული ფიგურა ფიგურის შრეს ტრაექტორიის ოპერაციით ვერ დაემატება: აირჩიეთ „ახალი შრე“
+	This line can't be intersected with the shape layer as one piece: choose New Layer	ამ ხაზის ფიგურის შრესთან ერთ ნაწილად გადაკვეთა შეუძლებელია: აირჩიეთ „ახალი შრე“
+	This shape can't be created	ამ ფიგურის შექმნა შეუძლებელია
+	Another file operation is active in this folder. Try again when it finishes.	ამ საქაღალდეში ფაილის სხვა ოპერაცია მიმდინარეობს. ხელახლა სცადეთ, როცა დასრულდება.
+	Choose an unused filename with Save As while the update is active.	სანამ განახლება მიმდინარეობს, აირჩიეთ „შენახვა როგორც“ და მიუთითეთ გამოუყენებელი ფაილის სახელი.
+	PhotoCraft could not confirm the saved file: {error}. Use Save As to choose an unused filename.	PhotoCraft-მა შენახული ფაილი ვერ დაადასტურა: {error}. აირჩიეთ „შენახვა როგორც“ და მიუთითეთ გამოუყენებელი ფაილის სახელი.
+	The file is reserved by another editor.	ფაილი სხვა რედაქტორს აქვს დაკავებული.
+	The file was written. PhotoCraft could not renew its update claim: {error}	ფაილი ჩაიწერა. PhotoCraft-მა ვერ განაახლა ფაილის განახლების უფლება: {error}
+	How the camera's color filter mosaic is filled in. It is applied when the file opens; the preview shows the method it was opened with.	როგორ ივსება კამერის ფერადი ფილტრის მოზაიკა. გამოიყენება ფაილის გახსნისას; წინასწარი ნახვა აჩვენებს მეთოდს, რომლითაც ფაილი გაიხსნა.
+	Adobe Every-line Composer	Adobe-ის აბზაცის მიხედვით აწყობა
+	Adobe Single-line Composer	Adobe-ის სტრიქონის მიხედვით აწყობა
+	Align bottom edges	ქვედა კიდეების სწორება
+	Align top edges	ზედა კიდეების სწორება
+	Align vertical centers	ვერტიკალური ცენტრების სწორება
+	Distribute horizontally	ჰორიზონტალურად განაწილება
+	Distribute vertically	ვერტიკალურად განაწილება
+	Layer via Copy	შრე კოპირებით
+	Set smoothing for stroke\nUse higher values to reduce the shakiness of brush strokes	მონასმის დაგლუვების დაყენება\nფუნჯის მონასმების კანკალის შესამცირებლად გამოიყენეთ უფრო მაღალი მნიშვნელობები
+	Use sidecars, write only on Done	თანმხლები ფაილების გამოყენება, ჩაწერა მხოლოდ „მზადაა“-ზე დაჭერისას
 	% of all commits	ყველა კომიტის %
 	(coming soon)	(მალე)
 	(No neutral color exists for {mode} mode.)	({mode} რეჟიმისთვის ნეიტრალური ფერი არ არსებობს.)
@@ -1645,7 +3413,7 @@ layers	Fill:	შევსება:
 	First Line Indent	პირველი სტრიქონის შეწევა
 	Fish	თევზი
 	Fisheye	თევზის თვალი
-	Fit	მორგება
+	Fit	ჩატევა
 	Fit Artboard on Screen	სამუშაო დაფის ეკრანში ჩატევა
 	Fit Content to Frame	შიგთავსის ჩარჩოზე მორგება
 	Fit Frame to Content	ჩარჩოს შიგთავსზე მორგება
