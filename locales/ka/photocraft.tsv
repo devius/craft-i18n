@@ -5966,7 +5966,7 @@ cameraRaw	Texture	ტექსტურა
 	The fastest and the softest, with colour fringing on fine detail.	ყველაზე სწრაფი და ყველაზე რბილი, წვრილ დეტალებზე ფერადი შარავანდით.
 	The file could not be opened.	ფაილის გახსნა ვერ მოხერხდა.
 	The file could not be saved.	ფაილის შენახვა ვერ მოხერხდა.
-	The fill for this layer must be rasterized before proceeding. It will no longer be editable as a fill. Rasterize the fill?	გასაგრძელებლად ეს შევსების შრე უნდა დარასტრირდეს. მისი შევსება აღარ იქნება რედაქტირებადი. დარასტრირდეს შრე?
+	The fill for this layer must be rasterized before proceeding. It will no longer be editable as a fill. Rasterize the fill?	გასაგრძელებლად ეს შევსების შრე უნდა დარასტრირდეს. მისი შევსება აღარ იქნება რედაქტირებადი. დავარასტრირო შრე?
 	The frame is locked	ჩარჩო ჩაკეტილია
 	The frame is unavailable	ჩარჩო მიუწვდომელია
 	The GPU compositor is still being prepared	GPU-კომპოზიტორი ჯერ კიდევ მზადდება
@@ -5996,7 +5996,7 @@ fontWeight	Thin	თხელი
 	This redraw took {seconds} s on the CPU.	ამ გადახატვას CPU-ზე {seconds} წმ დასჭირდა.
 	This session: {reason}	ეს სესია: {reason}
 	This shape layer must be rasterized before proceeding. It will no longer be editable as a shape. Rasterize the shape?	გასაგრძელებლად ეს ფიგურის შრე უნდა დარასტრირდეს. ის ფიგურად აღარ იქნება რედაქტირებადი. დარასტრირდეს ფიგურა?
-	This smart object must be rasterized before proceeding. Edit Contents will no longer be available. Rasterize the smart object?	გასაგრძელებლად ეს ჭკვიანი ობიექტი უნდა დარასტრირდეს. მისი შიგთავსი აღარ იქნება რედაქტირებადი. დარასტრირდეს ჭკვიანი ობიექტი?
+	This smart object must be rasterized before proceeding. Edit Contents will no longer be available. Rasterize the smart object?	გასაგრძელებლად ეს ჭკვიანი ობიექტი უნდა დარასტრირდეს. მისი შიგთავსი აღარ იქნება რედაქტირებადი. დავარასტრირო ჭკვიანი ობიექტი?
 	This type layer must be rasterized before proceeding. Its text will no longer be editable. Rasterize the type?	გასაგრძელებლად ეს ტექსტური შრე უნდა დარასტრირდეს. მისი ტექსტი აღარ იქნება რედაქტირებადი. დარასტრირდეს ტექსტი?
 	Threshold	ზღვარი
 	Threshold Level	ზღვრის დონე
