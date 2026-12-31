@@ -579,7 +579,7 @@
 	Curve	მრუდი
 	custom	მორგებული
 	Custom Fast Forward/Rewind Speed	სწრაფი წინ/უკან გადახვევის მორგებული სიჩქარე
-	Custom Shuttle Lock Speed	შატლის ფიქსაციის მორგებული სიჩქარე
+	Custom Shuttle Lock Speed	სწრაფი გადახვევის ფიქსაციის მორგებული სიჩქარე
 	Cut	ამოჭრა
 	cut	ამოჭრა
 	Cut Special	სპეციალური ამოჭრა
@@ -705,7 +705,7 @@
 @msg	each row must be an object without nested rows	თითოეული სტრიქონი უნდა იყოს ობიექტი ჩადგმული სტრიქონების გარეშე
 	Edit	რედაქტირება
 	Edit group	რედაქტირების ჯგუფი
-	Edit Insertion Follows Scrub and Shuttle	რედაქტირების ჩასმის წერტილი გადახვევასა და შატლს მიჰყვება
+	Edit Insertion Follows Scrub and Shuttle	რედაქტირების ჩასმის წერტილი გადახვევასა და სწრაფ გადახვევას მიჰყვება
 	Edit Lock/Unlock	რედაქტირების ჩაკეტვა/განბლოკვა
 	Edit Memory Location	მეხსიერების ნიშნულის რედაქტირება
 	Edit Mode	რედაქტირების რეჟიმი
@@ -1847,7 +1847,7 @@
 	Shuffle is locked ({cmd}-click to unlock)	ძვრა ჩაკეტილია (განსაბლოკად: {cmd}+დაწკაპება)
 	Shuffle Lock	ძვრის რეჟიმის ჩაკეტვა
 	Shuffle mode ({fkey}); {cmd}-click locks it out	ძვრის რეჟიმი ({fkey}); {cmd}+დაწკაპება მას ბლოკავს
-	Shuttle	შატლი
+	Shuttle	სწრაფი გადახვევა
 	Sibelius	Sibelius
 	Sibelius...	Sibelius...
 @msg	side must be in or out	მხარე უნდა იყოს in ან out
@@ -1861,8 +1861,8 @@
 	Sketch to Front	Sketch-ის წინა პლანზე გადმოტანა
 	Sketch...	Sketch...
 	Slewing	სიჩქარის რბილი მისადაგება
-	SLIP	ცურვა
-	Slip mode ({fkey}); Shift-click adds Snap to Grid	ცურვის რეჟიმი ({fkey}); Shift+დაწკაპება ამატებს ბადეზე მიბმას
+	SLIP	გაცურება
+	Slip mode ({fkey}); Shift-click adds Snap to Grid	გაცურების რეჟიმი ({fkey}); Shift+დაწკაპება ამატებს ბადეზე მიბმას
 @msg	slot out of range	სლოტი დიაპაზონს გარეთაა
 	Slow Down	შენელება
 	Small	მცირე
@@ -1921,7 +1921,7 @@
 	Stereo	სტერეო
 	Stop	გაჩერება
 	Stop (Space)	გაჩერება (Space)
-	Stop at Shuttle Speed Zero	გაჩერება შატლის ნულოვან სიჩქარეზე
+	Stop at Shuttle Speed Zero	გაჩერება სწრაფი გადახვევის ნულოვან სიჩქარეზე
 	stop recording before changing the audio device	აუდიომოწყობილობის შეცვლამდე შეწყვიტეთ ჩაწერა
 	Stop recording before recovering other work.	სხვა ნამუშევრის აღდგენამდე შეწყვიტეთ ჩაწერა.
 	Stop recording first	ჯერ ჩაწერა შეაჩერეთ
