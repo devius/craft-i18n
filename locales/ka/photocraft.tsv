@@ -234,7 +234,7 @@ cameraRaw	Amount	რაოდენობა
 	Animated zoom	ანიმირებული მასშტაბირება
 	Animation Options	ანიმაციის პარამეტრები
 	Anisotropic	ანიზოტროპული
-	Answer the open import question first, then import this file again.	ჯერ უპასუხეთ იმპორტის ღია შეკითხვას, შემდეგ ამ ფაილის იმპორტი ხელახლა გააკეთეთ.
+	Answer the open import question first, then import this file again.	ჯერ უპასუხეთ იმპორტის გახსნილ შეკითხვას, შემდეგ ამ ფაილის იმპორტი ხელახლა გააკეთეთ.
 	Answer the unsaved-changes prompt first	ჯერ უპასუხეთ შეუნახავი ცვლილებების შეკითხვას
 	Anti-Alias	დაგლუვება
 	Anti-alias	დაგლუვება
@@ -1381,8 +1381,8 @@ cameraRaw	Developing {name}	მუშავდება {name}
 	Drop Shadow	ჩრდილი
 	Drop shadow	ჩრდილი
 	Drop Shadow…	ჩრდილი…
-	Dropped files weren't placed: their document was closed.	ჩამოგდებული ფაილები არ განთავსდა: მათი დოკუმენტი დაიხურა.
-	Dropped files weren't placed: too many are waiting for their document.	ჩამოგდებული ფაილები არ განთავსდა: ძალიან ბევრი ფაილი ელოდება თავის დოკუმენტს.
+	Dropped files weren't placed: their document was closed.	ჩაგდებული ფაილები არ განთავსდა: მათი დოკუმენტი დაიხურა.
+	Dropped files weren't placed: too many are waiting for their document.	ჩაგდებული ფაილები არ განთავსდა: ძალიან ბევრი ფაილი ელოდება თავის დოკუმენტს.
 	Dry Brush	მშრალი ფუნჯი
 	Dual Axis	ორი ღერძი
 	Dual Brush	ორმაგი ფუნჯი
@@ -3486,7 +3486,7 @@ fontWeight	Regular	ჩვეულებრივი
 	Replace Contents	შიგთავსის ჩანაცვლება
 	Replace Contents…	შიგთავსის ჩანაცვლება…
 	Replace Contours…	კონტურების ჩანაცვლება…
-	Replace deletes everything in “{group}” first, including presets you edited or moved there. This can't be undone.	„ჩანაცვლება“ ჯერ ყველაფერს წაშლის ჯგუფში „{group}“, მათ შორის პრესეტებს, რომლებიც იქ შეცვალეთ ან გადაიტანეთ. ამის დაბრუნება შეუძლებელია.
+	Replace deletes everything in “{group}” first, including presets you edited or moved there. This can't be undone.	„ჩანაცვლება“ ჯერ ყველაფერს წაშლის ჯგუფში „{group}“, მათ შორის პრესეტებს, რომლებიც იქ შეცვალეთ ან გადაიტანეთ. ამ მოქმედების გაუქმება შეუძლებელია.
 	Replace Footage	ვიდეომასალის ჩანაცვლება
 	Replace Footage…	მასალის ჩანაცვლება…
 	Replace Image…	გამოსახულების ჩანაცვლება…
@@ -4292,7 +4292,7 @@ cameraRaw	Texture	ტექსტურა
 	Texturizer	ტექსტურირება
 	Thaw Mask	ნიღბის გალღობა
 	The active layer has no pixels here — turn on Sample All Layers or select a layer with pixels	აქტიურ შრეს აქ პიქსელები არ აქვს — ჩართეთ „ყველა შრიდან ნიმუშის აღება“ ან აირჩიეთ შრე, რომელსაც პიქსელები აქვს
-@plural	The brush group “{group}” already has {n} brush of yours.|The brush group “{group}” already has {n} brushes of yours.	ფუნჯების ჯგუფში „{group}“ უკვე არის თქვენი ფუნჯი: {n}.|ფუნჯების ჯგუფში „{group}“ უკვე არის თქვენი ფუნჯი: {n}.
+@plural	The brush group “{group}” already has {n} brush of yours.|The brush group “{group}” already has {n} brushes of yours.	ფუნჯების ჯგუფში „{group}“ უკვე არის თქვენი {n} ფუნჯი.|ფუნჯების ჯგუფში „{group}“ უკვე არის თქვენი {n} ფუნჯი.
 	The canvas is shown as sRGB. Choose a monitor profile in Edit › Color Settings.	ტილო ნაჩვენებია როგორც sRGB. აირჩიეთ მონიტორის პროფილი: რედაქტირება › ფერის პარამეტრები.
 	The canvas on {display} is shown as sRGB. Choose a monitor profile in Edit › Color Settings.	ტილო {display}-ზე ნაჩვენებია როგორც sRGB. აირჩიეთ მონიტორის პროფილი: რედაქტირება › ფერის პარამეტრები.
 	The current gradient (pick one in Window › Gradients)	მიმდინარე გრადიენტი (აირჩიეთ ფანჯარა › გრადიენტები)
@@ -4307,12 +4307,12 @@ cameraRaw	Texture	ტექსტურა
 	The fastest and the softest, with colour fringing on fine detail.	ყველაზე სწრაფი და ყველაზე რბილი, წვრილ დეტალებზე ფერადი შარავანდით.
 	The file could not be opened.	ფაილის გახსნა ვერ მოხერხდა.
 	The file could not be saved.	ფაილის შენახვა ვერ მოხერხდა.
-	The fill for this layer must be rasterized before proceeding. It will no longer be editable as a fill. Rasterize the fill?	გასაგრძელებლად ამ შრის შევსება უნდა დარასტრირდეს. ის შევსებად აღარ იქნება რედაქტირებადი. დავარასტრირო შევსება?
+	The fill for this layer must be rasterized before proceeding. It will no longer be editable as a fill. Rasterize the fill?	გასაგრძელებლად ამ შრის შევსება უნდა დარასტრირდეს. ის შევსებად აღარ იქნება რედაქტირებადი. დარასტრირდეს შევსება?
 	The frame is locked	ჩარჩო ჩაკეტილია
 	The frame is unavailable	ჩარჩო მიუწვდომელია
 	The GPU compositor is still being prepared	GPU-კომპოზიტორი ჯერ კიდევ მზადდება
 	The GPU compositor wasn't used: {reason}	GPU-კომპოზიტორი არ იქნა გამოყენებული: {reason}
-@plural	The gradient group “{group}” already exists ({n} gradient).|The gradient group “{group}” already exists ({n} gradients).	გრადიენტების ჯგუფი „{group}“ უკვე არსებობს (გრადიენტი: {n}).|გრადიენტების ჯგუფი „{group}“ უკვე არსებობს (გრადიენტი: {n}).
+@plural	The gradient group “{group}” already exists ({n} gradient).|The gradient group “{group}” already exists ({n} gradients).	გრადიენტების ჯგუფი „{group}“ უკვე არსებობს ({n} გრადიენტი).|გრადიენტების ჯგუფი „{group}“ უკვე არსებობს ({n} გრადიენტი).
 	The gradient the Gradient tool paints with	გრადიენტი, რომლითაც გრადიენტის ხელსაწყო ხატავს
 	The History Brush source was deleted: set a new source in the History panel	ისტორიის ფუნჯის წყარო წაიშალა: მიუთითეთ ახალი წყარო ისტორიის პანელში
 	The keyboard shortcut set was not imported: {error}	კლავიატურის მალსახმობების ნაკრების იმპორტი ვერ მოხერხდა: {error}
@@ -4338,7 +4338,7 @@ fontWeight	Thin	თხელი
 	This redraw took {seconds} s on the CPU.	ამ გადახატვას CPU-ზე {seconds} წმ დასჭირდა.
 	This session: {reason}	ეს სესია: {reason}
 	This shape layer must be rasterized before proceeding. It will no longer be editable as a shape. Rasterize the shape?	გასაგრძელებლად ეს ფიგურის შრე უნდა დარასტრირდეს. ის ფიგურად აღარ იქნება რედაქტირებადი. დავარასტრირო ფიგურა?
-	This smart object must be rasterized before proceeding. Edit Contents will no longer be available. Rasterize the smart object?	გასაგრძელებლად ეს ჭკვიანი ობიექტი უნდა დარასტრირდეს. „შიგთავსის რედაქტირება“ აღარ იქნება ხელმისაწვდომი. დავარასტრირო ჭკვიანი ობიექტი?
+	This smart object must be rasterized before proceeding. Edit Contents will no longer be available. Rasterize the smart object?	გასაგრძელებლად ეს ჭკვიანი ობიექტი უნდა დარასტრირდეს. „შიგთავსის რედაქტირება“ აღარ იქნება ხელმისაწვდომი. დარასტრირდეს ჭკვიანი ობიექტი?
 	This type layer must be rasterized before proceeding. Its text will no longer be editable. Rasterize the type?	გასაგრძელებლად ეს ტექსტის შრე უნდა დარასტრირდეს. მისი ტექსტი აღარ იქნება რედაქტირებადი. დავარასტრირო ტექსტი?
 	Threshold	ზღვარი
 	Threshold Level	ზღვრის დონე
