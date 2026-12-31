@@ -2206,7 +2206,7 @@ button state	Over	კურსორის ქვეშ
 	Click	დაწკაპება
 @plural	Click a channel to add a point (up to {max}), drag a point to shape the volume, right-click it to delete it. {n} point.|Click a channel to add a point (up to {max}), drag a point to shape the volume, right-click it to delete it. {n} points.	დაწკაპეთ არხზე წერტილის დასამატებლად (მაქსიმუმ {max}), გადაათრიეთ წერტილი ხმის დონის მოსარგებად, მარჯვენა დაწკაპებით წაშალეთ. {n} წერტილი.|დაწკაპეთ არხზე წერტილის დასამატებლად (მაქსიმუმ {max}), გადაათრიეთ წერტილი ხმის დონის მოსარგებად, მარჯვენა დაწკაპებით წაშალეთ. {n} წერტილი.
 	Click a fill or an enclosed area to pour it.	დაწკაპეთ შევსებაზე ან ჩაკეტილ არეზე მის ჩასასხმელად.
-	Click a fill to pick its colour, gradient or bitmap (then pour it with the Paint Bucket), or a line to pick its colour, width and profile (then apply it with the Ink Bottle). With shapes selected, the picked style goes onto them. Shift-click picks into the other swatch only.	დაწკაპეთ შევსებაზე მისი ფერის, გრადიენტის ან ბიტმაპის ასაღებად (შემდეგ საღებავის ვედროთი ჩაასხით), ან ხაზზე მისი ფერის, სისქისა და პროფილის ასაღებად (შემდეგ მელნის ბოთლით გამოიყენეთ). თუ ფიგურები მონიშნულია, აღებული სტილი მათზე გადადის. Shift-ით დაწკაპება მხოლოდ მეორე ფერის ნიმუშში იღებს.
+	Click a fill to pick its colour, gradient or bitmap (then pour it with the Paint Bucket), or a line to pick its colour, width and profile (then apply it with the Ink Bottle). With shapes selected, the picked style goes onto them. Shift-click picks into the other swatch only.	დაწკაპეთ შევსებაზე მისი ფერის, გრადიენტის ან ბიტმაპის ასაღებად (შემდეგ საღებავის სათლით ჩაასხით), ან ხაზზე მისი ფერის, სისქისა და პროფილის ასაღებად (შემდეგ მელნის ბოთლით გამოიყენეთ). თუ ფიგურები მონიშნულია, აღებული სტილი მათზე გადადის. Shift-ით დაწკაპება მხოლოდ მეორე ფერის ნიმუშში იღებს.
 	Click a key to change it or + to add one; right-click a key to remove it. Changes save as you go.	დაწკაპეთ კლავიშზე მის შესაცვლელად ან + -ზე ახლის დასამატებლად; კლავიშის წასაშლელად დაწკაპეთ მასზე მარჯვენა ღილაკით. ცვლილებები მაშინვე ინახება.
 	Click a shape to give it the current stroke colour and width.	დაწკაპეთ ფიგურაზე, რომ მას კონტურის მიმდინარე ფერი და სისქე მიანიჭოთ.
 	Click a shape to give it this line.	დაწკაპეთ ფიგურაზე, რომ მას ეს ხაზი მიანიჭოთ.
@@ -2765,7 +2765,7 @@ left channel	L	L
 	Middle-drag	შუა ღილაკით გადათრევა
 	missing bitmap	ბიტმაპი აკლია
 	Miter	მახვილი
-	Miter limit	მახვილის ზღვარი
+	Miter limit	მახვილი კუთხის ზღვარი
 	mixed	შერეული
 	Mode	რეჟიმი
 	Modify	შეცვლა
@@ -2932,7 +2932,7 @@ left channel	L	L
 	Oval Primitive	ოვალის პრიმიტივი
 	Overlay	ზედდება
 	Paint Behind	ხატვა უკან
-	Paint Bucket	საღებავის ვედრო
+	Paint Bucket	საღებავის სათლი
 	Paint Fills	შევსებების შეღებვა
 	Paint mode	ხატვის რეჟიმი
 	Paint Normal	ჩვეულებრივი ხატვა
