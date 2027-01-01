@@ -233,7 +233,7 @@ new workbook	Book	წიგნი
 	Clustered Bar	დაჯგუფებული ზოლოვანი
 	Clustered Column	დაჯგუფებული სვეტოვანი
 	Collapse dialog	დიალოგის აკეცვა
-	Color Scales	ფერადი შკალები
+	Color Scales	ფერთა შკალები
 	Color:	ფერი:
 	Column	სვეტოვანი
 Sort	Column	სვეტი
@@ -1114,7 +1114,7 @@ new workbook	Sheet	ფურცელი
 	Show as % of Grand Total	ჩვენება: % საერთო ჯამიდან
 	Show as No Calculation	ჩვენება: გამოთვლის გარეშე
 	Show as Rank	რანგის სახით ჩვენება
-	Show as Running Total	ჩვენება: მზარდი ჯამი
+	Show as Running Total	ჩვენება: დაგროვებითი ჯამი
 	Show Detail	დეტალების ჩვენება
 	Show formula bar	ფორმულათა ზოლის ჩვენება
 	Show Formulas	ფორმულების ჩვენება
