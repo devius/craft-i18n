@@ -12,7 +12,7 @@
 # consulted or copied; add entries the same way.
 
 	<<Selection in document>>	<<მონიშნული დოკუმენტში>>
-@msg	a diagram holds at most {MAX_ITEMS} items	დიაგრამა შეიცავს მაქსიმუმ {MAX_ITEMS} ელემენტს
+@msg	a diagram holds at most {MAX_ITEMS} items	სქემა შეიცავს მაქსიმუმ {MAX_ITEMS} ელემენტს
 @msg	unknown decorative text style `{id}`	დეკორატიული ტექსტის უცნობი სტილი: `{id}`
 @plural	{n} day ago|{n} days ago	{n} დღის წინ|{n} დღის წინ
 @plural	{n} font not installed|{n} fonts not installed	{n} შრიფტი არ არის დაყენებული|{n} შრიფტი არ არის დაყენებული
@@ -200,7 +200,7 @@
 	the app chooser's service stopped	აპის არჩევის სერვისი შეჩერდა
 	the first section has no section before it to link to	პირველ სექციას წინ სხვა სექცია არ აქვს, რომელსაც დაუკავშირდება
 	the portal closed without answering	პორტალი პასუხის გარეშე დაიხურა
-	this diagram can't be edited	ამ დიაგრამის რედაქტირება შეუძლებელია
+	this diagram can't be edited	ამ სქემის რედაქტირება შეუძლებელია
 	{chars} characters	სიმბოლო: {chars}
 	{chars} characters (no spaces)	სიმბოლო (შორისების გარეშე): {chars}
 	{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched.	თქვენი დოკუმენტების გვერდით შენახული წინა ვერსიები სამუდამოდ წაიშლება: {count}. თავად შენახულ დოკუმენტებს ეს არ შეეხება.
