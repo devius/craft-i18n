@@ -6401,11 +6401,11 @@ navigator	Zoom	მასშტაბი
 @plural	{n} layer recorded by this comp was deleted. Update the comp, or clear the warning.|{n} layers recorded by this comp were deleted. Update the comp, or clear the warning.	ამ კომპოზიციაში ჩაწერილი {n} შრე წაიშალა. განაახლეთ კომპოზიცია ან გაასუფთავეთ გაფრთხილება.|ამ კომპოზიციაში ჩაწერილი {n} შრე წაიშალა. განაახლეთ კომპოზიცია ან გაასუფთავეთ გაფრთხილება.
 @plural	{n} Layer|{n} Layers	შრე: {n}|შრე: {n}
 @plural	{n} layer|{n} layers	შრე: {n}|შრე: {n}
-	{n} of {max} sample points	ნიმუშის წერტილი: {n} / {max}
+	{n} of {max} sample points	სინჯის წერტილი: {n} / {max}
 @plural	{n} pixel|{n} pixels	{n} პიქსელი|{n} პიქსელი
 @plural	{n} plane|{n} planes	სიბრტყე: {n}|სიბრტყე: {n}
 @plural	{n} preset|{n} presets	პრესეტი: {n}|პრესეტი: {n}
-@plural	{n} sample point removed|{n} sample points removed	მოშორებულია ნიმუშის {n} წერტილი|მოშორებულია ნიმუშის {n} წერტილი
+@plural	{n} sample point removed|{n} sample points removed	მოშორებულია სინჯის {n} წერტილი|მოშორებულია სინჯის {n} წერტილი
 @plural	{n} sample|{n} samples	{n} ნიმუში|{n} ნიმუში
 @plural	{n} slice|{n} slices	ნაჭერი: {n}|ნაჭერი: {n}
 @plural	{n} step has no PhotoCraft equivalent yet|{n} steps have no PhotoCraft equivalent yet	ნაბიჯი, რომელსაც PhotoCraft-ში ჯერ შესატყვისი არ აქვს: {n}|ნაბიჯი, რომელსაც PhotoCraft-ში ჯერ შესატყვისი არ აქვს: {n}
