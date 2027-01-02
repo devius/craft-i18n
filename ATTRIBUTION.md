@@ -2420,7 +2420,7 @@ localisation was consulted; no native-speaker review is recorded. All eight are 
 
 ## PhotoCraft: Georgian rows the catalog lacked (2027-01-02)
 
-1,768 new `ka` rows for strings in `photocraft@6b06462a`, and 229 reworded ones: Davit Matchakhelidze
+1,768 new `ka` rows for strings in `photocraft@6b06462a`, and 231 reworded ones: Davit Matchakhelidze
 (@devius), native speaker, with Claude Code. Written from the meaning of each English string;
 terminology and doubtful strings decided by the translator, individual rows not reviewed line by
 line. The new rows not read one by one are listed in `drafts/ka/photocraft.tsv`.
